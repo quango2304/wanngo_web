@@ -270,7 +270,7 @@ Each summary has a public page with its free part (the intro and the first three
 
 - [Home](https://bookmuse.wanngo.com/): what Bookmuse is, with common questions
 - [App Store](https://apps.apple.com/us/app/bookmuse-ai-reading-companion/id6815728446): download for iPhone and iPad
-- [Android](https://bookmuse.wanngo.com/#android): the Android app, in a closed test on Google Play (join https://groups.google.com/g/bookmuse-testers, then install from https://play.google.com/store/apps/details?id=com.leongo.bookmuse)
+- [Android](https://play.google.com/store/apps/details?id=com.leongo.bookmuse): the Android app on Google Play
 - [Try a summary](https://bookmuse-app.wanngo.com/s/today): today's free summary, in full, in the browser
 - [Support](https://bookmuse.wanngo.com/support/): questions and answers, Free and Pro, and how to contact us
 - [Privacy Policy](https://bookmuse.wanngo.com/privacy/)
