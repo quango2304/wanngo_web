@@ -1,8 +1,9 @@
 # The site is English only (2026-11-18): the Vietnamese and Spanish pages go to the same English page.
-# 302, not 301, because the languages may come back. The Kobo app is no longer offered.
-/vi /  302
-/vi/* /:splat  302
-/es /  302
-/es/* /:splat  302
+# 301 so Google drops the old addresses and passes their standing to the English page; if the languages come back,
+# Google picks the new pages up from the sitemap. The Kobo app is no longer offered.
+/vi /  301
+/vi/* /:splat  301
+/es /  301
+/es/* /:splat  301
 /kobo /  301
 /kobo/* /  301
