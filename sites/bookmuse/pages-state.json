@@ -23,6 +23,8 @@
   "author:carmine-gallo": "https://bookmuse-api.wanngo.com/v1/authors/carmine-gallo/photo.jpg?v=2",
   "author:carol-dweck": "https://bookmuse-api.wanngo.com/v1/authors/carol-dweck/photo.jpg?v=1",
   "author:charles-duhigg": "https://bookmuse-api.wanngo.com/v1/authors/charles-duhigg/photo.jpg?v=1",
+  "author:charles-wheelan": "https://bookmuse-api.wanngo.com/v1/authors/charles-wheelan/photo.jpg?v=1",
+  "author:chen-qiufan": "https://bookmuse-api.wanngo.com/v1/authors/chen-qiufan/photo.jpg?v=1",
   "author:chris-voss": "https://bookmuse-api.wanngo.com/v1/authors/chris-voss/photo.jpg?v=1",
   "author:christina-lamb": "https://bookmuse-api.wanngo.com/v1/authors/christina-lamb/photo.jpg?v=1",
   "author:dale-carnegie": "https://bookmuse-api.wanngo.com/v1/authors/dale-carnegie/photo.jpg?v=2",
@@ -63,6 +65,7 @@
   "author:jonathan-haidt": "https://bookmuse-api.wanngo.com/v1/authors/jonathan-haidt/photo.jpg?v=1",
   "author:jordan-b-peterson": "https://bookmuse-api.wanngo.com/v1/authors/jordan-b-peterson/photo.jpg?v=1",
   "author:joseph-grenny": "https://bookmuse-api.wanngo.com/v1/authors/joseph-grenny/photo.jpg?v=1",
+  "author:kai-fu-lee": "https://bookmuse-api.wanngo.com/v1/authors/kai-fu-lee/photo.jpg?v=1",
   "author:kerry-patterson": "https://bookmuse-api.wanngo.com/v1/authors/kerry-patterson/photo.jpg?v=1",
   "author:laura-vanderkam": "https://bookmuse-api.wanngo.com/v1/authors/laura-vanderkam/photo.jpg?v=1",
   "author:malala-yousafzai": "https://bookmuse-api.wanngo.com/v1/authors/malala-yousafzai/photo.jpg?v=1",
@@ -89,6 +92,8 @@
   "author:peter-thiel": "https://bookmuse-api.wanngo.com/v1/authors/peter-thiel/photo.jpg?v=1",
   "author:phil-knight": "https://bookmuse-api.wanngo.com/v1/authors/phil-knight/photo.jpg?v=1",
   "author:philippa-perry": "https://bookmuse-api.wanngo.com/v1/authors/philippa-perry/photo.jpg?v=1",
+  "author:plato": "https://bookmuse-api.wanngo.com/v1/authors/plato/photo.jpg?v=1",
+  "author:rachel-carson": "https://bookmuse-api.wanngo.com/v1/authors/rachel-carson/photo.jpg?v=1",
   "author:ramit-sethi": "https://bookmuse-api.wanngo.com/v1/authors/ramit-sethi/photo.jpg?v=1",
   "author:ray-dalio": "https://bookmuse-api.wanngo.com/v1/authors/ray-dalio/photo.jpg?v=1",
   "author:richard-dawkins": "https://bookmuse-api.wanngo.com/v1/authors/richard-dawkins/photo.jpg?v=1",
@@ -126,87 +131,88 @@
   "author:yuval-noah-harari": "https://bookmuse-api.wanngo.com/v1/authors/yuval-noah-harari/photo.jpg?v=2",
   "course:justice": "https://bookmuse-api.wanngo.com/v1/courses/01a201ec-3b5a-73cd-bc0b-c9a299a519c4/cover.jpg?v=1",
   "summary:100m-offers": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-4614-74bf-bbad-d22101110215/cover.jpg?v=6#faf0b31549a3bea5b6834ea8fe894255486678b259375637c744b14bbaca2e11",
-  "summary:101-essays-that-will-change-the-way-you-think": "https://bookmuse-api.wanngo.com/v1/summaries/01a20129-0f31-7276-8b11-38a3d57f883f/cover.jpg?v=2#eccde87d16cc1685f0b7440f6a8015ec847d9e9222f5fa393cefba4f4182ea22",
-  "summary:12-rules-for-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a200f8-7132-7a71-b6aa-6e4712e09163/cover.jpg?v=2#f01a79201e99275698dfd1b84bdda320d0250f9f87e3e156c9110d783c5878e1",
+  "summary:101-essays-that-will-change-the-way-you-think": "https://bookmuse-api.wanngo.com/v1/summaries/01a20129-0f31-7276-8b11-38a3d57f883f/cover.jpg?v=3#d1f775349cdebb9d9528ccdfd03472c74625ea8b60553930670549b5afb01dd1",
+  "summary:12-rules-for-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a200f8-7132-7a71-b6aa-6e4712e09163/cover.jpg?v=3#1b4cf520229f5d09b69ddaed674d9de472327fcbe7200eef67c778249fab4203",
   "summary:13-things-mentally-strong-people-don-t-do": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-886f-7db2-9af9-3f2fbad7b317/cover.jpg?v=8#eab754027f0dd28dec8a8653f8d5155858f3c761fa8967ea04cc3e5685e4cd2a",
-  "summary:21-lessons-for-the-21st-century": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-e614-795e-b40e-e8c31c84eacb/cover.jpg?v=7#1feb6ffc96db6ed1f832115689b3a042b202bb5fef25277d1e7672148a42edda",
+  "summary:21-lessons-for-the-21st-century": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-e614-795e-b40e-e8c31c84eacb/cover.jpg?v=8#af4d384c9641928a9bd84042744377bcf92ad7cd1521f6814aa421769ed7b480",
   "summary:8-rules-of-love": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-f932-7157-b914-75b1955a5e21/cover.jpg?v=7#bac767f409bee6e7c93cd8c3d92f282e71f4a7fa51e5f69c4613d3ed72d1dab2",
-  "summary:a-brief-history-of-time": "https://bookmuse-api.wanngo.com/v1/summaries/01a20091-2e35-74d5-b1a1-6ff2a9cce234/cover.jpg?v=2#b4d14f63f301357ce8fb12a39d0fa494ff0f468683ef4b486a486d199b42ce48",
+  "summary:a-brief-history-of-time": "https://bookmuse-api.wanngo.com/v1/summaries/01a20091-2e35-74d5-b1a1-6ff2a9cce234/cover.jpg?v=3#6f1cbc2b5368e8a2e0d7ceb28a24b2761ee8aaffeab204dd153d22d855b2251f",
   "summary:a-guide-to-the-good-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adc-993d-7c2a-a4f8-345e4636fc78/cover.jpg?v=1#07aec22334bd8a8a6dd1d2dca214933c819b875cd1fd0ef056e2706a99b35954",
   "summary:a-people-s-history-of-the-united-states": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ae-e2a7-7c30-976d-ada959810b23/cover.jpg?v=2#d28918baee3f644005ed1f7943d63d21afb96561cae5565880cf00875dc8a04a",
-  "summary:a-room-of-ones-own": "https://bookmuse-api.wanngo.com/v1/summaries/01a20155-e22b-798b-bd45-92fa8902e154/cover.jpg?v=2#8180fb48b7c456c465b7dfa6e93bbd810ae7905e7013cf7e21a5e1dad4dfd414",
-  "summary:a-short-history-of-nearly-everything": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-8542-79f5-8d44-9c617725bd84/cover.jpg?v=8#72a470832008d2286b50ca6997cc0b1fd377f81c0fcf41ba34c36c827114dea6",
+  "summary:a-room-of-ones-own": "https://bookmuse-api.wanngo.com/v1/summaries/01a20155-e22b-798b-bd45-92fa8902e154/cover.jpg?v=3#9c34bc50958273d9be329cd72c5cbf2b9cf3a0cd6fe02f14b8da7084165e6831",
+  "summary:a-short-history-of-nearly-everything": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-8542-79f5-8d44-9c617725bd84/cover.jpg?v=9#240b49226207ed6e8e2c7ce07549aaa51c430cc40ef843e6d5daa1425dba6341",
   "summary:active-listening-techniques": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f058-5367-756d-989c-a7e1feacac6a/cover.jpg?v=5#01f6803726eb6e2e834ec436147536259d837eba9cee6169fda7658bf6831865",
-  "summary:all-about-love": "https://bookmuse-api.wanngo.com/v1/summaries/01a201e0-8f2a-715d-8dc3-f3e76523d83d/cover.jpg?v=2#327ea0dd29dcb214916f0795700661f9ee30c034b0ebeb91f1a89e4e3bb867e4",
+  "summary:ai-2041": "https://bookmuse-api.wanngo.com/v1/summaries/01a26b25-7a25-787c-b3de-212f6a2d9185/cover.jpg?v=1#df33d53bd24940d8232c4ba37eaeaaa7937a8f5166a42cca4051e2a01964fa58",
+  "summary:all-about-love": "https://bookmuse-api.wanngo.com/v1/summaries/01a201e0-8f2a-715d-8dc3-f3e76523d83d/cover.jpg?v=3#ced8d27f28139a305899d923d8bcca06b1b1b450eb64f98d33c5dc6532e79df5",
   "summary:antifragile": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-4454-72af-a08f-56416e4ca0cb/cover.jpg?v=1#6641e2f85f3fa3972c667456cc171c86882579a81aa52f2d124d8032ba2ab60d",
-  "summary:as-a-man-thinketh": "https://bookmuse-api.wanngo.com/v1/summaries/01a2009c-4a1a-7699-bdad-ad9af7d3fe02/cover.jpg?v=2#1bbeb87e860a04dcf0e5fd6edbee6c8049922809b044dc1f17e5603850075cb5",
+  "summary:as-a-man-thinketh": "https://bookmuse-api.wanngo.com/v1/summaries/01a2009c-4a1a-7699-bdad-ad9af7d3fe02/cover.jpg?v=3#ce566d99a1815015a50f59fd4f42ad369badcd10e8b859b71a732fea2229162d",
   "summary:astrophysics-for-people-in-a-hurry": "https://bookmuse-api.wanngo.com/v1/summaries/01a201a6-2c92-74a4-8c1c-f3c3adf079d6/cover.jpg?v=3#c97b9862cf29e0062134c848acef5e51ec095172c231104e58b417bfa3a2fefd",
   "summary:atlas-shrugged": "https://bookmuse-api.wanngo.com/v1/summaries/01a201a3-7b23-7276-a531-fea02b638d97/cover.jpg?v=2#b32bacf4efe6ef5d3a6d3e6efc4a026e1141ba9109bb0543c67ec36a67250836",
-  "summary:atomic-habits": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e592-f9bc-7db6-9b14-27b316596bef/cover.jpg?v=7#40bd46acaf3be774b9ff14a146ad3ab64b236da155641ce11d0e813e7ed5e6b5",
-  "summary:automate-the-boring-stuff-with-python-2nd-edition": "https://bookmuse-api.wanngo.com/v1/summaries/01a20141-b584-7bb5-b44f-696e73e9fb6c/cover.jpg?v=2#cce18c777424990628c6aa6e43887b2d87e86055e896d7893fb6f83f255ac320",
+  "summary:atomic-habits": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e592-f9bc-7db6-9b14-27b316596bef/cover.jpg?v=8#474151a63a0fd11892b3511ab850e310afa091b08fda22c1abec3bc3e5b05d83",
+  "summary:automate-the-boring-stuff-with-python-2nd-edition": "https://bookmuse-api.wanngo.com/v1/summaries/01a20141-b584-7bb5-b44f-696e73e9fb6c/cover.jpg?v=3#96630eb12fea2b4192c0cfc3596bfc822a48ac5c688861319e681550b6bf9403",
   "summary:becoming-supernatural": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c3-13d4-7384-9be3-f0620ab50aeb/cover.jpg?v=2#c295d6553c8483712af0d9fba89c768af5c658f2e6d9c72ed15f8c272744f86c",
   "summary:being-mortal": "https://bookmuse-api.wanngo.com/v1/summaries/01a201eb-27f1-739f-9b06-8ba5229f4ead/cover.jpg?v=2#a33b277ce6cf0e31d3d52a7f898563bfaf2ee8df5b55ef2428267df56b1c96b5",
   "summary:biohack-your-brain": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-5814-70c3-97a0-599748977eb2/cover.jpg?v=6#010143a02aa9ce87088cd8f76d205c7c16fc05ad1238088b91edcec7c744a463",
-  "summary:blink": "https://bookmuse-api.wanngo.com/v1/summaries/01a20194-9c4e-7301-ac42-7e3745b8b871/cover.jpg?v=2#d85bd2e06e9962e5dceedcaed0ea29d0b999499f16e6821670cd575e76848db2",
+  "summary:blink": "https://bookmuse-api.wanngo.com/v1/summaries/01a20194-9c4e-7301-ac42-7e3745b8b871/cover.jpg?v=3#34980a5dc1de77614a86d5ff8ba1edd6d2edb68b60295daf5d692d9b9e306409",
   "summary:born-a-crime": "https://bookmuse-api.wanngo.com/v1/summaries/01a2016e-43b3-7a27-bee1-307e86b103d5/cover.jpg?v=2#f0fc91564426b58cbfcc4098e351c4f072166f4c7da3966d3a65538349238d86",
   "summary:boundaries": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c4-48c8-737b-a70e-df3c9f04a6ca/cover.jpg?v=2#7ada43efa0465344c637a11de05e8e0dd932d1b3a17d2ca952edc62c8d5df9b0",
   "summary:breaking-the-habit-of-being-yourself": "https://bookmuse-api.wanngo.com/v1/summaries/01a20177-dc0e-73e7-8c73-cb66ad8af3cb/cover.jpg?v=2#0917bd09b3de85442194a09c21e3cee74f8d4771c215c521aaa75ddbbbe48450",
   "summary:calling-in-the-one-revised-and-expanded": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f065-a8b1-7bd4-abee-bba305dcf8b4/cover.jpg?v=5#5247e6753d865da886bc10de4cee360d892a96887492c6a4013b0aaa2ee1a627",
-  "summary:can-t-hurt-me": "https://bookmuse-api.wanngo.com/v1/summaries/01a20092-72ab-73e6-8e10-13c071114488/cover.jpg?v=2#a8a8b4b55cfa2ac8ce9c0e11aa702b3d6b0d11db3ad9f669d4ca2ffaab030478",
-  "summary:capital-in-the-21st-century": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ec-f68f-7956-a0f3-a19d0200606b/cover.jpg?v=2#02ae4e16d472378d4527a83c39384cc2c1456d107954587d6e2a8df5c96c65b3",
-  "summary:cosmos": "https://bookmuse-api.wanngo.com/v1/summaries/01a20166-3615-77a3-908e-a4dd0f777e21/cover.jpg?v=2#d98f437812724ee6dd9228cde97123882a7567b0e3c3c63749c90f125992ae1b",
+  "summary:can-t-hurt-me": "https://bookmuse-api.wanngo.com/v1/summaries/01a20092-72ab-73e6-8e10-13c071114488/cover.jpg?v=3#6a38c4b08fb2d052d582d2c582359ea69245ea7f4c4cd2c78a848900a3ef737f",
+  "summary:capital-in-the-21st-century": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ec-f68f-7956-a0f3-a19d0200606b/cover.jpg?v=3#98b350a611f09b5d63c60d743d3930b8e661968039179651191d7738872fdd88",
+  "summary:cosmos": "https://bookmuse-api.wanngo.com/v1/summaries/01a20166-3615-77a3-908e-a4dd0f777e21/cover.jpg?v=3#a18de8028faa92583ff27dbba7c00c01b96a8837a69298449b7fbd3a06e8d053",
   "summary:crucial-conversations-tools-for-talking-when-stakes-are-high": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ad-e0a1-76a1-95a6-000beca2fc60/cover.jpg?v=2#cbd963bfd2439c0b3a5060d43a04befde0d11be821fa4ad2a4b2f3a4340b1775",
   "summary:cues": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f035-6819-7eea-a7e1-eb47c7d0d99d/cover.jpg?v=5#db483b5a6243cb07e054c4369237f6dc1183b4d39d04a80fd2306bd707fd3cec",
-  "summary:dare": "https://bookmuse-api.wanngo.com/v1/summaries/01a20199-4049-7489-9a55-142c5b7b14ca/cover.jpg?v=2#56b4ae6553e587cb12472559f3c6f74de67c49ca5550b7a53df65ad1ca5a8288",
+  "summary:dare": "https://bookmuse-api.wanngo.com/v1/summaries/01a20199-4049-7489-9a55-142c5b7b14ca/cover.jpg?v=3#d14ff3a650f3ac53488359d169f7bf489614d2731a8adf9bf37a96f47eb0605e",
   "summary:declutter-your-mind": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f047-c060-77f3-b849-4ed56ed8fd79/cover.jpg?v=5#3ab1be16e0e11d498507d70ac6ea4377d923363b2f631528e0a87607618f8cd4",
-  "summary:deep-work": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-5b74-7693-b83d-2c2b04add75f/cover.jpg?v=8#c7a17ac1e7014ca407798b9562e1f065d25eb326043d550fc4aea2d3c393f3fa",
+  "summary:deep-work": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-5b74-7693-b83d-2c2b04add75f/cover.jpg?v=9#17db4578995f2a3c8ddb0743a4fedc9a22248bd413e06a235e05991b9b092685",
   "summary:digital-minimalism": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef9c-c3ff-79d4-8c10-0b35cb33cc31/cover.jpg?v=6#17108a748ecb12b48c7ffb2e6d3b319d7a5a7553fab93c7010360900c417c1c4",
-  "summary:don-t-believe-everything-you-think-why-your-thinking-is-the-beginning-and-end-of-suffering": "https://bookmuse-api.wanngo.com/v1/summaries/01a2014f-11fb-7a60-b2ff-3cea9ece1b5e/cover.jpg?v=2#36eacf132e8e832e703d0625df2d9b3422126fab471d7783ffe494b8605b73e8",
-  "summary:don-t-overthink-it": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-60e9-780e-9e43-84b0f622ba3e/cover.jpg?v=6#b3441780e021b9158fb6e9a1365ff14a3a280821892c8f4d32ae96049d58a706",
+  "summary:don-t-believe-everything-you-think-why-your-thinking-is-the-beginning-and-end-of-suffering": "https://bookmuse-api.wanngo.com/v1/summaries/01a2014f-11fb-7a60-b2ff-3cea9ece1b5e/cover.jpg?v=3#bbc547f64f42ea04d61298e7b3de7afd46cc5b1cd58faaee3ac5f942e546242d",
+  "summary:don-t-overthink-it": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-60e9-780e-9e43-84b0f622ba3e/cover.jpg?v=7#f7a9f20f7cd40269a6553373bc95296fa6ba494f0fcafa8fc39f48f56cd1df02",
   "summary:dopamine-detox": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-9627-749c-9d5f-8891b4ba96d9/cover.jpg?v=7#640e6bfc44441e9ca5e8a240912d3ae98019ed865aab717b798889202081bdd2",
   "summary:dopamine-nation": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef91-4a9e-7307-ad1b-19ae5a285be9/cover.jpg?v=6#0fa4e11ce819d6498ad14225d13431ce4467c46151639d62d39251751ca47118",
   "summary:drama-free": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-640a-76d0-9795-d630cb40f369/cover.jpg?v=6#e8ed805911265627489f38f64c4ab2e1301583bb263b7429f1def1df19240723",
   "summary:eat-and-run": "https://bookmuse-api.wanngo.com/v1/summaries/01a2019c-c140-7287-aa4f-d8a85144997f/cover.jpg?v=2#d61b013485f0e39c7456336d5346b95b1388581cbb7f4c6739508217bcca2f75",
-  "summary:eat-that-frog": "https://bookmuse-api.wanngo.com/v1/summaries/01a2011f-0f61-750f-bc7e-0e23ca4801ad/cover.jpg?v=2#d9b9c3efa987a03fc789501a0ac21c8d19913a0f1ae6db51cdd617025884c1e1",
+  "summary:eat-that-frog": "https://bookmuse-api.wanngo.com/v1/summaries/01a2011f-0f61-750f-bc7e-0e23ca4801ad/cover.jpg?v=3#a3c3abd491e45f2546cd2ca40ffc8f018c256675e09553a791157aadbe0687e7",
   "summary:educated1": "https://bookmuse-api.wanngo.com/v1/summaries/01a201f0-6e79-7af4-abdc-48cb71573e0c/cover.jpg?v=2#a36d2361ba024b71cbcd1ddaa796455a501fb100a42c988163226c6b8f109d88",
   "summary:ego-is-the-enemy": "https://bookmuse-api.wanngo.com/v1/summaries/01a20178-b1bb-7985-9953-69875c4831f2/cover.jpg?v=2#c647a191cb1976f48282049c782d3a82cd928d503f50aec0a89d2edc8e099d53",
   "summary:einstein": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-5419-7a95-9b22-9b10708bf6a2/cover.jpg?v=1#70b7acfbae66e1fb11dfdb5fdf25c4e55217c5c61c9a8545769918e408d099de",
-  "summary:elon-musk": "https://bookmuse-api.wanngo.com/v1/summaries/01a20136-23b4-7535-a5cd-9bc0bce0ebff/cover.jpg?v=2#0498c4120e7f107468ee590f6b708320cda63829d115baa2563d3c8d79ae3c30",
+  "summary:elon-musk": "https://bookmuse-api.wanngo.com/v1/summaries/01a20136-23b4-7535-a5cd-9bc0bce0ebff/cover.jpg?v=3#918524be538c8dcda1b8f67bff0160a9d03427e50060c938fe1ee2247f9f88e5",
   "summary:emotional-blackmail": "https://bookmuse-api.wanngo.com/v1/summaries/01a201a0-ec64-7791-a08b-48fffc4341fe/cover.jpg?v=2#19326777f7a901559ccdf65b232e03e7fbb59fbe75738ecdaf7ab736592dde6e",
-  "summary:emotional-intelligence1": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-67a2-7c48-a5d0-ae63bed90422/cover.jpg?v=8#4947a31a6a5652732a8724159b6b1a951de3da76c4853594d1fac11438190166",
+  "summary:emotional-intelligence1": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-67a2-7c48-a5d0-ae63bed90422/cover.jpg?v=9#c8e796261cf6ea2ac6bd1e7ef90fd653eeb7264012447415d5f8e5e0869a82a9",
   "summary:factfulness-ten-reasons-we-re-wrong-about-the-world": "https://bookmuse-api.wanngo.com/v1/summaries/01a201f2-9c6e-7915-9ff1-e67a8f50911c/cover.jpg?v=2#a8800bd286170ab662d3a59ce05908fe99c2b3764ab793945106dfcb266e4173",
   "summary:flow": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-26c8-752c-897f-9db7eba0f1a3/cover.jpg?v=1#bffc9d70b24f7be80a516824d21d2094d5fca9e21761c83a01a2a46845e46d8d",
-  "summary:freakonomics": "https://bookmuse-api.wanngo.com/v1/summaries/01a2012d-c20b-7868-bde3-1f2595c18175/cover.jpg?v=2#6c02c8c393962fdfbb80ca9164029d378ef46e424f6b8a4cf91bdead440d26c9",
-  "summary:games-people-play": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013b-fe14-7dbb-87e5-dc920ccb8026/cover.jpg?v=2#b2462dc83e8f648138206750012239744148c4a2fa731c5e65244dd54554835c",
+  "summary:freakonomics": "https://bookmuse-api.wanngo.com/v1/summaries/01a2012d-c20b-7868-bde3-1f2595c18175/cover.jpg?v=3#2e6837f20608d28df7693da53b9cbd8ad924b927f06bfcc09a75fb45fa7d9174",
+  "summary:games-people-play": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013b-fe14-7dbb-87e5-dc920ccb8026/cover.jpg?v=3#c7d7b97f937579750defd4eabaf06ed1e455d888a491bfa007caaa246237247a",
   "summary:getting-things-done": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ae-dcc2-73cc-b319-2fb6fd794742/cover.jpg?v=2#97f2d3c0f2b0d6579abc882619d5195b4f12519910aad80cac47d9c0317752c6",
-  "summary:getting-to-yes": "https://bookmuse-api.wanngo.com/v1/summaries/01a201eb-2e40-7060-902d-6a11b1565386/cover.jpg?v=2#dadb6db12580e4098f88c85c843ce8877314e81592a03a1bfd69d3fdcac5bf21",
+  "summary:getting-to-yes": "https://bookmuse-api.wanngo.com/v1/summaries/01a201eb-2e40-7060-902d-6a11b1565386/cover.jpg?v=3#3476810c552d3dd3cdec14436eb97f3b5dc4d6c6afa7160387abaa2ac7da9845",
   "summary:good-vibes-good-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a201bd-38b6-7eef-b531-82c0e3c5e9bc/cover.jpg?v=2#632a98df5de617fa8d21a2d2cf65336d3f607c950994f57eaaffb1c39bbfba31",
-  "summary:grit": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ba-bc9f-76f8-84ec-7bdac2c77f5b/cover.jpg?v=3#327aeb9d37758007556ee676ff25fe7910d00419e76e9e5e22e6ab2179781431",
-  "summary:guns-germs-and-steel": "https://bookmuse-api.wanngo.com/v1/summaries/01a20105-f8ba-73b2-a81c-512da3ef44cd/cover.jpg?v=2#e5f75a4d6fb44b728fc8f5a46de23aebfd72f0a575e508d83bce4f1921fede1f",
-  "summary:hillbilly-elegy": "https://bookmuse-api.wanngo.com/v1/summaries/01a200a1-30f5-7d9b-90fc-0f7dad939cce/cover.jpg?v=2#14d1d81dc7edfeb77cd3fe0e948c514e288c6e7ca42059705872b5216e09bc3c",
-  "summary:hinch-yourself-happy": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c4-5638-754b-a06e-7378cb110799/cover.jpg?v=2#43a957db1e71ba228b30b9b6eaf53d82bcaebe2c733997190ab49743c32c6059",
+  "summary:grit": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ba-bc9f-76f8-84ec-7bdac2c77f5b/cover.jpg?v=4#64ffb7306ab27a790cf994ca0e0df25abef0ea5233de3c0b19b018030807b7ee",
+  "summary:guns-germs-and-steel": "https://bookmuse-api.wanngo.com/v1/summaries/01a20105-f8ba-73b2-a81c-512da3ef44cd/cover.jpg?v=3#55e3fd706ae5ce3ab242157a9c75353249236d089a5fb908239ca2b84d781ad3",
+  "summary:hillbilly-elegy": "https://bookmuse-api.wanngo.com/v1/summaries/01a200a1-30f5-7d9b-90fc-0f7dad939cce/cover.jpg?v=3#a49330bff6a3a5fd65dbe043792d8caceb06e47651b007563510aefe279f104e",
+  "summary:hinch-yourself-happy": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c4-5638-754b-a06e-7378cb110799/cover.jpg?v=3#23c52f879e8cbbad596885935094967bb95eb60349cdb9e2dda23e0cc83669c9",
   "summary:hold-me-tight": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efba-30a1-7b35-a6e3-3bb3f3e29a79/cover.jpg?v=5#76f0939fc1e0383672d46fe1aac6d81cff72ad5e5635da970aa2221a8a188610",
   "summary:homo-deus": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adc-b69b-7471-9c27-7c71dfd304ad/cover.jpg?v=1#0a839730d7496e17bc7c6ed0286357a0d6f1c96a8e5e60b9f458c6f1c0d9fa16",
-  "summary:how-to-be-alone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f048-d827-7beb-9f05-0d83b1f5a009/cover.jpg?v=5#94ab0fcdf26741f9f91982d753c9cba8ab41cf82d05cf9d19881dc495b54222f",
-  "summary:how-to-be-an-adult-in-relationships": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-6aa7-7dcc-97cb-24d677bd796f/cover.jpg?v=7#4834c45b598674da3cb300ee2e6216a5cb5a0153345d2148bd3b1d5d381bec09",
+  "summary:how-to-be-alone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f048-d827-7beb-9f05-0d83b1f5a009/cover.jpg?v=6#79f785e2dc841f68e075eecce125a2858de3803d56c5330f769516d7a117c428",
+  "summary:how-to-be-an-adult-in-relationships": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-6aa7-7dcc-97cb-24d677bd796f/cover.jpg?v=8#58a1799c8e08ae890a9a5f837288d55a0dafe3be22732a77bdb1e0ea7ee015b3",
   "summary:how-to-be-your-own-therapist": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f04b-de30-74f1-a698-6f24adcd504d/cover.jpg?v=5#f4e469903fe2d0444ff457bc4a64a16f656fcd672b378726965e1db33e419e4e",
   "summary:how-to-break-up-with-your-phone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f009-0464-7967-8bf5-b06a479965b1/cover.jpg?v=5#0469ce346dc5e6f9a370ee5662f8d2e754a428c05b9f2a51f1549f773b07e8a0",
   "summary:how-to-get-on-with-anyone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f074-c661-7609-b347-03dde930a33c/cover.jpg?v=6#0a1923e102c2ae79aec935d90a3c6a4c3dc4f094dda490e4e5fe066546879d0a",
   "summary:how-to-know-a-person": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f01e-bd08-7964-8789-1d2995eec07c/cover.jpg?v=5#01346d21bd2f235d57c6313db5df0c3cff9285ce18a936b74f535a2bbf2d9920",
-  "summary:how-to-make-people-like-you-in-90-seconds-or-less": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f01e-b89d-70a1-9423-53d618d0c512/cover.jpg?v=5#9ac9765f6f0bedaaf4310efcc8d6236b30b9d3036c6f2e335a436f0a3581dc87",
+  "summary:how-to-make-people-like-you-in-90-seconds-or-less": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f01e-b89d-70a1-9423-53d618d0c512/cover.jpg?v=6#0b1b3fab22863fd14f0ea5e2d81bb56db9a9b8cb875f81c813b54977bb783dfa",
   "summary:how-to-make-sh-t-happen": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-6e7f-74f9-ab93-74869e087596/cover.jpg?v=6#50d6fb4f4ed8fd8c852f6cb7433b3e61a048299e975be44fd1868548d87b6d1e",
-  "summary:how-to-read-a-book": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013e-41f2-7136-a186-fa576b243213/cover.jpg?v=2#fdc93a45fb6b536c79f3f2c96443e640ca6f0046350aea1edfa27f027b88a8b9",
+  "summary:how-to-read-a-book": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013e-41f2-7136-a186-fa576b243213/cover.jpg?v=3#0711bab41ff3d22342871259fea323f8f6893822d59d5aa8b57161efc2a8963f",
   "summary:how-to-stop-losing-your-shit-with-your-kids": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f072-9635-73c9-b510-e1dd08bbe42c/cover.jpg?v=5#6704bef97ca0b17252fcb1be29e9e72f00782277036528e5604c821ab46daca2",
-  "summary:how-to-stop-worrying-and-start-living": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-9970-7aa6-b4e0-b92ad49fe4e1/cover.jpg?v=8#54cc866d6c15f79ad9b576ad40bd9e8d43e57924ffd79f4b39d8050a83b2f6f2",
+  "summary:how-to-stop-worrying-and-start-living": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-9970-7aa6-b4e0-b92ad49fe4e1/cover.jpg?v=9#fa40dbf26e3e5e039b358378bca43c0952302f69805713a773ec9c78b280c923",
   "summary:how-to-talk-so-kids-will-listen-listen-so-kids-will-talk": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef9d-d102-7e3a-8c5d-04a7ad04f7c7/cover.jpg?v=6#06b61afb620b0d0da0509681e0f5b0644d7ab934edf1553418e72e936c281b01",
-  "summary:how-to-talk-to-anyone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-9f35-7165-b1db-dd8ecd554b0e/cover.jpg?v=8#aa20cfd1aae55856ef9d28002cae69a85240db3649543533ab53f5b3bf157310",
+  "summary:how-to-talk-to-anyone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-9f35-7165-b1db-dd8ecd554b0e/cover.jpg?v=9#97a53ad3da5c3fc606b2f09960dcecad6fa2527a30daa038dc14679f0e24e386",
   "summary:how-to-win-friends-influence-people-in-digital-age": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-71de-7bb4-9baa-33a3d2dbae3e/cover.jpg?v=7#bf994d42f99a4b1f7ccbf00f27b58dc0723188df64ce8e7f6d8b776f2a06f613",
   "summary:i-am-malala": "https://bookmuse-api.wanngo.com/v1/summaries/01a20189-36b3-7a80-9506-adcc06cec294/cover.jpg?v=2#b088347789f834c7cfb9b8c3077e395c88e98913cbea9c8e8db14d2d2ccacfb2",
-  "summary:i-want-to-die-but-i-want-to-eat-tteokbokki": "https://bookmuse-api.wanngo.com/v1/summaries/01a20118-e918-7bfb-b309-e6eb453fa51a/cover.jpg?v=2#8a4f16e54df57db81a13b652248bbaff082e254a319045dcbf5224604ecc960e",
+  "summary:i-want-to-die-but-i-want-to-eat-tteokbokki": "https://bookmuse-api.wanngo.com/v1/summaries/01a20118-e918-7bfb-b309-e6eb453fa51a/cover.jpg?v=3#0f5ffe31be3b926edbca6b3f4c439f1d5478c2c4ab1f8dbcdfecc1e382ec4457",
   "summary:i-will-teach-you-to-be-rich": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-9523-75d1-af21-5a993507b7d5/cover.jpg?v=6#5695b17c6e56e2e404b81a6bf347e1abd85049a93b131a30b3777388bb1add05",
-  "summary:ikigai": "https://bookmuse-api.wanngo.com/v1/summaries/01a200a4-cb93-7b65-bcac-956f76e68dff/cover.jpg?v=2#d77e39ea67323667530f33d013c2655edf57285bfbb1d7765591b570af63121b",
-  "summary:im-glad-my-mom-died": "https://bookmuse-api.wanngo.com/v1/summaries/01a20118-09cd-72b2-8e37-2b404068952a/cover.jpg?v=2#b73886a2dad3184ce41c333632b01d4d0b5140aa9056c84a63343a26581e2436",
-  "summary:influence": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-7a1e-7d5b-9c7a-c31d3050283f/cover.jpg?v=6#bcae5ad3178878d3845313f5cfd646bf6aed5bf7e01d1787cbd5ecb08c305da3",
+  "summary:ikigai": "https://bookmuse-api.wanngo.com/v1/summaries/01a200a4-cb93-7b65-bcac-956f76e68dff/cover.jpg?v=3#e16c02ea3baec5d6ceb3c9374b81319695ae4fd54f6e2e1457f60491d6c99686",
+  "summary:im-glad-my-mom-died": "https://bookmuse-api.wanngo.com/v1/summaries/01a20118-09cd-72b2-8e37-2b404068952a/cover.jpg?v=3#1260d67af88e5059bc259a3f6fe6cb585bcd354f067fe306d2f369d5f4a35c34",
+  "summary:influence": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e594-7a1e-7d5b-9c7a-c31d3050283f/cover.jpg?v=7#372547306110b83b3023d1d980b95aca41e62c9c51a07c3252a82cfa24d9fc83",
   "summary:invent-and-wander": "https://bookmuse-api.wanngo.com/v1/summaries/01a201d4-7228-7b37-a04b-b889298bdc08/cover.jpg?v=2#743b81d8d8713ca7f84c3147dd65bf8b5070ac830af41c3529531fee77ee96e8",
   "summary:just-listen-discover-the-secret-to-getting-through-to-absolutely-anyone": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f00b-16aa-733e-95b2-3c9868e16826/cover.jpg?v=5#4dd073de130720a891ee2df618ad6c42ec907a5b1437f80812badbc2a4d73c91",
   "summary:justice-1-hard-cases": "https://bookmuse-api.wanngo.com/v1/summaries/01a201eb-dbae-7028-862b-ca901a17592e/cover.jpg?v=3#75b1ff27fa9a4fc7fd93007060ab63b62d1d1938d1aee3486fc41c8dcb33477f",
@@ -225,24 +231,25 @@
   "summary:love-unfu-ked": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f072-91b4-7783-9bee-4fdb7ffce23e/cover.jpg?v=6#837ed5d0b4bb6eb3444fabed9970ac01671d3cffb21186414b27301d66270099",
   "summary:love-yourself-like-your-life-depends-on-it": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-14ce-7986-afa9-7354c676d7dd/cover.jpg?v=7#4efcabe01896371418b74ee5ab858d7dbcec70dd96a8486c7116fe3067829bcd",
   "summary:make-your-bed": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-077d-724d-bd9f-75f4ad46afd1/cover.jpg?v=6#30ccc877617b90bc10dbcef47858fc8c2e620d9e0baf953b4cd03a3f498c16d9",
-  "summary:man-s-search-for-meaning": "https://bookmuse-api.wanngo.com/v1/summaries/01a2008e-ab88-7015-a1cb-b6c332682d14/cover.jpg?v=2#99b691f6495ac2a9347401c059de52155d213cb9ed14650b6398bed3cb8d0dfb",
+  "summary:man-s-search-for-meaning": "https://bookmuse-api.wanngo.com/v1/summaries/01a2008e-ab88-7015-a1cb-b6c332682d14/cover.jpg?v=3#05163feabf874f766590d5a1defe7c1afaef4f56d12a3500b62360bb4cd1ad1b",
   "summary:mastery": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c3-0dc2-7899-a6dd-128a16f8bf59/cover.jpg?v=2#7109ab8336a22ba591f2cab8e39fca29fa19d858567df0367711f4fd54794559",
-  "summary:meditations": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-9c57-7318-8e8b-46984fe00e28/cover.jpg?v=6#81dc82843940ca6dcce3221df9db6f54f55162a8509d8a1538230b92b36d4d4c",
-  "summary:men-are-from-mars-women-are-from-venus": "https://bookmuse-api.wanngo.com/v1/summaries/01a20100-63bd-7170-b736-a0efd32ce504/cover.jpg?v=2#c9ea5843e3673150dddda26d11203512c0cebfc292d177565886c885db4a1ad2",
-  "summary:million-dollar-habits": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-1a4e-7810-b987-bd1dee316494/cover.jpg?v=6#cf1d405aa8c37ec91d5b3967d0c1ebc0f9d740c943d1976152935aa85d50fd37",
+  "summary:meditations": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-9c57-7318-8e8b-46984fe00e28/cover.jpg?v=7#cf47b46fc8ad3afe8044cc2254d234f0b90780c5ea76a21d9117d94b0048d759",
+  "summary:men-are-from-mars-women-are-from-venus": "https://bookmuse-api.wanngo.com/v1/summaries/01a20100-63bd-7170-b736-a0efd32ce504/cover.jpg?v=3#fbd32dc482899f7e9b7f068e890173329255ef6d9fae1cd5699804da5f89a221",
+  "summary:million-dollar-habits": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-1a4e-7810-b987-bd1dee316494/cover.jpg?v=7#d02b4602b1f8f351aed35f771c7d40436d70051752286f046d8f1b30d7fee112",
   "summary:mindful-relationship-habits": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f040-ca0f-749d-8b39-c95f8cbab669/cover.jpg?v=5#4baa99d1d441033c9daf8a383967de6dc1d8619df0c6dd714547ac39d952d4f7",
-  "summary:mindset": "https://bookmuse-api.wanngo.com/v1/summaries/01a20152-8ebe-716e-bdd3-104a5be704fb/cover.jpg?v=2#ed9061a7fe843d2d911bb98849a49fd1b2fb565e550aff95ea4054d25c04328f",
+  "summary:mindset": "https://bookmuse-api.wanngo.com/v1/summaries/01a20152-8ebe-716e-bdd3-104a5be704fb/cover.jpg?v=3#7ba1a76cce28dcea554c614f24a6f08d041f89495ec2b4a5323805dfd3430151",
   "summary:modern-romance": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efdf-4af8-785b-981c-9c94a8e03f92/cover.jpg?v=5#b7cfd4c47980382a3095a0b99416149e5f1b1483415d563eb82ec0405c215f67",
-  "summary:money-master-the-game": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-1e1f-7a48-bd32-cae1951564d7/cover.jpg?v=9#2a69eef8b8c40a89e77ef96398f20af2192b59ac87ef55ad10441c255eccd4c8",
-  "summary:my-age-of-anxiety": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-2158-767c-9838-c2b0def9d8fb/cover.jpg?v=7#c8a36788ee634cc0807de7898d2f7ad7a2b5b56fc1dcb729659e9f0dc542ce38",
+  "summary:money-master-the-game": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-1e1f-7a48-bd32-cae1951564d7/cover.jpg?v=10#856c18c2cd762d70babc04eefeb1b22c02a1074570c3cf763084ead463967746",
+  "summary:my-age-of-anxiety": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-2158-767c-9838-c2b0def9d8fb/cover.jpg?v=8#e1fb7b5672dfa80e61850722115e63ded1e120a14eb076015893cad1d61bfd48",
   "summary:my-inventions": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-fa8d-7d39-9bb4-347684166643/cover.jpg?v=1#20a0641a421c9a15d10b7a4a220efdc7051613541ff0e3576723012638ae623b",
+  "summary:naked-economics": "https://bookmuse-api.wanngo.com/v1/summaries/01a26b25-8010-7d1e-965d-d1611dc66b7b/cover.jpg?v=1#ce7ab4dc4c89cdcda228aa6779d3592ee0c33290db11b23440386ae58650f8b9",
   "summary:negotiation-hacks": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f06d-056d-7c69-8ddc-4eabe0debb37/cover.jpg?v=6#d2977a889ac28412ef3fbb5ca35b6f43178d4ceb93205a424ab422baa4b11787",
-  "summary:never-split-the-difference": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-0e41-753b-b006-58c4c3ba50da/cover.jpg?v=6#1bf82e8b43c8cfe411b15533c0fc19500e76f15c7362246532908770f0247033",
+  "summary:never-split-the-difference": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-0e41-753b-b006-58c4c3ba50da/cover.jpg?v=7#89ff2c2f0684784cc3162fbd8d68ad79123ea45a92f582784465cbf6c9b09146",
   "summary:nexus-a-brief-history-of-information-networks-from-the-stone-age-to-ai": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efc5-e2b6-7267-9870-b51841a1b964/cover.jpg?v=6#1dda7d088bd14612f5616193f222046640d0f43212249a994e75e99819aac14c",
   "summary:no-drama-discipline": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f013-3d80-7b7f-8e72-7a35d88fec48/cover.jpg?v=5#ff084caf0d3e7443d95fd56d96688a2df385934ff014b0158e15cacc9533c1ab",
-  "summary:no-excuses": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-260b-7206-9b62-59b5d704494f/cover.jpg?v=7#4932dee922de4d518454219bba4868b7a4ad9feeda44ceecb040860ddda725fc",
+  "summary:no-excuses": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-260b-7206-9b62-59b5d704494f/cover.jpg?v=8#51ce78744a3b743add270718c9534998707fd1b957fd7a2d5fde3eeca2b0a563",
   "summary:nonviolent-communication": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c5-235c-7564-8451-751e271984ab/cover.jpg?v=2#0e0c3ef2af1c86ec7a2344f7dccf8f8458e09b8c38a06caaad583e6e61aa4097",
-  "summary:on-writing": "https://bookmuse-api.wanngo.com/v1/summaries/01a2016a-d5bb-7bdf-8adc-6e34fb98aa84/cover.jpg?v=2#144e9f17674fb4e9241886787c3037ecc75ee5a735c4cc6fc6223c07e5730f7d",
+  "summary:on-writing": "https://bookmuse-api.wanngo.com/v1/summaries/01a2016a-d5bb-7bdf-8adc-6e34fb98aa84/cover.jpg?v=3#dae70d20b0ec79a8ce643b844014d15eee091d9c3911e9973b2ef34272cd912e",
   "summary:outliers": "https://bookmuse-api.wanngo.com/v1/summaries/01a20171-ecc9-747f-b334-23c72aed2a45/cover.jpg?v=2#0824f4dc658da1959264dd13a0dfe052686fd1701369aff882e6ffe2b2a3536d",
   "summary:outwitting-the-devil": "https://bookmuse-api.wanngo.com/v1/summaries/01a201f3-07cc-73c4-903f-2a3b5daa1b23/cover.jpg?v=2#938e4fc67b6b20ee99329972b4f4d56ef583230a1a7026fc0df7b35438bbef88",
   "summary:peak": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adc-a685-7659-930e-fe0020db429e/cover.jpg?v=1#e4d71ec7e204e5bbafbd37f63c01a5524f718073b5f8a1e7d65f5f23fc398b80",
@@ -250,130 +257,132 @@
   "summary:power-questions": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f02d-98c6-7049-a5a9-aa5fc17feadd/cover.jpg?v=5#4ee9aaf84b684d49f77c240398e2f4ede95c152cf14278bdac90ff7789d7bb8d",
   "summary:pre-suasion": "https://bookmuse-api.wanngo.com/v1/summaries/01a1effa-aa38-7ef4-a0c6-501d9cf0aa54/cover.jpg?v=5#022d2ba3903460f16796033654c2d00dff68d453fcde192ddc6883e000ee46c0",
   "summary:presence": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efc5-323e-7d90-9483-072b7ae3b0e7/cover.jpg?v=5#eda6dc07da44fb4451cf4d3e38747313402a8fd0e62ba708121bc21bcbc01539",
-  "summary:principles": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-fcab-79eb-a50a-d8d0cf2f5b58/cover.jpg?v=8#ed45d1d71398ed11acad359d86159d6c65327cfa0f3fdbf55367962968415f17",
-  "summary:principles-for-dealing-with-the-changing-world-order": "https://bookmuse-api.wanngo.com/v1/summaries/01a20123-8119-77ab-8361-96b436587c04/cover.jpg?v=2#7a6d08cbb37ea61aa92a0762ffbcf9e5c9d219d1bcb5179e9ac503a3290a2420",
+  "summary:principles": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-fcab-79eb-a50a-d8d0cf2f5b58/cover.jpg?v=9#c250b4d3729b8b568329167397140f37d488ca8647439d72b980ccc09824efea",
+  "summary:principles-for-dealing-with-the-changing-world-order": "https://bookmuse-api.wanngo.com/v1/summaries/01a20123-8119-77ab-8361-96b436587c04/cover.jpg?v=3#da5f87aed6bbdee4267dd1f72f86d577643f3749dfd887b3ffbf69e90b0419ce",
   "summary:prisoners-of-geography-ten-maps-that-tell-you-everything-you-need-to-know-about-global-politics": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-ecd1-76f6-8f1d-0af006a5a022/cover.jpg?v=1#bfa388d7720a55013db4fbd9baa4412003e1f33b948b05150b98ca781e28bd26",
-  "summary:psycho-cybernetics-a-new-way-to-get-more-living-out-of-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a2017d-622a-7113-84cb-3844a1bf27ce/cover.jpg?v=2#922bf1ed8dd15a6e2504854b4ee45335f53dbb9b26b2b980d32df47f2fe35237",
+  "summary:psycho-cybernetics-a-new-way-to-get-more-living-out-of-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a2017d-622a-7113-84cb-3844a1bf27ce/cover.jpg?v=3#60d4fa2368b063e14a8f2aeb3dd4c08a8f35cf7aa8176d32f580ea32e3601c0c",
   "summary:quiet": "https://bookmuse-api.wanngo.com/v1/summaries/01a2018b-1599-72f8-9209-92b806b11b46/cover.jpg?v=2#9a7ada575623a30f09cf8fece0cf6c34d5d9611d344243acfac0e9fdc96b73d5",
-  "summary:read-people-like-a-book": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-2980-7b01-aa25-294b528139eb/cover.jpg?v=8#cd4532db7a08b5a652d2e68398726fd3b4c0cbf14e107e40f8db3c88015765c1",
+  "summary:read-people-like-a-book": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-2980-7b01-aa25-294b528139eb/cover.jpg?v=9#cec4fb8dc785ed1b6aa9be3c63e0ff60b7eff3b65fecbde99bb8d0e8d25c1e93",
   "summary:reasons-to-stay-alive": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efa3-5e35-7a11-8857-f1287937ccdc/cover.jpg?v=6#4ffb923a4fa4c75ab51579aa2989c0aac18cbc2c9e448708579cf67a63f5ef09",
   "summary:refactoring-ui": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f31d-eb2f-7446-8692-2b5f236d1e6c/cover.jpg?v=4#7a35efeaa79751ba0189b941b0b4c6f60403f3ee31efb1156cf88b8c79fd13f6",
-  "summary:rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-a8f2-7328-9116-d6b8354b8a9a/cover.jpg?v=7#950b57ff6d3883ffdd7229f94ee38ff45f4aaf46582f22df3567c322a9ece09f",
+  "summary:rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-a8f2-7328-9116-d6b8354b8a9a/cover.jpg?v=8#410f9e01ec8e76fd981bf59a42b9061351e39d6e123dc90f4a7bf51db80ec3fc",
   "summary:salt-sugar-and-fat-how-the-food-giants-hooked-us": "https://bookmuse-api.wanngo.com/v1/summaries/01a20180-1ffa-7c06-be00-340f7ca941f9/cover.jpg?v=2#db972990794bd7b3188802735eacdf5dab1e4b3d5147b1a71fcb1b8d23b3f16b",
-  "summary:sapiens": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-0409-72f7-aef2-925409483ca4/cover.jpg?v=7#762c0418eb91ada0c8c6e621448522b9dbc00a6b8b1efb81db5e1e0abf0197e5",
-  "summary:scaling-up-excellence": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f055-9e41-75a0-8895-7b19cfef7b31/cover.jpg?v=5#ef2474aff5dba02dcb22869ff67ff56bbf6fcd75ad3bf26224f0352a6290a6b1",
+  "summary:sapiens": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-0409-72f7-aef2-925409483ca4/cover.jpg?v=8#0d11a64a77a1561c16617f2966df3408c75517a26215d7c45126f4f0f6d5bbb9",
+  "summary:scaling-up-excellence": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f055-9e41-75a0-8895-7b19cfef7b31/cover.jpg?v=6#dd22d3aafa1c084ec7a244744e8e4330a9e84fe1006c80284440755d41166b65",
   "summary:scrum1": "https://bookmuse-api.wanngo.com/v1/summaries/01a1eff0-db94-7ec3-b42e-ee1776eb75a9/cover.jpg?v=5#d146dd78ea92cf4f591bcc6f89b4a57745d93193fb6e6affc6dde794ca9099b9",
   "summary:set-boundaries-find-peace": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efcd-946e-7de9-9024-a14081cf2464/cover.jpg?v=5#f92ed596625d255a22af4f312f779f53f5aa1b0ec1eca2fcd1827c581ef5f561",
-  "summary:shoe-dog": "https://bookmuse-api.wanngo.com/v1/summaries/01a20167-807a-7b9a-b6fb-4ad41a1f19a4/cover.jpg?v=2#9f09c2018045710a816cc0a4874ce12f84b540cf368f52f39ead0f36efd750ab",
+  "summary:shoe-dog": "https://bookmuse-api.wanngo.com/v1/summaries/01a20167-807a-7b9a-b6fb-4ad41a1f19a4/cover.jpg?v=3#8c5630f8f5e6676005ff83a08c05f263bced71aa8f6e12dd395919918487dc69",
+  "summary:silent-spring": "https://bookmuse-api.wanngo.com/v1/summaries/01a26b25-860a-74d7-be0b-54c9d750153b/cover.jpg?v=1#a29b3d7045b23ef808bef88232a0340ec4f2d081ff05af37dd81646dfd438d02",
   "summary:single-on-purpose": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f00d-5010-79af-9d04-bc82c1b93619/cover.jpg?v=5#df861eb4544c97cffdd521b0ab06fdab4f12e809035de70a1dde7c8408a9f839",
   "summary:speed-reading": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f055-2d21-7785-ad21-16ab212ad886/cover.jpg?v=5#269f2725b4270c0572a677dc830bc943767de9fafaa8b66953c98e07cc67b054",
-  "summary:start-with-why": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-161b-790b-afe9-e4dbd5ff7895/cover.jpg?v=6#59f9faefc9f47216760fac98cd1d232a8b0a43afced0d7a4c75fd5b72ab674a5",
-  "summary:steve-jobs": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ec-f174-73ce-83d9-ab0b4f72ad1a/cover.jpg?v=2#2b42f23fbe6b75a53c05fef958e27ed6629a3e589cb79bb47ea1ff5484c33a73",
+  "summary:start-with-why": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-161b-790b-afe9-e4dbd5ff7895/cover.jpg?v=7#dc90544091fc0631ad80210f8f79c6eddcb1df3467529f69451e228d9b915be2",
+  "summary:steve-jobs": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ec-f174-73ce-83d9-ab0b4f72ad1a/cover.jpg?v=3#ccdfe1b59cc60afc7ce030a691c3909cb5cc3b5c17802c71b5cfb24b82b53fc5",
   "summary:stolen-focus-why-you-cant-pay-attention": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efb5-08f8-7e0e-8930-75dda4cde83f/cover.jpg?v=6#ee8ae121ef7b7104958cec31f7c89b746b9a24a308fec47fe158b9ea7a599908",
   "summary:stop-checking-your-likes": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f062-68c4-7a08-999c-09d5cc67e0de/cover.jpg?v=5#f5c9d39cf26b83d0938c777d32b38f873fc05aeec8c34572a7db2804e62b38b9",
   "summary:surely-youre-joking-mr-feynman": "https://bookmuse-api.wanngo.com/v1/summaries/01a2018f-b08a-7edd-810f-f35ede5692d1/cover.jpg?v=2#55fe9bf20876e3863ab7fbea4fc3f7b0903e31625e01ed2e9307d2560797ca82",
-  "summary:surrounded-by-idiots": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013a-aadc-7d3c-b137-31a593d40434/cover.jpg?v=2#1ac548b0df30af73c6dbbc21ad19aceb12c3eac1a2feac271463494605d0111d",
+  "summary:surrounded-by-idiots": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013a-aadc-7d3c-b137-31a593d40434/cover.jpg?v=3#5e25c4856ae03c2e9a1861470e93181b51aef17bc9f4bd25998bd8719e8552c2",
   "summary:talk-like-ted": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-f285-7925-be21-2560433e2768/cover.jpg?v=7#fcb8cf1078f5f83dbbcd0a9a398dbfa27a58ab7047ff606a325f2a95b1eaa197",
-  "summary:talking-to-strangers": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-2ce8-70e3-afcf-4101da6f1651/cover.jpg?v=7#2ef3632a661ba6a19cea1a77fec4ee023e19ea391ac9f85ef01ef81ae5180a8b",
-  "summary:team-of-teams": "https://bookmuse-api.wanngo.com/v1/summaries/01a2014e-c7a9-77fd-a1ee-da9d9126a8cd/cover.jpg?v=2#7cb347780498779d194b83392e492b5ec407f77c3c8cd261da6bc46e7b79ac57",
-  "summary:ten-arguments-to-delete-your-social-media-account-right-now": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-c822-798b-80b7-b83229b74f8c/cover.jpg?v=6#18a62186b89911cb6557541bca9e41681e3d02dd2e642edd6eae66cffe51fbd5",
-  "summary:the-10x-rule": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-2589-73f6-86ac-7777fb016840/cover.jpg?v=6#dc347f8b92c75322f097e884fda76e0781edb4b9ae26831801baaf86ba3532c3",
+  "summary:talking-to-strangers": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-2ce8-70e3-afcf-4101da6f1651/cover.jpg?v=8#c992f04fcbaa29dc7866fabf88bb440879b9d6681f1f1dd98d5f20e632045837",
+  "summary:team-of-teams": "https://bookmuse-api.wanngo.com/v1/summaries/01a2014e-c7a9-77fd-a1ee-da9d9126a8cd/cover.jpg?v=3#997cf8ddf389e3c4c4d21fb2678d13a892ecdc1e5425fa7fbbd1469852e78cf3",
+  "summary:ten-arguments-to-delete-your-social-media-account-right-now": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-c822-798b-80b7-b83229b74f8c/cover.jpg?v=7#c8aea04b07b08fde87b9ceaa3c08ca54d2a28c8a7d261d0e06b2530b11198e43",
+  "summary:the-10x-rule": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-2589-73f6-86ac-7777fb016840/cover.jpg?v=7#f4ad53a35fa9a933865df0fca16d9aaefdfbb9f07df90d341dcf37c4b1692eed",
   "summary:the-11-laws-of-likability": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f05e-dba0-71ee-8c40-fb8eef82f9ac/cover.jpg?v=5#647af04413b1cf7a38fbda4ef74a1cf71e16b49925c22a69294f1bfce1fde3f5",
   "summary:the-15-invaluable-laws-of-growth": "https://bookmuse-api.wanngo.com/v1/summaries/01a1effc-8206-7b1f-bb80-bddb4220b9cf/cover.jpg?v=5#90edc6bfc6c77fd19cb7e6dfdf3b554c672dcd845c12dc83e87eff55e63497e7",
   "summary:the-2-hour-job-search-using-technology-to-get-the-right-job-faster": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f03c-cfc9-7454-a01f-fe0d2087b404/cover.jpg?v=5#b00454488f94359dd214574daf5b10bb97176eae377a2d0a39597ee858b82ae5",
   "summary:the-4-hour-body": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efdc-1cb3-79c5-91b5-d4e9175a6e7f/cover.jpg?v=5#b62abfc770dc3f355a62d29c39fb98ebd2d50e3462ae8993c8f979d4676a4ffa",
-  "summary:the-4-hour-workweek": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-f826-743b-a2a5-89f76fc36e66/cover.jpg?v=6#4be63759e9da5507f25b49b4000d041bc8b564409daafdea7a36fea428b4ab5d",
-  "summary:the-48-laws-of-power": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-af0a-71ad-adcf-b3055770096e/cover.jpg?v=9#2fb7007ceb7d68986b6c266cf815b0c662b5f74a2db0b57ffa2121f5a642b5bf",
-  "summary:the-5-am-club": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-b5b7-7210-9964-3a74f5113a2a/cover.jpg?v=8#40ed3987a5af2226eadd864f2a357105d2db6f508e8b933e95d70cda6ba9ff3b",
+  "summary:the-4-hour-workweek": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-f826-743b-a2a5-89f76fc36e66/cover.jpg?v=7#4b8b22b63a41442928cb453823d5cbf8486e1f9be2352883644873b71a17815e",
+  "summary:the-48-laws-of-power": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-af0a-71ad-adcf-b3055770096e/cover.jpg?v=10#cf90ea24e9bfe2bc843ea945573d11be51244abe10f8dafb295981d1d214d2bd",
+  "summary:the-5-am-club": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-b5b7-7210-9964-3a74f5113a2a/cover.jpg?v=9#d57850bb24409b28ec77859a3b0cb451cda0c271a176ce09a46e689ff0ec09d5",
   "summary:the-5-love-languages": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f01e-c33f-7c66-9c36-eb9992a37e10/cover.jpg?v=5#e8589369718cc7b431c9b5fe45da1ca1ff281411b74fa898b91fac6cce323d08",
   "summary:the-5-love-languages-of-children": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f013-392b-759a-bbee-050116b8fdb4/cover.jpg?v=5#0e93bd0e6cb155e09a1140fcee292611030317e2de9a341c4708a67fc078a3ad",
   "summary:the-5-second-rule": "https://bookmuse-api.wanngo.com/v1/summaries/01a1eff4-df33-7829-8fc6-2dc2c2271205/cover.jpg?v=5#d0dc5fc382c563ddfbe3f9d75055750437bd1c9866632fb1607e49ff0653a9fb",
-  "summary:the-7-habits-of-highly-effective-families": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f035-7196-7c73-82cb-57a0004c1311/cover.jpg?v=5#b0f6e1f788eeb2fa556da637ef195543c0ff2c5cff98cafa017ff3253ceed236",
-  "summary:the-7-habits-of-highly-effective-people": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-b943-7ce7-9782-d4031bdfd8c9/cover.jpg?v=8#3f1862939d121a75ff30539865e03d753721cc05c3f697a0fb2d1abeb1e854b4",
-  "summary:the-80-20-ceo": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f074-c201-7ef7-8e93-be080f024ddc/cover.jpg?v=6#3d294a5d992fa1994f1e94bc83462955c9f5925ac164849096b842823ecb6ee8",
+  "summary:the-7-habits-of-highly-effective-families": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f035-7196-7c73-82cb-57a0004c1311/cover.jpg?v=6#41f6dd290d6b863b85e28df8b700ccc02bd166cafb5cb1464ce331900fb086e7",
+  "summary:the-7-habits-of-highly-effective-people": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-b943-7ce7-9782-d4031bdfd8c9/cover.jpg?v=9#f8216729fd26fbf21bb92932abf0a703e3310b984ad27169e0204afecf19f322",
+  "summary:the-80-20-ceo": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f074-c201-7ef7-8e93-be080f024ddc/cover.jpg?v=7#a08dd8bd198c25058bca6c2a4e53c76446af1c5b01a52eedd4e645b6e35b74c6",
   "summary:the-80-20-principle": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-326c-7670-88c2-706167656445/cover.jpg?v=8#799313c6c2dd5a34541a9f182e1f30166752278d9cbfe8c4ceef8dc327b1e5c2",
-  "summary:the-anxious-generation": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efbf-b93b-7a9e-998a-537d1c35ec11/cover.jpg?v=5#ee5cb481504818e14eb7364984fdd6d0114eab698153dde7f74ffb0abc6acdeb",
-  "summary:the-art-of-loving": "https://bookmuse-api.wanngo.com/v1/summaries/01a20162-0b67-747c-8d0e-9eb729d21f86/cover.jpg?v=2#b465436ab7ea8c10f3b3f7f20bec22784dbb0b4e7e90f27e730e9f8564700668",
-  "summary:the-art-of-reading-minds": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efaf-ef60-7b11-99ba-4f7cb5834f7b/cover.jpg?v=6#4434b6d6945bd5c9aa67818b4c4694f1b2888e13b9f0b857bba9adb57be9cdac",
-  "summary:the-art-of-seduction": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-35d1-7f34-9c2c-8d7749562cf4/cover.jpg?v=9#285de00cec9c9439abb8b69cfe4d3995f63c5465afe3faf2833c60cd11056bb0",
+  "summary:the-anxious-generation": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efbf-b93b-7a9e-998a-537d1c35ec11/cover.jpg?v=6#7a43e428381c32806f08a8ebd3b834d5cd325c47fb79d4e05f6039e47e8ba020",
+  "summary:the-art-of-loving": "https://bookmuse-api.wanngo.com/v1/summaries/01a20162-0b67-747c-8d0e-9eb729d21f86/cover.jpg?v=3#d79aa73b6b6a8ff384762c435e04d18a975b6f40f55f3089675bc6d98e70350b",
+  "summary:the-art-of-reading-minds": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efaf-ef60-7b11-99ba-4f7cb5834f7b/cover.jpg?v=7#448322172cce1b5e7db67005deb5c6888df0bfad57faa4380f2c5f6a5d311896",
+  "summary:the-art-of-seduction": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-35d1-7f34-9c2c-8d7749562cf4/cover.jpg?v=10#d17791c615c32bf548b42dcfa10991a282c85dd42496e3c21df7f5dd6864bf7f",
   "summary:the-art-of-stillness": "https://bookmuse-api.wanngo.com/v1/summaries/01a201d5-40b3-73e7-b37d-f7ff31a6d069/cover.jpg?v=2#93bdf0f43b91fc1ac2fe7793466f138bbc80e68148a6c86aa8bb3ff15ba475ca",
-  "summary:the-art-of-war": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-b2d5-7f11-a4a5-d5c5840a5247/cover.jpg?v=6#ed3e1a77c1d17486b6aa27a1ea2689938d4ea40d28375572f0aaaff04e6dfdb0",
+  "summary:the-art-of-war": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-b2d5-7f11-a4a5-d5c5840a5247/cover.jpg?v=7#f1861b441441e68a9c0e45e5ac4512fc332c86969ffef48eaf350be6459094ed",
   "summary:the-automatic-millionaire-expanded-and-updated": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f064-cf6e-7f0c-b63b-90b181068736/cover.jpg?v=5#165b9a57fbf50e0c4747d8b4ff08e0cd56cb8fd7d24bb8746de3fcbc9c84bab9",
-  "summary:the-bhagavad-gita": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ac-08e6-7d71-bfca-d73d4532a396/cover.jpg?v=2#8f23585d66f68e208f8b127129ca739fe618a7feb3373d79fecddeb4898e51b3",
+  "summary:the-bhagavad-gita": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ac-08e6-7d71-bfca-d73d4532a396/cover.jpg?v=3#736be07e98494cd729392f725935dd679c21176fb1a2f956f635f7d4be1d0e75",
   "summary:the-black-swan": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-3e1d-7858-80ea-49a120883ff9/cover.jpg?v=1#cd747f307afb7276f436863f9f6c326feb546a478c0ebe15b40a3961ba174317",
-  "summary:the-body-keeps-the-score": "https://bookmuse-api.wanngo.com/v1/summaries/01a20140-81e3-79eb-b1cf-bbfb5a42ec25/cover.jpg?v=2#f38fe3022ac5db5cac87510b760eb7f55e303422e2767dbbf8565468e2f17b6b",
+  "summary:the-body-keeps-the-score": "https://bookmuse-api.wanngo.com/v1/summaries/01a20140-81e3-79eb-b1cf-bbfb5a42ec25/cover.jpg?v=3#8af47765d218d673b8a976c4ecf0194507ff59b9fdb3d2c3963847371953a076",
   "summary:the-book-you-wish-your-parents-had-read-and-your-children-will-be-glad-that-you-did": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-3ac8-7744-b5d2-f4376507aa02/cover.jpg?v=7#73bc0c554202da6fa3f94e66c63bd1dbeb968e392ad6ffa05f0b870397001ebc",
   "summary:the-charisma-myth": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efad-62f3-7baf-b798-63968988f68a/cover.jpg?v=6#55c9aa64abd5761ecd7ef56ffc7df6fcc953629c29a60d7d9a849501cdf792d6",
   "summary:the-code-of-the-extraordinary-mind": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efd8-c311-750c-a894-3fb2b33e65eb/cover.jpg?v=5#db701558a1c6f2499b49f223111ae6879ddf80492c14fb8ee09ffa3ed09996b4",
-  "summary:the-courage-to-be-disliked": "https://bookmuse-api.wanngo.com/v1/summaries/01a200a5-3259-742f-8ebc-86010bcfed6e/cover.jpg?v=2#3b73dec297d84df29247b73c92c89cc14adfa54cf57790851df45109316ec670",
+  "summary:the-courage-to-be-disliked": "https://bookmuse-api.wanngo.com/v1/summaries/01a200a5-3259-742f-8ebc-86010bcfed6e/cover.jpg?v=3#9ee3cd713fafd13a1b27bdcdc50115dde58d0584702bc9c0a31c739b66d325a9",
   "summary:the-danish-way-of-parenting": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f047-3aa8-79c3-b23f-5241957e31ec/cover.jpg?v=5#927c4d4fed51aa99ef188c786b8a2285f6e970f0fb5093c6e47adccfea4cae67",
-  "summary:the-design-of-everyday-things": "https://bookmuse-api.wanngo.com/v1/summaries/01a200d9-1aa9-79ae-8227-fd7ef3be8d37/cover.jpg?v=2#95db05a9b05db1d20a89a84095b0c0f0af15fa5734110db8105738cc3450d260",
+  "summary:the-design-of-everyday-things": "https://bookmuse-api.wanngo.com/v1/summaries/01a200d9-1aa9-79ae-8227-fd7ef3be8d37/cover.jpg?v=3#c205730c8c7e9d81711267797a511ccfa1f86335466b36fd821f2b924560e801",
   "summary:the-diary-of-a-ceo": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-cfbf-7b0b-a154-87b54dbb02cd/cover.jpg?v=6#a17b65dba644d2915258373bbf0f049c693b8f6ea123ce3d1a7f51bf28b898d6",
   "summary:the-fire-next-time": "https://bookmuse-api.wanngo.com/v1/summaries/01a201b5-f64f-7c94-9907-9a5dbfbe157e/cover.jpg?v=2#e7beea1c736dcbeb079f78a3892f1172051c743ec83a3fc10cdf7f74cfe8bf1e",
-  "summary:the-four-agreements": "https://bookmuse-api.wanngo.com/v1/summaries/01a20116-8389-7ecc-84a9-6e03811d0f28/cover.jpg?v=2#74a318e82d407a6c11d1288e05011cf6010f806534e6a781a245e4c46b32b55f",
-  "summary:the-good-life-lessons-from-the-world-s-longest-scientific-study-of-happiness": "https://bookmuse-api.wanngo.com/v1/summaries/01a20155-376d-7206-bf61-fef696e87728/cover.jpg?v=2#4b6e575b948848a4693d845d47487f09416165e112381a6c95c18c7a663b98ed",
+  "summary:the-four-agreements": "https://bookmuse-api.wanngo.com/v1/summaries/01a20116-8389-7ecc-84a9-6e03811d0f28/cover.jpg?v=3#4e6d1b5c9c65fe539b0d9ff8bff56d4d05af399085a296f409e55af40678f12a",
+  "summary:the-good-life-lessons-from-the-world-s-longest-scientific-study-of-happiness": "https://bookmuse-api.wanngo.com/v1/summaries/01a20155-376d-7206-bf61-fef696e87728/cover.jpg?v=3#717ef478bef7948cf0b14ab45e73c5b2ec3a2f779f052b0edc7ed7bc9fc268b1",
   "summary:the-great-ceo-within": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f053-55fc-764d-a180-cd1b2131bef7/cover.jpg?v=5#4775e7c913cb7aa5becab2e3d20964592fe1a1199f94abb152b840d918dbf21f",
   "summary:the-immortal-life-of-henrietta-lacks": "https://bookmuse-api.wanngo.com/v1/summaries/01a201cd-f21d-74cc-ade3-7e6f83d306fa/cover.jpg?v=2#953553764b89874e48327c8066a94896071d70119e1a6e7f5790b2896c0c08e4",
-  "summary:the-intelligent-investor": "https://bookmuse-api.wanngo.com/v1/summaries/01a2009e-2d1d-77ab-8320-4028ebdd5976/cover.jpg?v=2#7d7940454fb0b1423d26ddde27ab4bd24897155f0e7f1a14e2c1ace89f1e1954",
+  "summary:the-intelligent-investor": "https://bookmuse-api.wanngo.com/v1/summaries/01a2009e-2d1d-77ab-8320-4028ebdd5976/cover.jpg?v=3#dae74269be7fdc0dad2a9d6829020a91b03a8e69394279a2eda3e8b98ebada21",
   "summary:the-last-lecture": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-db39-7bb2-92fb-604b7ccdc418/cover.jpg?v=1#4911b09347059faa6e2d21fd47ecabb2eddbe290abce79053d0f5c5a5034ed4b",
-  "summary:the-laws-of-human-nature": "https://bookmuse-api.wanngo.com/v1/summaries/01a200fd-a775-7334-9f40-6aa755643680/cover.jpg?v=2#a69ebc60154169c877484a2f450859990b8d6522c4ce600e9c43d7b148e01921",
+  "summary:the-laws-of-human-nature": "https://bookmuse-api.wanngo.com/v1/summaries/01a200fd-a775-7334-9f40-6aa755643680/cover.jpg?v=3#5c38469bf05e40f21dbb151690e45a748629565119dfe64500f2babe1d1661d0",
   "summary:the-lean-startup": "https://bookmuse-api.wanngo.com/v1/summaries/01a2018e-218f-7efe-bc84-fd473d42e792/cover.jpg?v=2#abf3334292836ce96f6a2a591b5a4cecec1bd59ffc91f3f40fd319180ceec17e",
   "summary:the-let-them-theory-a-life-changing-tool-that-millions-of-people-can-t-stop-talking-about": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-b892-7d0e-b4a1-368631909514/cover.jpg?v=5#97a51cfe1bc04955d6e2b89a48d366de45a87221b7785e79c0ce9022f5506405",
-  "summary:the-magic-of-thinking-big": "https://bookmuse-api.wanngo.com/v1/summaries/01a2010a-a7c5-70f2-a5e6-9dc1e4017398/cover.jpg?v=2#ceafd05622437335c0fc957737fcaaf33682b19730b24fad29f10851fd95ef55",
+  "summary:the-magic-of-thinking-big": "https://bookmuse-api.wanngo.com/v1/summaries/01a2010a-a7c5-70f2-a5e6-9dc1e4017398/cover.jpg?v=3#f99b898e3ee6a6135bf8336b483d4f3403be1427684cd741b433ca17d6f58efb",
   "summary:the-man-who-mistook-his-wife-for-a-hat": "https://bookmuse-api.wanngo.com/v1/summaries/01a20184-6255-7023-b0dc-4953f29364ba/cover.jpg?v=2#ce5094e5a40f5f83d525c6fdbcbd3affcfdaff503a1f2d6ac78fc4e985955a14",
   "summary:the-millionaire-next-door": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ae-d33e-7273-af34-9af1f5d3d5b6/cover.jpg?v=2#dcbd0ad510984b61da6b259f54ac5ab557807c63b9830a606948253ec5500250",
   "summary:the-mind-gut-connection": "https://bookmuse-api.wanngo.com/v1/summaries/01a20196-a712-7ecf-bcf8-1e7d424a44b8/cover.jpg?v=2#c1f532a3c579012b219a07223926d82d328d46aac175be4ad8f97b233dbcfd1b",
   "summary:the-miracle-morning": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8e-1786-70ab-8f08-74fd67fa3581/cover.jpg?v=6#9288b795a69b79fef40a549552865cc2f2c83fdbf705cff02caa33ea0c1e158d",
-  "summary:the-monk-who-sold-his-ferrari": "https://bookmuse-api.wanngo.com/v1/summaries/01a20128-72c4-7502-961f-e23040fa1953/cover.jpg?v=2#1cd1abde3aff85df4ed49d4c3106bdc9deb7112406f197d16cdfdfbd68ac97a9",
-  "summary:the-mountain-is-you": "https://bookmuse-api.wanngo.com/v1/summaries/01a20150-4a4d-7eb2-bd74-28db4ad23219/cover.jpg?v=2#bf9e86499800cc269b47a8ff9703d4b879837ebfd05692448fb6a4825f501d80",
-  "summary:the-next-millionaire-next-door": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c5-1b2a-7206-b959-2aff07cc03c0/cover.jpg?v=2#752339e57ddf3445b1e306816c243ee0d861cc05dadb97f2aa6964379fc08957",
+  "summary:the-monk-who-sold-his-ferrari": "https://bookmuse-api.wanngo.com/v1/summaries/01a20128-72c4-7502-961f-e23040fa1953/cover.jpg?v=3#60d3da81ad23accf28ebf59958e5e2d8dae5b58369f8549dbdd55b4f04e8c599",
+  "summary:the-mountain-is-you": "https://bookmuse-api.wanngo.com/v1/summaries/01a20150-4a4d-7eb2-bd74-28db4ad23219/cover.jpg?v=3#fe00a38edf8f593ec39027db036b09f2c3a39d5be43e48281846935ba79ffe74",
+  "summary:the-next-millionaire-next-door": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c5-1b2a-7206-b959-2aff07cc03c0/cover.jpg?v=3#84945dd0367393f971def61e086c2aadfed7de7e38449914e754b43ef942efc1",
   "summary:the-obstacle-is-the-way": "https://bookmuse-api.wanngo.com/v1/summaries/01a201c4-4efb-7daf-b7a9-35c3c75cddd2/cover.jpg?v=2#a88b6d20faf7f8029013c8dce0f19e95028d48d05627780aa531564c835a8ae4",
-  "summary:the-omnivores-dilemma": "https://bookmuse-api.wanngo.com/v1/summaries/01a200b4-0afe-72b7-bc0d-e9a463c3b353/cover.jpg?v=2#5d1bdd87795add4349d6d3b071e018c78cf0d250c95a8b21e21e66e4940dd2bf",
-  "summary:the-one-thing": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-dc37-719e-9366-ab83159651f5/cover.jpg?v=8#51fd2aa087cd98636e3edf5c54ab793bb0c1c9eba4c3483d1d2cf51afa9ab17f",
+  "summary:the-omnivores-dilemma": "https://bookmuse-api.wanngo.com/v1/summaries/01a200b4-0afe-72b7-bc0d-e9a463c3b353/cover.jpg?v=3#7484941a963337a0420068556cbf6d907b6824dd045182c7ad2e2f4a383430de",
+  "summary:the-one-thing": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-dc37-719e-9366-ab83159651f5/cover.jpg?v=9#9fe408ea76b8197ad274c3e559da3f46c785229057dc8679097760d10c82c0e7",
   "summary:the-personal-mba": "https://bookmuse-api.wanngo.com/v1/summaries/01a201cb-d72b-778c-b36c-ea1af599571d/cover.jpg?v=2#ddf475d819a9c5e00574633c1374f753f9a907eae9c5d0e5710193983ef5b2a5",
   "summary:the-pomodoro-technique": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f03b-6116-7af6-9495-b85f9899f8d1/cover.jpg?v=5#7efc6a02ace57f2019d03d8590f3ac591088d50f1de4a61a65ecfb5aab77723b",
-  "summary:the-power-of-habit": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ea-8a73-76d7-b5c2-e91e310dbe5b/cover.jpg?v=2#ae6241f89561aefc515e8c57ac5642c37e9f39b071891e1e06420fc4ecb6424e",
-  "summary:the-power-of-now": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-df7b-713e-b971-be314624e790/cover.jpg?v=7#6c6c3123a67321df549e5309e2000e1e3745b3b0b4e5d20c05fe21a18965d8e4",
-  "summary:the-power-of-positive-thinking": "https://bookmuse-api.wanngo.com/v1/summaries/01a20090-08df-7987-a462-8692908cebb9/cover.jpg?v=2#a08e6bfe632a072cb7c0fbe8a81e1b18a808fc82d6ec5ebd70f8776b5be8877a",
-  "summary:the-power-of-your-subconscious-mind": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-e2a1-7cae-9d2d-cb67bc1ae226/cover.jpg?v=8#00fc11cec25adb096c64376c3b04df942a5eaed731bd9398b404039ba11b2d75",
-  "summary:the-prince": "https://bookmuse-api.wanngo.com/v1/summaries/01a2008b-b27f-7c63-a614-86d71c2347e6/cover.jpg?v=2#6eb9afea03acb3877deb0f309304e2c732876ada0b87f12437044255a75a86f3",
-  "summary:the-psychology-of-money": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-e6fa-79ca-9f94-c7e5bb8fb31f/cover.jpg?v=8#e348bad27d350b9610b69e90116a1061aadf5dd32b126528ce67c9c459e2d7bd",
+  "summary:the-power-of-habit": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ea-8a73-76d7-b5c2-e91e310dbe5b/cover.jpg?v=3#c6c14f9af5f5ce5b09f1dc422eacc03cadb9ead9a414e31e378d2e8c1e01ae7d",
+  "summary:the-power-of-now": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-df7b-713e-b971-be314624e790/cover.jpg?v=8#83806ef52a099bd41c46f3653c02c8e9d6fda74d4f124c6f3fac54315579609b",
+  "summary:the-power-of-positive-thinking": "https://bookmuse-api.wanngo.com/v1/summaries/01a20090-08df-7987-a462-8692908cebb9/cover.jpg?v=3#37996d36cf0f7072bd234ca0d0231ee6f5bf486e70b374dbba0b14f3387dd5b9",
+  "summary:the-power-of-your-subconscious-mind": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-e2a1-7cae-9d2d-cb67bc1ae226/cover.jpg?v=9#dbb8532e0600ab24f198de6732b6bf87f7b2741c21d5909b5b797f2ad49d2225",
+  "summary:the-prince": "https://bookmuse-api.wanngo.com/v1/summaries/01a2008b-b27f-7c63-a614-86d71c2347e6/cover.jpg?v=3#fe2b757af697b3bea85bff3fb5d6373707239ed71ff0cb402411d19b61534815",
+  "summary:the-psychology-of-money": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-e6fa-79ca-9f94-c7e5bb8fb31f/cover.jpg?v=9#677a7cd00a9cec65db4986d0ed6f21499069be0555b09c588d236624c9043b6e",
+  "summary:the-republic": "https://bookmuse-api.wanngo.com/v1/summaries/01a26b25-8afc-719a-a01f-7a7f694973c4/cover.jpg?v=1#7b01db20d062f12105fcf333779bdf3ee9925188b51469950c838f3dfc3d9050",
   "summary:the-rise-and-fall-of-the-third-reich": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-d457-7c42-93a7-544ac869b855/cover.jpg?v=1#0115b25db813dfabd565a4c2ccb07fdb438a939cdb6029d9176c36326cc97295",
   "summary:the-road-less-traveled": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adc-93c1-7766-8fbd-66c5cd290bdf/cover.jpg?v=1#a85c6c473af01999f1fef88467a0f0e52707fcb2b7a024f34fb7aed288836c09",
-  "summary:the-science-of-getting-rich": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013a-a380-7783-b249-69c695c20d48/cover.jpg?v=2#bcd54e984459fe0988a1e57153175597ec6c20126132a64397460d059fbb316a",
+  "summary:the-science-of-getting-rich": "https://bookmuse-api.wanngo.com/v1/summaries/01a2013a-a380-7783-b249-69c695c20d48/cover.jpg?v=3#9ac351b3d1f86f703cc13635120d761eeafab1e28297f276fcdf866d89e84b7d",
   "summary:the-science-of-self-discipline": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-ecc1-7f20-9c84-9ab1a6215e53/cover.jpg?v=6#09849696fd41bf121f00c141e32d0e757f99afe7b89a977b7fffc17016725611",
-  "summary:the-secret": "https://bookmuse-api.wanngo.com/v1/summaries/01a200f9-7178-7396-ae45-9ef9b09c71a7/cover.jpg?v=2#e208d512be15095c48a8181751c4c653b4a5fa2fc762b1ff9c6966d70477f418",
-  "summary:the-selfish-gene": "https://bookmuse-api.wanngo.com/v1/summaries/01a20177-4697-7b1d-8f2c-eac34a998495/cover.jpg?v=2#99caef19f1b6d4d35a25d7fe85f40b37a8c379da76663e37bac9891a368a4a1e",
-  "summary:the-simple-path-to-wealth": "https://bookmuse-api.wanngo.com/v1/summaries/01a200e9-85aa-7a27-bf66-38cf91280d55/cover.jpg?v=2#71441d469a3aa9fcb5dc0fef21a32842d7482a2909a5bfc668dab8540e238ea8",
+  "summary:the-secret": "https://bookmuse-api.wanngo.com/v1/summaries/01a200f9-7178-7396-ae45-9ef9b09c71a7/cover.jpg?v=3#294c6de90c16c8a4978605bc091c6ed43216650711e10614b31b93d53559d017",
+  "summary:the-selfish-gene": "https://bookmuse-api.wanngo.com/v1/summaries/01a20177-4697-7b1d-8f2c-eac34a998495/cover.jpg?v=3#d0e4477b4d981f7c05768e0d10e54dc64fad93d3b1330e93d67871855e0949a1",
+  "summary:the-simple-path-to-wealth": "https://bookmuse-api.wanngo.com/v1/summaries/01a200e9-85aa-7a27-bf66-38cf91280d55/cover.jpg?v=3#6197ed0493022ca922143572ca936bf5d30e0a4ae23f8e03e4cc6b3ce911428d",
   "summary:the-state-of-affairs": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adc-b012-7160-861d-cceb8a3041e1/cover.jpg?v=1#ed61181176091a3bb205889bc4e9f1f86f60f84cd743c30c270e2d025682c27a",
-  "summary:the-subtle-art-of-not-giving-a-f-ck": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-effb-7539-a55b-af16dbf1af83/cover.jpg?v=7#0e360b1e43924c4acd957b96628f9bd62276e4751d0273b946c7dc1bbbec0959",
+  "summary:the-subtle-art-of-not-giving-a-f-ck": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-effb-7539-a55b-af16dbf1af83/cover.jpg?v=8#3da482b41467fc4cd01bfbe7f519390e9fbcb03edd1c5fc26449861afa062331",
   "summary:the-sum-of-us": "https://bookmuse-api.wanngo.com/v1/summaries/01a201a3-ebea-7a81-ac91-c09829793cc3/cover.jpg?v=2#91288b611c320edf9b31e25601fd1db9d3f6200175a113b7a97723a4f287933e",
   "summary:the-tipping-point": "https://bookmuse-api.wanngo.com/v1/summaries/01a26adb-353a-7c0c-b6fc-e8fc636bd4fb/cover.jpg?v=1#7780214c3c42a3cf91a094b63cdff2611779f9b7bb9467ea3fc8bc0884140f04",
   "summary:the-untethered-soul": "https://bookmuse-api.wanngo.com/v1/summaries/01a201d6-d126-7dd1-9580-7cf0c0ae60be/cover.jpg?v=2#2b5f8e1d57a527e57e04886684d820b37fecd13954dada30d79fac414cd25992",
   "summary:the-whole-brain-child": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efe8-9749-7ceb-aa96-831452000e35/cover.jpg?v=5#c0bd0893ea5e27756d6ef21506dfc09c291fd252b3ebf07f2c9e94783e7233da",
   "summary:think-again": "https://bookmuse-api.wanngo.com/v1/summaries/01a201d8-7f7e-74c4-933b-3aafb2be647b/cover.jpg?v=2#51d7d43df9d10df1a613669d03e7b63a70660a7fec524bc64be52cbd134b074d",
-  "summary:think-and-grow-rich": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-f486-72b6-92a0-4463efc9665f/cover.jpg?v=7#70e5c1fadf3e54dcaef8218007a9ff33fb5cbf9afac202b428d386e48d417bbe",
-  "summary:think-like-a-monk": "https://bookmuse-api.wanngo.com/v1/summaries/01a20165-d24f-744c-b01e-345a89d0358d/cover.jpg?v=2#c5466c1cb47dc4ff6bdaf50a5d66da6a2ed8b74bd9ef055dd80cac6d96ff2005",
-  "summary:thinking-fast-and-slow": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-bdae-7d75-951d-5873126bfeaa/cover.jpg?v=9#d468112deeca6a5c73668ce30b31458e2dc2028f7a6175d41d6182fff4e27f81",
+  "summary:think-and-grow-rich": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-f486-72b6-92a0-4463efc9665f/cover.jpg?v=8#0a5099c86db04da2b8ab7368feafe4e056f7c8e1ed879fe0806fec3ee72ea19b",
+  "summary:think-like-a-monk": "https://bookmuse-api.wanngo.com/v1/summaries/01a20165-d24f-744c-b01e-345a89d0358d/cover.jpg?v=3#a855d279ac432e8b221023b1226d65adf3091ae5a7a25e58933270dab88db1f0",
+  "summary:thinking-fast-and-slow": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e593-bdae-7d75-951d-5873126bfeaa/cover.jpg?v=10#bdc71312b80e6cc6685ac5418c2d99a4be575f96a0df2e17a1ba87c2da3eb806",
   "summary:tiny-habits": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efd1-0fdb-7508-bcaf-9e91141ed084/cover.jpg?v=5#c5871ee758e070f56b1eb4a8616ee04ea959a6075c2fa5b401aa92215806132e",
-  "summary:tuesdays-with-morrie": "https://bookmuse-api.wanngo.com/v1/summaries/01a2010d-1ac3-71ed-8718-5867d09a7815/cover.jpg?v=2#b50b71c3e244790b81534cc6a1050cc272f1593469da93728fe304052f670fae",
-  "summary:turn-the-ship-around": "https://bookmuse-api.wanngo.com/v1/summaries/01a20152-d16e-78d8-969e-96678e8b7bb6/cover.jpg?v=2#a883ca64df8594f22fc494b4fbf00fb025b9993c434645f39d6d42f3f907d6e4",
+  "summary:tuesdays-with-morrie": "https://bookmuse-api.wanngo.com/v1/summaries/01a2010d-1ac3-71ed-8718-5867d09a7815/cover.jpg?v=3#62de33e8f05c0ac18218239099b43e96c200023278a1f4894bf0421f0b88eca5",
+  "summary:turn-the-ship-around": "https://bookmuse-api.wanngo.com/v1/summaries/01a20152-d16e-78d8-969e-96678e8b7bb6/cover.jpg?v=3#daa5265068adae9fdf02552e2afb0a6ea30e5f0184f433a38f69ac8d96cbcfc6",
   "summary:unf-k-yourself": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-f81d-707b-8b2b-bc749bb0d14f/cover.jpg?v=8#a1756fa904e8014973a69b19b7f4da379717a80766281ecdd677496628dd7696",
   "summary:unlimited-memory": "https://bookmuse-api.wanngo.com/v1/summaries/01a1effe-dbe7-7461-b393-251fe9d5de5d/cover.jpg?v=5#7812565995abab5ecbd6fa6f5b4a87168eb6ea729018e0a302b6b190ee59be7a",
-  "summary:what-if-serious-scientific-answers-to-absurd-hypothetical-questions": "https://bookmuse-api.wanngo.com/v1/summaries/01a200e9-dbf9-78ca-b3a8-71fac7b95ab9/cover.jpg?v=2#d8f251fef064ff1bc02594a7a1cc0ee5327f2cc979e3a50f8dd2ee3c0c8c9433",
-  "summary:what-the-most-successful-people-do-before-breakfast": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-fc1d-7677-b263-197d869dd5a3/cover.jpg?v=6#4657e1efc25cd369f6c4d01613ebaac3fe13b0d7062f9b545c8f0faad735ee99",
+  "summary:what-if-serious-scientific-answers-to-absurd-hypothetical-questions": "https://bookmuse-api.wanngo.com/v1/summaries/01a200e9-dbf9-78ca-b3a8-71fac7b95ab9/cover.jpg?v=3#39c0556866081bf9705d5532b07a690afe9fa2eeb2a5bd49a78cbf281b9a711b",
+  "summary:what-the-most-successful-people-do-before-breakfast": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-fc1d-7677-b263-197d869dd5a3/cover.jpg?v=7#473ccb2de04f844a37e467435f07ea9a32a37f8793a8c83d98602a7475635725",
   "summary:when-breath-becomes-air": "https://bookmuse-api.wanngo.com/v1/summaries/01a2017c-0b11-7538-b952-d07e8d1df125/cover.jpg?v=2#c0a6dde28f3ad1b39e090136ea62bdffce6d16e96243c420bc7e1f936c149916",
-  "summary:who-moved-my-cheese-an-amazing-way-to-deal-with-change-in-your-work-and-in-your-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a20139-dfdf-7710-bb04-a4c3d64dc5c7/cover.jpg?v=2#a4318a4eb7b7d3e5eb136118badc1ca1050a46b0b298014cd42ebb4adf7a0a9e",
-  "summary:why-does-he-do-that": "https://bookmuse-api.wanngo.com/v1/summaries/01a20158-5322-7d1d-980e-bcfd9d08d23d/cover.jpg?v=2#54240090ad07ad9efcc5b489bf44e40d7b8072344140cfd2fde012f6bb485a1c",
-  "summary:why-has-nobody-told-me-this-before": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8f-5211-7071-a3de-542537988713/cover.jpg?v=6#accf8aa13ca87e1796fd7d96e45a6795350eeb9b51bff1b426ed9c05dec79ef6",
+  "summary:who-moved-my-cheese-an-amazing-way-to-deal-with-change-in-your-work-and-in-your-life": "https://bookmuse-api.wanngo.com/v1/summaries/01a20139-dfdf-7710-bb04-a4c3d64dc5c7/cover.jpg?v=3#92760c73a7e37bae9b2628c22a6beafbd53826b9b892be59325f868f357502ae",
+  "summary:why-does-he-do-that": "https://bookmuse-api.wanngo.com/v1/summaries/01a20158-5322-7d1d-980e-bcfd9d08d23d/cover.jpg?v=3#dba6fb3ae2dc8e0f0a57f06bf881e8c794a907c3fc951cf145e3c9dff0bfbfae",
+  "summary:why-has-nobody-told-me-this-before": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8f-5211-7071-a3de-542537988713/cover.jpg?v=7#426d8f219df18b3f78f8238ff311e5d794f610deb5cf4a7f59af18cb17a5fcf2",
   "summary:why-nations-fail": "https://bookmuse-api.wanngo.com/v1/summaries/01a201f5-b962-7296-b373-0e2713c7fe8c/cover.jpg?v=2#329bc94a18143a18ff932dc8bb89e50ec3a0226ab1df61b55d9cba7acc03bdbb",
-  "summary:why-we-sleep": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-ff8d-7ad4-b0ce-7084afb8ba91/cover.jpg?v=8#0ff40c336be97a2e4d5cc30f897141ce1dfbb7ec4c20efa15a3ddfb1fbb3de5a",
+  "summary:why-we-sleep": "https://bookmuse-api.wanngo.com/v1/summaries/01a1e595-ff8d-7ad4-b0ce-7084afb8ba91/cover.jpg?v=9#8949706807eccaa432a34f5472c55bc3edb049f05badec284803d2b92ca5e807",
   "summary:women-who-love-too-much": "https://bookmuse-api.wanngo.com/v1/summaries/01a201d9-88fe-77b1-982d-21ef1cabf505/cover.jpg?v=2#f9e1a6e8b734ac4d8e821333e529a523daf42e6e9c3dd3434d1d126a12905642",
   "summary:women-who-run-with-the-wolves": "https://bookmuse-api.wanngo.com/v1/summaries/01a201fd-1e4c-7b0e-8aad-6b5882099d3a/cover.jpg?v=2#dadb52aeef495b9f485282f4e6eb96576c20b0454dda990661ae471ec81892be",
   "summary:words-that-change-minds": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f035-6c88-7472-b93d-f0f87f428107/cover.jpg?v=5#347e07ca16dfb5d7179c0e4514e006d3f947f503530ce7cc68c6efe05b17c5e4",
   "summary:you-are-a-badass-at-making-money": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef95-19c3-7ed6-8f99-0d59a311eec8/cover.jpg?v=6#08570d17ebd22de0a1d97ca4295102089f88a46abe2d601aff8ffc144d2775ac",
-  "summary:you-re-not-listening": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efd2-99d0-776c-b1e3-97fa4591e14f/cover.jpg?v=5#9b5a556aa74dd247dccf95e1f83caa65d7c726727519c9c2623138cef08d3d0b",
-  "summary:zero-to-one": "https://bookmuse-api.wanngo.com/v1/summaries/01a2010b-1e54-784f-9f1f-d91968ae4067/cover.jpg?v=2#b48af4b9d05b685910b547dc3740f34a618c8e8aceee63d891a627486de415b3"
+  "summary:you-re-not-listening": "https://bookmuse-api.wanngo.com/v1/summaries/01a1efd2-99d0-776c-b1e3-97fa4591e14f/cover.jpg?v=6#be42e878fc61ad6468b8cf250401a1029e51096e3f07963f7bde875156b31e9b",
+  "summary:zero-to-one": "https://bookmuse-api.wanngo.com/v1/summaries/01a2010b-1e54-784f-9f1f-d91968ae4067/cover.jpg?v=3#3a7c8bc3c7c6199cf673d7baee6e73b4f0e2a8adb7073d11a1735ae9650b6542"
  },
  "pages": {
   "/authors/a-g-lafley/": [
@@ -535,6 +544,14 @@
   "/authors/charles-duhigg/": [
    "bd25a9f913ba8293",
    "2026-11-22"
+  ],
+  "/authors/charles-wheelan/": [
+   "92a3c69f7f4ec8c3",
+   "2026-12-13"
+  ],
+  "/authors/chen-qiufan/": [
+   "bf2a8ea1a5e25025",
+   "2026-12-13"
   ],
   "/authors/chris-fussell/": [
    "d18980258d6ab929",
@@ -840,6 +857,10 @@
    "eb64b49e45ae856b",
    "2026-11-22"
   ],
+  "/authors/kai-fu-lee/": [
+   "f36097bc633c86b2",
+   "2026-12-13"
+  ],
   "/authors/kam-knight/": [
    "05473f5935dc2537",
    "2026-11-22"
@@ -1059,6 +1080,14 @@
   "/authors/pico-iyer/": [
    "591b53ed354f0ab3",
    "2026-11-22"
+  ],
+  "/authors/plato/": [
+   "aa69884c00661c41",
+   "2026-12-13"
+  ],
+  "/authors/rachel-carson/": [
+   "b3af0279a7b8d6ae",
+   "2026-12-13"
   ],
   "/authors/ramit-sethi/": [
    "72fe072721b5d2c4",
@@ -1377,8 +1406,8 @@
    "2026-11-22"
   ],
   "/categories/home-environment/": [
-   "b433abbbfc257cb6",
-   "2026-11-22"
+   "9200b84dedbc8178",
+   "2026-12-13"
   ],
   "/categories/leadership/": [
    "73a20da5a12067d0",
@@ -1389,16 +1418,16 @@
    "2026-12-12"
   ],
   "/categories/money-investments/": [
-   "8d05ee3d37e49e67",
-   "2026-11-22"
+   "3c107cfa9e9cc915",
+   "2026-12-13"
   ],
   "/categories/negotiation/": [
    "28f231681581d242",
    "2026-11-22"
   ],
   "/categories/personalities/": [
-   "f7e042a82071303e",
-   "2026-12-12"
+   "f31c86fc872dacaa",
+   "2026-12-13"
   ],
   "/categories/productivity/": [
    "c1283a21a00d72c4",
@@ -1409,8 +1438,8 @@
    "2026-12-12"
   ],
   "/categories/society-tech/": [
-   "a16cf900e02a8133",
-   "2026-12-12"
+   "ed87d112f7f1a935",
+   "2026-12-13"
   ],
   "/categories/spirituality/": [
    "1814c22128c43cac",
@@ -1445,36 +1474,36 @@
    "2026-11-22"
   ],
   "/summaries/": [
-   "587f0c87dde27a2e",
-   "2026-12-12"
+   "74a5a6a3eea81109",
+   "2026-12-13"
   ],
   "/summaries/100m-offers/": [
    "1e70fb3ddadf8e78",
    "2026-12-12"
   ],
   "/summaries/101-essays-that-will-change-the-way-you-think/": [
-   "1594d7c8a45df11b",
-   "2026-12-12"
+   "2b00b6af0d0bb60e",
+   "2026-12-13"
   ],
   "/summaries/12-rules-for-life/": [
-   "d4bc229c515f5720",
-   "2026-12-12"
+   "6357b9542f4f0f10",
+   "2026-12-13"
   ],
   "/summaries/13-things-mentally-strong-people-don-t-do/": [
    "15a3887193ad5cca",
    "2026-12-12"
   ],
   "/summaries/21-lessons-for-the-21st-century/": [
-   "7d98af5233ba806d",
-   "2026-12-12"
+   "2ecb08cac64dc052",
+   "2026-12-13"
   ],
   "/summaries/8-rules-of-love/": [
    "64a4887e36938361",
    "2026-12-12"
   ],
   "/summaries/a-brief-history-of-time/": [
-   "deb329303ae4b4bb",
-   "2026-12-12"
+   "000fa707b907a9f2",
+   "2026-12-13"
   ],
   "/summaries/a-guide-to-the-good-life/": [
    "b2d1bed7b4046606",
@@ -1485,28 +1514,32 @@
    "2026-12-12"
   ],
   "/summaries/a-room-of-ones-own/": [
-   "f1b7d85d5b2748c5",
-   "2026-12-12"
+   "cd0ea7875caf18b9",
+   "2026-12-13"
   ],
   "/summaries/a-short-history-of-nearly-everything/": [
-   "e316c4f26126c9ea",
-   "2026-12-12"
+   "796e46c5b49a82f4",
+   "2026-12-13"
   ],
   "/summaries/active-listening-techniques/": [
    "6d434bfba22b8c85",
    "2026-12-12"
   ],
+  "/summaries/ai-2041/": [
+   "6081a7b0e0d1e64a",
+   "2026-12-13"
+  ],
   "/summaries/all-about-love/": [
-   "1c3a01ee0105e54b",
-   "2026-12-12"
+   "714ae87f164c525e",
+   "2026-12-13"
   ],
   "/summaries/antifragile/": [
    "d43ba07118f96311",
    "2026-12-12"
   ],
   "/summaries/as-a-man-thinketh/": [
-   "5a036988f5baf1e3",
-   "2026-12-12"
+   "8645802de221b38f",
+   "2026-12-13"
   ],
   "/summaries/astrophysics-for-people-in-a-hurry/": [
    "04d65e8a373fad3f",
@@ -1517,12 +1550,12 @@
    "2026-12-12"
   ],
   "/summaries/atomic-habits/": [
-   "61997facef226d99",
-   "2026-12-12"
+   "0f9f46a1a5c3e329",
+   "2026-12-13"
   ],
   "/summaries/automate-the-boring-stuff-with-python-2nd-edition/": [
-   "79f8c6723c8f3eac",
-   "2026-12-12"
+   "bf545673ef8c6664",
+   "2026-12-13"
   ],
   "/summaries/becoming-supernatural/": [
    "f72e2227493d8ce7",
@@ -1537,8 +1570,8 @@
    "2026-12-12"
   ],
   "/summaries/blink/": [
-   "e0daf571b4f2dd3e",
-   "2026-12-12"
+   "f657137fae4fddc1",
+   "2026-12-13"
   ],
   "/summaries/born-a-crime/": [
    "f6a5f394dd6ddf38",
@@ -1557,16 +1590,16 @@
    "2026-12-12"
   ],
   "/summaries/can-t-hurt-me/": [
-   "9208a6ee3418d2a2",
-   "2026-12-12"
+   "3b16c588b11e60ef",
+   "2026-12-13"
   ],
   "/summaries/capital-in-the-21st-century/": [
-   "d11f398544ab7b2b",
-   "2026-12-12"
+   "35f4d66e25b07d59",
+   "2026-12-13"
   ],
   "/summaries/cosmos/": [
-   "2559eb2e5431d94d",
-   "2026-12-12"
+   "cc73b76d31b6fbf2",
+   "2026-12-13"
   ],
   "/summaries/crucial-conversations-tools-for-talking-when-stakes-are-high/": [
    "211878bbac6b6d67",
@@ -1577,28 +1610,28 @@
    "2026-12-12"
   ],
   "/summaries/dare/": [
-   "def1aa5e6aaeb072",
-   "2026-12-12"
+   "0d3a89dd430e1dc0",
+   "2026-12-13"
   ],
   "/summaries/declutter-your-mind/": [
    "7f097aa1d23959d5",
    "2026-12-12"
   ],
   "/summaries/deep-work/": [
-   "a62d414a19ebc775",
-   "2026-12-12"
+   "c94d771a21717243",
+   "2026-12-13"
   ],
   "/summaries/digital-minimalism/": [
    "dbf7147738805232",
    "2026-12-12"
   ],
   "/summaries/don-t-believe-everything-you-think-why-your-thinking-is-the-beginning-and-end-of-suffering/": [
-   "a9be35300e062bf2",
-   "2026-12-12"
+   "1c234482e4ba3f76",
+   "2026-12-13"
   ],
   "/summaries/don-t-overthink-it/": [
-   "86c86c8804c88c90",
-   "2026-12-12"
+   "341a91fbe36076b8",
+   "2026-12-13"
   ],
   "/summaries/dopamine-detox/": [
    "6d828978ebdef80e",
@@ -1617,8 +1650,8 @@
    "2026-12-12"
   ],
   "/summaries/eat-that-frog/": [
-   "f33bfec0468589de",
-   "2026-12-12"
+   "ee90199b00dd1b06",
+   "2026-12-13"
   ],
   "/summaries/educated1/": [
    "22a7ea720364eaba",
@@ -1633,16 +1666,16 @@
    "2026-12-12"
   ],
   "/summaries/elon-musk/": [
-   "c5500f4005f34b67",
-   "2026-12-12"
+   "f565c6b3a6a4eac4",
+   "2026-12-13"
   ],
   "/summaries/emotional-blackmail/": [
    "99b5950a3f8831b0",
    "2026-12-12"
   ],
   "/summaries/emotional-intelligence1/": [
-   "dc0610ec91c778c9",
-   "2026-12-12"
+   "cc9f6beaba3fb0a8",
+   "2026-12-13"
   ],
   "/summaries/factfulness-ten-reasons-we-re-wrong-about-the-world/": [
    "a1df06f6eefb4c75",
@@ -1653,40 +1686,40 @@
    "2026-12-12"
   ],
   "/summaries/freakonomics/": [
-   "0b4ccb62beabaeb5",
-   "2026-12-12"
+   "06daf9121f6550cf",
+   "2026-12-13"
   ],
   "/summaries/games-people-play/": [
-   "5d6e53c6ed145da4",
-   "2026-12-12"
+   "f65288295afc775b",
+   "2026-12-13"
   ],
   "/summaries/getting-things-done/": [
    "ecc08f21640b0907",
    "2026-12-12"
   ],
   "/summaries/getting-to-yes/": [
-   "c1476d65cee25dd2",
-   "2026-12-12"
+   "abf7db3e8eb3cc29",
+   "2026-12-13"
   ],
   "/summaries/good-vibes-good-life/": [
    "ff1751d178eff5e8",
    "2026-12-12"
   ],
   "/summaries/grit/": [
-   "466a3aa7f2f0cd44",
-   "2026-12-12"
+   "3a8c2aa764d57711",
+   "2026-12-13"
   ],
   "/summaries/guns-germs-and-steel/": [
-   "4d96aa8b6e4c2ae4",
-   "2026-12-12"
+   "15349148d40b517a",
+   "2026-12-13"
   ],
   "/summaries/hillbilly-elegy/": [
-   "ce85ae5205e0c7f8",
-   "2026-12-12"
+   "713aa01589b423d3",
+   "2026-12-13"
   ],
   "/summaries/hinch-yourself-happy/": [
-   "b7f1b442d053101a",
-   "2026-12-12"
+   "fdc075f8d9c21fef",
+   "2026-12-13"
   ],
   "/summaries/hold-me-tight/": [
    "3d4dde0e9514f79f",
@@ -1697,12 +1730,12 @@
    "2026-12-12"
   ],
   "/summaries/how-to-be-alone/": [
-   "8b5af5faa82a4bf1",
-   "2026-12-12"
+   "a69aedb854883a2d",
+   "2026-12-13"
   ],
   "/summaries/how-to-be-an-adult-in-relationships/": [
-   "5e38a22858ef0a31",
-   "2026-12-12"
+   "a5a45e9dc0d0b79d",
+   "2026-12-13"
   ],
   "/summaries/how-to-be-your-own-therapist/": [
    "d15b2de48021a199",
@@ -1721,32 +1754,32 @@
    "2026-12-12"
   ],
   "/summaries/how-to-make-people-like-you-in-90-seconds-or-less/": [
-   "d1fbbec8dc8454c8",
-   "2026-12-12"
+   "3d9c122ab1b69f44",
+   "2026-12-13"
   ],
   "/summaries/how-to-make-sh-t-happen/": [
    "50c5666c1f23e284",
    "2026-12-12"
   ],
   "/summaries/how-to-read-a-book/": [
-   "dd5f68b86333519a",
-   "2026-12-12"
+   "ef5f29a93bbad493",
+   "2026-12-13"
   ],
   "/summaries/how-to-stop-losing-your-shit-with-your-kids/": [
    "1efb4991363a2134",
    "2026-12-12"
   ],
   "/summaries/how-to-stop-worrying-and-start-living/": [
-   "3c30b414a1fe67a0",
-   "2026-12-12"
+   "a533da56161dbe51",
+   "2026-12-13"
   ],
   "/summaries/how-to-talk-so-kids-will-listen-listen-so-kids-will-talk/": [
    "83089cbe6f60b6ba",
    "2026-12-12"
   ],
   "/summaries/how-to-talk-to-anyone/": [
-   "6fb0ab63a9b4531c",
-   "2026-12-12"
+   "5423547fdedbb85f",
+   "2026-12-13"
   ],
   "/summaries/how-to-win-friends-influence-people-in-digital-age/": [
    "c815f0b73e198a64",
@@ -1757,24 +1790,24 @@
    "2026-12-12"
   ],
   "/summaries/i-want-to-die-but-i-want-to-eat-tteokbokki/": [
-   "c3addec96bd19aaa",
-   "2026-12-12"
+   "cf39a10b2cd45532",
+   "2026-12-13"
   ],
   "/summaries/i-will-teach-you-to-be-rich/": [
    "ddafc9af1da02336",
    "2026-12-12"
   ],
   "/summaries/ikigai/": [
-   "5af52558d5465497",
-   "2026-12-12"
+   "e81abc02818e43a4",
+   "2026-12-13"
   ],
   "/summaries/im-glad-my-mom-died/": [
-   "abfa3226dd8c1731",
-   "2026-12-12"
+   "5600db5631e865dc",
+   "2026-12-13"
   ],
   "/summaries/influence/": [
-   "773e1cf60b6eece3",
-   "2026-12-12"
+   "44b7e6c9f00abb9d",
+   "2026-12-13"
   ],
   "/summaries/invent-and-wander/": [
    "b3fdf3c29bbecf85",
@@ -1849,56 +1882,60 @@
    "2026-12-12"
   ],
   "/summaries/man-s-search-for-meaning/": [
-   "3799cc2951a5d3ec",
-   "2026-12-12"
+   "87b2e4c92d9d3527",
+   "2026-12-13"
   ],
   "/summaries/mastery/": [
    "1ce58bb18c157aa1",
    "2026-12-12"
   ],
   "/summaries/meditations/": [
-   "f7e42f43d5045cf2",
-   "2026-12-12"
+   "6f7137e19dbcd4f5",
+   "2026-12-13"
   ],
   "/summaries/men-are-from-mars-women-are-from-venus/": [
-   "1097ce75ab833e52",
-   "2026-12-12"
+   "9cbd4952369ae00c",
+   "2026-12-13"
   ],
   "/summaries/million-dollar-habits/": [
-   "c33993e259a32eab",
-   "2026-12-12"
+   "7e5801940fb47e75",
+   "2026-12-13"
   ],
   "/summaries/mindful-relationship-habits/": [
    "64fac5d01f37dadf",
    "2026-12-12"
   ],
   "/summaries/mindset/": [
-   "9eb6dbc93846a6ed",
-   "2026-12-12"
+   "5b81ac81387982de",
+   "2026-12-13"
   ],
   "/summaries/modern-romance/": [
    "28550c38db2f91a4",
    "2026-12-12"
   ],
   "/summaries/money-master-the-game/": [
-   "7e68694e7b33f5b2",
-   "2026-12-12"
+   "adbdb1a2b670eb26",
+   "2026-12-13"
   ],
   "/summaries/my-age-of-anxiety/": [
-   "7e396bde69d0fe5c",
-   "2026-12-12"
+   "7e0e4f8eca8ba915",
+   "2026-12-13"
   ],
   "/summaries/my-inventions/": [
    "3d30897b0999ab8d",
    "2026-12-12"
+  ],
+  "/summaries/naked-economics/": [
+   "4fa52ed86a5392d5",
+   "2026-12-13"
   ],
   "/summaries/negotiation-hacks/": [
    "3c6937225471d2dd",
    "2026-12-12"
   ],
   "/summaries/never-split-the-difference/": [
-   "3da647fc867fb36f",
-   "2026-12-12"
+   "9ab2fb63e3f11140",
+   "2026-12-13"
   ],
   "/summaries/nexus-a-brief-history-of-information-networks-from-the-stone-age-to-ai/": [
    "4ef687578296f78e",
@@ -1909,16 +1946,16 @@
    "2026-12-12"
   ],
   "/summaries/no-excuses/": [
-   "b30257766b3382f8",
-   "2026-12-12"
+   "205914aa2f613df2",
+   "2026-12-13"
   ],
   "/summaries/nonviolent-communication/": [
    "835868d010fcd1d3",
    "2026-12-12"
   ],
   "/summaries/on-writing/": [
-   "30a65423815b9a25",
-   "2026-12-12"
+   "745ea3f6c0258fb2",
+   "2026-12-13"
   ],
   "/summaries/outliers/": [
    "3bd3284c7f336336",
@@ -1949,52 +1986,52 @@
    "2026-12-12"
   ],
   "/summaries/principles-for-dealing-with-the-changing-world-order/": [
-   "422ed63e22fe1726",
-   "2026-12-12"
+   "80fa6247a0771ae6",
+   "2026-12-13"
   ],
   "/summaries/principles/": [
-   "f1959ecc61670858",
-   "2026-12-12"
+   "c33c21e96bc4a655",
+   "2026-12-13"
   ],
   "/summaries/prisoners-of-geography-ten-maps-that-tell-you-everything-you-need-to-know-about-global-politics/": [
    "3b910a09475007f5",
    "2026-12-12"
   ],
   "/summaries/psycho-cybernetics-a-new-way-to-get-more-living-out-of-life/": [
-   "c8e8eb1097a5350d",
-   "2026-12-12"
+   "581598faeb1309ad",
+   "2026-12-13"
   ],
   "/summaries/quiet/": [
    "cbfd88d5f49dbe44",
    "2026-12-12"
   ],
   "/summaries/read-people-like-a-book/": [
-   "78dac5e48723a750",
-   "2026-12-12"
+   "fe6ba44e29bf1ba0",
+   "2026-12-13"
   ],
   "/summaries/reasons-to-stay-alive/": [
    "07a66afc39446fe3",
    "2026-12-12"
   ],
   "/summaries/refactoring-ui/": [
-   "a69271fa6c9e9df7",
-   "2026-12-12"
+   "929a6ada383d5d20",
+   "2026-12-13"
   ],
   "/summaries/rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money/": [
-   "926673692a954ac3",
-   "2026-12-12"
+   "108f29c44d3c9a57",
+   "2026-12-13"
   ],
   "/summaries/salt-sugar-and-fat-how-the-food-giants-hooked-us/": [
    "51dbad8a6095e68b",
    "2026-12-12"
   ],
   "/summaries/sapiens/": [
-   "4abc188e3f3e2004",
-   "2026-12-12"
+   "f951490dfe1fb138",
+   "2026-12-13"
   ],
   "/summaries/scaling-up-excellence/": [
-   "96f70e361dfdeac9",
-   "2026-12-12"
+   "fb1e00be1c45edf4",
+   "2026-12-13"
   ],
   "/summaries/scrum1/": [
    "83babefdd39b6ea3",
@@ -2005,8 +2042,12 @@
    "2026-12-12"
   ],
   "/summaries/shoe-dog/": [
-   "e9388e35d7bfa194",
-   "2026-12-12"
+   "311513526525411b",
+   "2026-12-13"
+  ],
+  "/summaries/silent-spring/": [
+   "4fd3a0a38ad9e73b",
+   "2026-12-13"
   ],
   "/summaries/single-on-purpose/": [
    "18bd0f937de4100d",
@@ -2017,12 +2058,12 @@
    "2026-12-12"
   ],
   "/summaries/start-with-why/": [
-   "f2a65259ec4b2244",
-   "2026-12-12"
+   "0b53d3d9bda3144a",
+   "2026-12-13"
   ],
   "/summaries/steve-jobs/": [
-   "15e2dd1c44ffd272",
-   "2026-12-12"
+   "ddb963c35954d9a3",
+   "2026-12-13"
   ],
   "/summaries/stolen-focus-why-you-cant-pay-attention/": [
    "5d5dbd06ff6abca7",
@@ -2037,28 +2078,28 @@
    "2026-12-12"
   ],
   "/summaries/surrounded-by-idiots/": [
-   "56cac261ce2b3b0d",
-   "2026-12-12"
+   "a6586a2455df2a22",
+   "2026-12-13"
   ],
   "/summaries/talk-like-ted/": [
    "224532357173776e",
    "2026-12-12"
   ],
   "/summaries/talking-to-strangers/": [
-   "2a2d472290bfb40d",
-   "2026-12-12"
+   "1c882e68a96cd3d0",
+   "2026-12-13"
   ],
   "/summaries/team-of-teams/": [
-   "13e15b2e40ab52bc",
-   "2026-12-12"
+   "1fc4f705d89b84a2",
+   "2026-12-13"
   ],
   "/summaries/ten-arguments-to-delete-your-social-media-account-right-now/": [
-   "28ee51c50b56be2b",
-   "2026-12-12"
+   "b028ac964a44a53b",
+   "2026-12-13"
   ],
   "/summaries/the-10x-rule/": [
-   "5e487e2e761cae52",
-   "2026-12-12"
+   "e061e02772e3fac2",
+   "2026-12-13"
   ],
   "/summaries/the-11-laws-of-likability/": [
    "7c7c55e9d23bc859",
@@ -2077,16 +2118,16 @@
    "2026-12-12"
   ],
   "/summaries/the-4-hour-workweek/": [
-   "ea990d8cea725466",
-   "2026-12-12"
+   "74ef5674f9aaad97",
+   "2026-12-13"
   ],
   "/summaries/the-48-laws-of-power/": [
-   "0661bbc946a9c970",
-   "2026-12-12"
+   "8ad91c3afa1e74a7",
+   "2026-12-13"
   ],
   "/summaries/the-5-am-club/": [
-   "55cbc2f1e05637e6",
-   "2026-12-12"
+   "e992b574f5c78e29",
+   "2026-12-13"
   ],
   "/summaries/the-5-love-languages-of-children/": [
    "86dab95fb921f029",
@@ -2101,60 +2142,60 @@
    "2026-12-12"
   ],
   "/summaries/the-7-habits-of-highly-effective-families/": [
-   "f7d4f24c2d4d90af",
-   "2026-12-12"
+   "0df04ef97df85d09",
+   "2026-12-13"
   ],
   "/summaries/the-7-habits-of-highly-effective-people/": [
-   "db9569e587efe068",
-   "2026-12-12"
+   "3720f42b70befaf1",
+   "2026-12-13"
   ],
   "/summaries/the-80-20-ceo/": [
-   "240cce65aebdbc98",
-   "2026-12-12"
+   "2d1b7770848238af",
+   "2026-12-13"
   ],
   "/summaries/the-80-20-principle/": [
    "e2613576b2bf69be",
    "2026-12-12"
   ],
   "/summaries/the-anxious-generation/": [
-   "f04c0cd4f821154d",
-   "2026-12-12"
+   "735dee3d4be6e859",
+   "2026-12-13"
   ],
   "/summaries/the-art-of-loving/": [
-   "21827f5d324a0283",
-   "2026-12-12"
+   "2a16549c2559af2f",
+   "2026-12-13"
   ],
   "/summaries/the-art-of-reading-minds/": [
-   "7258c095702ff4fa",
-   "2026-12-12"
+   "536c9d9db8f621cf",
+   "2026-12-13"
   ],
   "/summaries/the-art-of-seduction/": [
-   "805b602301ef291c",
-   "2026-12-12"
+   "a10c149e8cb29e21",
+   "2026-12-13"
   ],
   "/summaries/the-art-of-stillness/": [
    "3dbb125ea1f9970e",
    "2026-12-12"
   ],
   "/summaries/the-art-of-war/": [
-   "bc1d4e181d9233a8",
-   "2026-12-12"
+   "001bd2fe1dc820b5",
+   "2026-12-13"
   ],
   "/summaries/the-automatic-millionaire-expanded-and-updated/": [
    "65aaca0136acea09",
    "2026-12-12"
   ],
   "/summaries/the-bhagavad-gita/": [
-   "3d3c87097e863cfb",
-   "2026-12-12"
+   "dc552ec12af41301",
+   "2026-12-13"
   ],
   "/summaries/the-black-swan/": [
    "b694dcd4e187b8c9",
    "2026-12-12"
   ],
   "/summaries/the-body-keeps-the-score/": [
-   "f766b4823f0da250",
-   "2026-12-12"
+   "3fd767234d74961e",
+   "2026-12-13"
   ],
   "/summaries/the-book-you-wish-your-parents-had-read-and-your-children-will-be-glad-that-you-did/": [
    "ee38cf6cb6074137",
@@ -2169,16 +2210,16 @@
    "2026-12-12"
   ],
   "/summaries/the-courage-to-be-disliked/": [
-   "75f7a0a44fb98bfa",
-   "2026-12-12"
+   "819d06dab67bd6f7",
+   "2026-12-13"
   ],
   "/summaries/the-danish-way-of-parenting/": [
    "45a41773761f966f",
    "2026-12-12"
   ],
   "/summaries/the-design-of-everyday-things/": [
-   "0c26385188fb17e7",
-   "2026-12-12"
+   "f4b8f470faec43d8",
+   "2026-12-13"
   ],
   "/summaries/the-diary-of-a-ceo/": [
    "cbaa554e94a712ea",
@@ -2189,12 +2230,12 @@
    "2026-12-12"
   ],
   "/summaries/the-four-agreements/": [
-   "a352d380bf493a5c",
-   "2026-12-12"
+   "8c81033232f21374",
+   "2026-12-13"
   ],
   "/summaries/the-good-life-lessons-from-the-world-s-longest-scientific-study-of-happiness/": [
-   "f4257af6306a1b35",
-   "2026-12-12"
+   "d413a2c1dcee5e47",
+   "2026-12-13"
   ],
   "/summaries/the-great-ceo-within/": [
    "316a1d06c3de4a24",
@@ -2205,16 +2246,16 @@
    "2026-12-12"
   ],
   "/summaries/the-intelligent-investor/": [
-   "f32ac5728fd39487",
-   "2026-12-12"
+   "bb2a6baa638578a4",
+   "2026-12-13"
   ],
   "/summaries/the-last-lecture/": [
    "28cbf60d2175ad90",
    "2026-12-12"
   ],
   "/summaries/the-laws-of-human-nature/": [
-   "d4e2e2e1c7c3e55b",
-   "2026-12-12"
+   "89c18bdd6493cbbc",
+   "2026-12-13"
   ],
   "/summaries/the-lean-startup/": [
    "c8689bbd8d2b573a",
@@ -2225,8 +2266,8 @@
    "2026-12-12"
   ],
   "/summaries/the-magic-of-thinking-big/": [
-   "c3ddbad313fc1c89",
-   "2026-12-12"
+   "03ce49528594a223",
+   "2026-12-13"
   ],
   "/summaries/the-man-who-mistook-his-wife-for-a-hat/": [
    "45ef321d5f196103",
@@ -2245,28 +2286,28 @@
    "2026-12-12"
   ],
   "/summaries/the-monk-who-sold-his-ferrari/": [
-   "e2690f666343f513",
-   "2026-12-12"
+   "23a30a76aebe2f4f",
+   "2026-12-13"
   ],
   "/summaries/the-mountain-is-you/": [
-   "5ef8ded03e616b5a",
-   "2026-12-12"
+   "c0e47a942142845b",
+   "2026-12-13"
   ],
   "/summaries/the-next-millionaire-next-door/": [
-   "0cee972384d1215d",
-   "2026-12-12"
+   "2901ff0d3d4fa881",
+   "2026-12-13"
   ],
   "/summaries/the-obstacle-is-the-way/": [
    "bceab1182afb92a5",
    "2026-12-12"
   ],
   "/summaries/the-omnivores-dilemma/": [
-   "5fc86e3f2df36fb9",
-   "2026-12-12"
+   "ca7063b0d9f3f7ab",
+   "2026-12-13"
   ],
   "/summaries/the-one-thing/": [
-   "a231db164723c72c",
-   "2026-12-12"
+   "939d0d66b43af900",
+   "2026-12-13"
   ],
   "/summaries/the-personal-mba/": [
    "b1ceffb97a31178e",
@@ -2277,28 +2318,32 @@
    "2026-12-12"
   ],
   "/summaries/the-power-of-habit/": [
-   "eaed29ddd5564b31",
-   "2026-12-12"
+   "e8e13c70b9b2062d",
+   "2026-12-13"
   ],
   "/summaries/the-power-of-now/": [
-   "5e2e704559b8c329",
-   "2026-12-12"
+   "1e2d090415437522",
+   "2026-12-13"
   ],
   "/summaries/the-power-of-positive-thinking/": [
-   "be412464f1591565",
-   "2026-12-12"
+   "61c9afc0fab6b407",
+   "2026-12-13"
   ],
   "/summaries/the-power-of-your-subconscious-mind/": [
-   "946b6b440d30cdf5",
-   "2026-12-12"
+   "289f43b0e93c4000",
+   "2026-12-13"
   ],
   "/summaries/the-prince/": [
-   "45694a64833900d5",
-   "2026-12-12"
+   "dfba992a1bd4c7e3",
+   "2026-12-13"
   ],
   "/summaries/the-psychology-of-money/": [
-   "382747fd0ad91a7d",
-   "2026-12-12"
+   "ea8d8ddb7de7a71d",
+   "2026-12-13"
+  ],
+  "/summaries/the-republic/": [
+   "03e849fa61c25845",
+   "2026-12-13"
   ],
   "/summaries/the-rise-and-fall-of-the-third-reich/": [
    "254337f5397a43ae",
@@ -2309,32 +2354,32 @@
    "2026-12-12"
   ],
   "/summaries/the-science-of-getting-rich/": [
-   "061f7d99b10cac69",
-   "2026-12-12"
+   "955ed50955372e34",
+   "2026-12-13"
   ],
   "/summaries/the-science-of-self-discipline/": [
    "416018156815e0f2",
    "2026-12-12"
   ],
   "/summaries/the-secret/": [
-   "e1123496d872bd4e",
-   "2026-12-12"
+   "729f23016ab049d0",
+   "2026-12-13"
   ],
   "/summaries/the-selfish-gene/": [
-   "1d2e555f88c1978f",
-   "2026-12-12"
+   "8accab405fb279f2",
+   "2026-12-13"
   ],
   "/summaries/the-simple-path-to-wealth/": [
-   "14ee27503439657b",
-   "2026-12-12"
+   "ceea1d82e3503ab9",
+   "2026-12-13"
   ],
   "/summaries/the-state-of-affairs/": [
    "8d18491630e513f2",
    "2026-12-12"
   ],
   "/summaries/the-subtle-art-of-not-giving-a-f-ck/": [
-   "793b7563175c6f72",
-   "2026-12-12"
+   "f4db747277d59648",
+   "2026-12-13"
   ],
   "/summaries/the-sum-of-us/": [
    "e02ba0a7fb5d3027",
@@ -2357,28 +2402,28 @@
    "2026-12-12"
   ],
   "/summaries/think-and-grow-rich/": [
-   "e2f8681c62185c02",
-   "2026-12-12"
+   "81edc2d8375bacb3",
+   "2026-12-13"
   ],
   "/summaries/think-like-a-monk/": [
-   "a30938c1b2e512af",
-   "2026-12-12"
+   "e340326e4314e573",
+   "2026-12-13"
   ],
   "/summaries/thinking-fast-and-slow/": [
-   "e015988269f02c62",
-   "2026-12-12"
+   "ca404ac646553ae9",
+   "2026-12-13"
   ],
   "/summaries/tiny-habits/": [
    "ec760f6747f2a678",
    "2026-12-12"
   ],
   "/summaries/tuesdays-with-morrie/": [
-   "06ed264f02737297",
-   "2026-12-12"
+   "7610741611df5d81",
+   "2026-12-13"
   ],
   "/summaries/turn-the-ship-around/": [
-   "68c8cb23516e2c51",
-   "2026-12-12"
+   "438380302d08a058",
+   "2026-12-13"
   ],
   "/summaries/unf-k-yourself/": [
    "58db9d4064c17d9d",
@@ -2389,36 +2434,36 @@
    "2026-12-12"
   ],
   "/summaries/what-if-serious-scientific-answers-to-absurd-hypothetical-questions/": [
-   "3806fce3c99c1311",
-   "2026-12-12"
+   "9f11bda6bdbaeff2",
+   "2026-12-13"
   ],
   "/summaries/what-the-most-successful-people-do-before-breakfast/": [
-   "1dcb7b87fde1695f",
-   "2026-12-12"
+   "e44e667a74bfc9b0",
+   "2026-12-13"
   ],
   "/summaries/when-breath-becomes-air/": [
    "b4c3f0ed6cf3db30",
    "2026-12-12"
   ],
   "/summaries/who-moved-my-cheese-an-amazing-way-to-deal-with-change-in-your-work-and-in-your-life/": [
-   "3bc9549298f11ee5",
-   "2026-12-12"
+   "a54cd31ab6096f65",
+   "2026-12-13"
   ],
   "/summaries/why-does-he-do-that/": [
-   "c87d684e91cac979",
-   "2026-12-12"
+   "16f2d6190e6cfb2d",
+   "2026-12-13"
   ],
   "/summaries/why-has-nobody-told-me-this-before/": [
-   "afde2a70214276b4",
-   "2026-12-12"
+   "a7525b2c135aba5a",
+   "2026-12-13"
   ],
   "/summaries/why-nations-fail/": [
    "a6d2417680ccb192",
    "2026-12-12"
   ],
   "/summaries/why-we-sleep/": [
-   "d421c6f2f08cad7f",
-   "2026-12-12"
+   "dacde03ed7624dc0",
+   "2026-12-13"
   ],
   "/summaries/women-who-love-too-much/": [
    "5e65783fb7bc6ec5",
@@ -2437,12 +2482,12 @@
    "2026-12-12"
   ],
   "/summaries/you-re-not-listening/": [
-   "206b7efec8e8697a",
-   "2026-12-12"
+   "17854ac72834455c",
+   "2026-12-13"
   ],
   "/summaries/zero-to-one/": [
-   "ee731fbee4604b27",
-   "2026-12-12"
+   "dd304ddf35ed50fe",
+   "2026-12-13"
   ]
  },
  "pinged": {
@@ -2486,6 +2531,8 @@
   "/authors/catherine-price/": "b574230647bfe5a3",
   "/authors/catherine-stothart/": "53bab2ed5e194f42",
   "/authors/charles-duhigg/": "bd25a9f913ba8293",
+  "/authors/charles-wheelan/": "92a3c69f7f4ec8c3",
+  "/authors/chen-qiufan/": "bf2a8ea1a5e25025",
   "/authors/chris-fussell/": "d18980258d6ab929",
   "/authors/chris-voss/": "640d6ea6509dc31d",
   "/authors/christina-lamb/": "331cb6bab79f9bfb",
@@ -2562,6 +2609,7 @@
   "/authors/joseph-nguyen/": "9690921b84ad30d3",
   "/authors/josh-kaufman/": "1666639214ce0654",
   "/authors/julie-smith/": "eb64b49e45ae856b",
+  "/authors/kai-fu-lee/": "f36097bc633c86b2",
   "/authors/kam-knight/": "05473f5935dc2537",
   "/authors/kamal-ravikant/": "a10699ee0cf08701",
   "/authors/kate-murphy/": "43e76f5358cf33fe",
@@ -2617,6 +2665,8 @@
   "/authors/phil-knight/": "a9d45c4b39a163f9",
   "/authors/philippa-perry/": "6a792abd2f5ce500",
   "/authors/pico-iyer/": "591b53ed354f0ab3",
+  "/authors/plato/": "aa69884c00661c41",
+  "/authors/rachel-carson/": "b3af0279a7b8d6ae",
   "/authors/ramit-sethi/": "72fe072721b5d2c4",
   "/authors/randall-munroe/": "9db0b3703363195a",
   "/authors/randy-pausch/": "af8b858b9714b489",
@@ -2696,15 +2746,15 @@
   "/categories/fiction/": "3539b6677098803a",
   "/categories/happiness/": "10b18f65540d72ed",
   "/categories/health/": "d02d479b05b5f55a",
-  "/categories/home-environment/": "b433abbbfc257cb6",
+  "/categories/home-environment/": "9200b84dedbc8178",
   "/categories/leadership/": "73a20da5a12067d0",
   "/categories/love-sex/": "3dd76bd15859f0e1",
-  "/categories/money-investments/": "8d05ee3d37e49e67",
+  "/categories/money-investments/": "3c107cfa9e9cc915",
   "/categories/negotiation/": "28f231681581d242",
-  "/categories/personalities/": "f7e042a82071303e",
+  "/categories/personalities/": "f31c86fc872dacaa",
   "/categories/productivity/": "c1283a21a00d72c4",
   "/categories/self-growth/": "b8d17aa373027b52",
-  "/categories/society-tech/": "a16cf900e02a8133",
+  "/categories/society-tech/": "ed87d112f7f1a935",
   "/categories/spirituality/": "1814c22128c43cac",
   "/categories/sports-fitness/": "bf9bda660a680fa5",
   "/collections/build-better-habits/": "f7acd33964926da9",
@@ -2713,89 +2763,90 @@
   "/collections/people-skills/": "0383272db588142c",
   "/collections/think-clearly/": "86d6ecd471dbf78c",
   "/courses/justice/": "b99b5155c543f135",
-  "/summaries/": "587f0c87dde27a2e",
+  "/summaries/": "74a5a6a3eea81109",
   "/summaries/100m-offers/": "1e70fb3ddadf8e78",
-  "/summaries/101-essays-that-will-change-the-way-you-think/": "1594d7c8a45df11b",
-  "/summaries/12-rules-for-life/": "d4bc229c515f5720",
+  "/summaries/101-essays-that-will-change-the-way-you-think/": "2b00b6af0d0bb60e",
+  "/summaries/12-rules-for-life/": "6357b9542f4f0f10",
   "/summaries/13-things-mentally-strong-people-don-t-do/": "15a3887193ad5cca",
-  "/summaries/21-lessons-for-the-21st-century/": "7d98af5233ba806d",
+  "/summaries/21-lessons-for-the-21st-century/": "2ecb08cac64dc052",
   "/summaries/8-rules-of-love/": "64a4887e36938361",
-  "/summaries/a-brief-history-of-time/": "deb329303ae4b4bb",
+  "/summaries/a-brief-history-of-time/": "000fa707b907a9f2",
   "/summaries/a-guide-to-the-good-life/": "b2d1bed7b4046606",
   "/summaries/a-people-s-history-of-the-united-states/": "ec88fd824594ac3b",
-  "/summaries/a-room-of-ones-own/": "f1b7d85d5b2748c5",
-  "/summaries/a-short-history-of-nearly-everything/": "e316c4f26126c9ea",
+  "/summaries/a-room-of-ones-own/": "cd0ea7875caf18b9",
+  "/summaries/a-short-history-of-nearly-everything/": "796e46c5b49a82f4",
   "/summaries/active-listening-techniques/": "6d434bfba22b8c85",
-  "/summaries/all-about-love/": "1c3a01ee0105e54b",
+  "/summaries/ai-2041/": "6081a7b0e0d1e64a",
+  "/summaries/all-about-love/": "714ae87f164c525e",
   "/summaries/antifragile/": "d43ba07118f96311",
-  "/summaries/as-a-man-thinketh/": "5a036988f5baf1e3",
+  "/summaries/as-a-man-thinketh/": "8645802de221b38f",
   "/summaries/astrophysics-for-people-in-a-hurry/": "04d65e8a373fad3f",
   "/summaries/atlas-shrugged/": "5001131086422f16",
-  "/summaries/atomic-habits/": "61997facef226d99",
-  "/summaries/automate-the-boring-stuff-with-python-2nd-edition/": "79f8c6723c8f3eac",
+  "/summaries/atomic-habits/": "0f9f46a1a5c3e329",
+  "/summaries/automate-the-boring-stuff-with-python-2nd-edition/": "bf545673ef8c6664",
   "/summaries/becoming-supernatural/": "f72e2227493d8ce7",
   "/summaries/being-mortal/": "5aed399be9820ed6",
   "/summaries/biohack-your-brain/": "df62fcb45c568a30",
-  "/summaries/blink/": "e0daf571b4f2dd3e",
+  "/summaries/blink/": "f657137fae4fddc1",
   "/summaries/born-a-crime/": "f6a5f394dd6ddf38",
   "/summaries/boundaries/": "e888947de82c0feb",
   "/summaries/breaking-the-habit-of-being-yourself/": "f77c4d3635532588",
   "/summaries/calling-in-the-one-revised-and-expanded/": "d8c4fe373f04556f",
-  "/summaries/can-t-hurt-me/": "9208a6ee3418d2a2",
-  "/summaries/capital-in-the-21st-century/": "d11f398544ab7b2b",
-  "/summaries/cosmos/": "2559eb2e5431d94d",
+  "/summaries/can-t-hurt-me/": "3b16c588b11e60ef",
+  "/summaries/capital-in-the-21st-century/": "35f4d66e25b07d59",
+  "/summaries/cosmos/": "cc73b76d31b6fbf2",
   "/summaries/crucial-conversations-tools-for-talking-when-stakes-are-high/": "211878bbac6b6d67",
   "/summaries/cues/": "20e239f6c62349cd",
-  "/summaries/dare/": "def1aa5e6aaeb072",
+  "/summaries/dare/": "0d3a89dd430e1dc0",
   "/summaries/declutter-your-mind/": "7f097aa1d23959d5",
-  "/summaries/deep-work/": "a62d414a19ebc775",
+  "/summaries/deep-work/": "c94d771a21717243",
   "/summaries/digital-minimalism/": "dbf7147738805232",
-  "/summaries/don-t-believe-everything-you-think-why-your-thinking-is-the-beginning-and-end-of-suffering/": "a9be35300e062bf2",
-  "/summaries/don-t-overthink-it/": "86c86c8804c88c90",
+  "/summaries/don-t-believe-everything-you-think-why-your-thinking-is-the-beginning-and-end-of-suffering/": "1c234482e4ba3f76",
+  "/summaries/don-t-overthink-it/": "341a91fbe36076b8",
   "/summaries/dopamine-detox/": "6d828978ebdef80e",
   "/summaries/dopamine-nation/": "3270a49706707e00",
   "/summaries/drama-free/": "12083b039e90c2e1",
   "/summaries/eat-and-run/": "2dee69213b50e9b0",
-  "/summaries/eat-that-frog/": "f33bfec0468589de",
+  "/summaries/eat-that-frog/": "ee90199b00dd1b06",
   "/summaries/educated1/": "22a7ea720364eaba",
   "/summaries/ego-is-the-enemy/": "36aec8c750c7fbaf",
   "/summaries/einstein/": "a91e9b2cb25ed7b9",
-  "/summaries/elon-musk/": "c5500f4005f34b67",
+  "/summaries/elon-musk/": "f565c6b3a6a4eac4",
   "/summaries/emotional-blackmail/": "99b5950a3f8831b0",
-  "/summaries/emotional-intelligence1/": "dc0610ec91c778c9",
+  "/summaries/emotional-intelligence1/": "cc9f6beaba3fb0a8",
   "/summaries/factfulness-ten-reasons-we-re-wrong-about-the-world/": "a1df06f6eefb4c75",
   "/summaries/flow/": "c1b2caf8e0864ab9",
-  "/summaries/freakonomics/": "0b4ccb62beabaeb5",
-  "/summaries/games-people-play/": "5d6e53c6ed145da4",
+  "/summaries/freakonomics/": "06daf9121f6550cf",
+  "/summaries/games-people-play/": "f65288295afc775b",
   "/summaries/getting-things-done/": "ecc08f21640b0907",
-  "/summaries/getting-to-yes/": "c1476d65cee25dd2",
+  "/summaries/getting-to-yes/": "abf7db3e8eb3cc29",
   "/summaries/good-vibes-good-life/": "ff1751d178eff5e8",
-  "/summaries/grit/": "466a3aa7f2f0cd44",
-  "/summaries/guns-germs-and-steel/": "4d96aa8b6e4c2ae4",
-  "/summaries/hillbilly-elegy/": "ce85ae5205e0c7f8",
-  "/summaries/hinch-yourself-happy/": "b7f1b442d053101a",
+  "/summaries/grit/": "3a8c2aa764d57711",
+  "/summaries/guns-germs-and-steel/": "15349148d40b517a",
+  "/summaries/hillbilly-elegy/": "713aa01589b423d3",
+  "/summaries/hinch-yourself-happy/": "fdc075f8d9c21fef",
   "/summaries/hold-me-tight/": "3d4dde0e9514f79f",
   "/summaries/homo-deus/": "c48bf1cb21a547d1",
-  "/summaries/how-to-be-alone/": "8b5af5faa82a4bf1",
-  "/summaries/how-to-be-an-adult-in-relationships/": "5e38a22858ef0a31",
+  "/summaries/how-to-be-alone/": "a69aedb854883a2d",
+  "/summaries/how-to-be-an-adult-in-relationships/": "a5a45e9dc0d0b79d",
   "/summaries/how-to-be-your-own-therapist/": "d15b2de48021a199",
   "/summaries/how-to-break-up-with-your-phone/": "f5cd7c8752f2ba68",
   "/summaries/how-to-get-on-with-anyone/": "cf5f0c32fc0373ce",
   "/summaries/how-to-know-a-person/": "74f3599353184ca6",
-  "/summaries/how-to-make-people-like-you-in-90-seconds-or-less/": "d1fbbec8dc8454c8",
+  "/summaries/how-to-make-people-like-you-in-90-seconds-or-less/": "3d9c122ab1b69f44",
   "/summaries/how-to-make-sh-t-happen/": "50c5666c1f23e284",
-  "/summaries/how-to-read-a-book/": "dd5f68b86333519a",
+  "/summaries/how-to-read-a-book/": "ef5f29a93bbad493",
   "/summaries/how-to-stop-losing-your-shit-with-your-kids/": "1efb4991363a2134",
-  "/summaries/how-to-stop-worrying-and-start-living/": "3c30b414a1fe67a0",
+  "/summaries/how-to-stop-worrying-and-start-living/": "a533da56161dbe51",
   "/summaries/how-to-talk-so-kids-will-listen-listen-so-kids-will-talk/": "83089cbe6f60b6ba",
-  "/summaries/how-to-talk-to-anyone/": "6fb0ab63a9b4531c",
+  "/summaries/how-to-talk-to-anyone/": "5423547fdedbb85f",
   "/summaries/how-to-win-friends-influence-people-in-digital-age/": "c815f0b73e198a64",
   "/summaries/i-am-malala/": "d93a18ef164b26c9",
-  "/summaries/i-want-to-die-but-i-want-to-eat-tteokbokki/": "c3addec96bd19aaa",
+  "/summaries/i-want-to-die-but-i-want-to-eat-tteokbokki/": "cf39a10b2cd45532",
   "/summaries/i-will-teach-you-to-be-rich/": "ddafc9af1da02336",
-  "/summaries/ikigai/": "5af52558d5465497",
-  "/summaries/im-glad-my-mom-died/": "abfa3226dd8c1731",
-  "/summaries/influence/": "773e1cf60b6eece3",
+  "/summaries/ikigai/": "e81abc02818e43a4",
+  "/summaries/im-glad-my-mom-died/": "5600db5631e865dc",
+  "/summaries/influence/": "44b7e6c9f00abb9d",
   "/summaries/invent-and-wander/": "b3fdf3c29bbecf85",
   "/summaries/just-listen-discover-the-secret-to-getting-through-to-absolutely-anyone/": "4978be73c0949c3b",
   "/summaries/justice-1-hard-cases/": "3288a023f9083bde",
@@ -2814,24 +2865,25 @@
   "/summaries/love-unfu-ked/": "fe10190b68949a90",
   "/summaries/love-yourself-like-your-life-depends-on-it/": "9296b5d46872f95c",
   "/summaries/make-your-bed/": "f2bf452f507a1b57",
-  "/summaries/man-s-search-for-meaning/": "3799cc2951a5d3ec",
+  "/summaries/man-s-search-for-meaning/": "87b2e4c92d9d3527",
   "/summaries/mastery/": "1ce58bb18c157aa1",
-  "/summaries/meditations/": "f7e42f43d5045cf2",
-  "/summaries/men-are-from-mars-women-are-from-venus/": "1097ce75ab833e52",
-  "/summaries/million-dollar-habits/": "c33993e259a32eab",
+  "/summaries/meditations/": "6f7137e19dbcd4f5",
+  "/summaries/men-are-from-mars-women-are-from-venus/": "9cbd4952369ae00c",
+  "/summaries/million-dollar-habits/": "7e5801940fb47e75",
   "/summaries/mindful-relationship-habits/": "64fac5d01f37dadf",
-  "/summaries/mindset/": "9eb6dbc93846a6ed",
+  "/summaries/mindset/": "5b81ac81387982de",
   "/summaries/modern-romance/": "28550c38db2f91a4",
-  "/summaries/money-master-the-game/": "7e68694e7b33f5b2",
-  "/summaries/my-age-of-anxiety/": "7e396bde69d0fe5c",
+  "/summaries/money-master-the-game/": "adbdb1a2b670eb26",
+  "/summaries/my-age-of-anxiety/": "7e0e4f8eca8ba915",
   "/summaries/my-inventions/": "3d30897b0999ab8d",
+  "/summaries/naked-economics/": "4fa52ed86a5392d5",
   "/summaries/negotiation-hacks/": "3c6937225471d2dd",
-  "/summaries/never-split-the-difference/": "3da647fc867fb36f",
+  "/summaries/never-split-the-difference/": "9ab2fb63e3f11140",
   "/summaries/nexus-a-brief-history-of-information-networks-from-the-stone-age-to-ai/": "4ef687578296f78e",
   "/summaries/no-drama-discipline/": "28fe47c3390492e5",
-  "/summaries/no-excuses/": "b30257766b3382f8",
+  "/summaries/no-excuses/": "205914aa2f613df2",
   "/summaries/nonviolent-communication/": "835868d010fcd1d3",
-  "/summaries/on-writing/": "30a65423815b9a25",
+  "/summaries/on-writing/": "745ea3f6c0258fb2",
   "/summaries/outliers/": "3bd3284c7f336336",
   "/summaries/outwitting-the-devil/": "9c1c832648a42cdc",
   "/summaries/peak/": "90876b0d41fe340b",
@@ -2839,129 +2891,131 @@
   "/summaries/power-questions/": "c250bef53e9d3237",
   "/summaries/pre-suasion/": "ac2b88cf01bd47d0",
   "/summaries/presence/": "421069b8edfb6df8",
-  "/summaries/principles-for-dealing-with-the-changing-world-order/": "422ed63e22fe1726",
-  "/summaries/principles/": "f1959ecc61670858",
+  "/summaries/principles-for-dealing-with-the-changing-world-order/": "80fa6247a0771ae6",
+  "/summaries/principles/": "c33c21e96bc4a655",
   "/summaries/prisoners-of-geography-ten-maps-that-tell-you-everything-you-need-to-know-about-global-politics/": "3b910a09475007f5",
-  "/summaries/psycho-cybernetics-a-new-way-to-get-more-living-out-of-life/": "c8e8eb1097a5350d",
+  "/summaries/psycho-cybernetics-a-new-way-to-get-more-living-out-of-life/": "581598faeb1309ad",
   "/summaries/quiet/": "cbfd88d5f49dbe44",
-  "/summaries/read-people-like-a-book/": "78dac5e48723a750",
+  "/summaries/read-people-like-a-book/": "fe6ba44e29bf1ba0",
   "/summaries/reasons-to-stay-alive/": "07a66afc39446fe3",
-  "/summaries/refactoring-ui/": "a69271fa6c9e9df7",
-  "/summaries/rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money/": "926673692a954ac3",
+  "/summaries/refactoring-ui/": "929a6ada383d5d20",
+  "/summaries/rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money/": "108f29c44d3c9a57",
   "/summaries/salt-sugar-and-fat-how-the-food-giants-hooked-us/": "51dbad8a6095e68b",
-  "/summaries/sapiens/": "4abc188e3f3e2004",
-  "/summaries/scaling-up-excellence/": "96f70e361dfdeac9",
+  "/summaries/sapiens/": "f951490dfe1fb138",
+  "/summaries/scaling-up-excellence/": "fb1e00be1c45edf4",
   "/summaries/scrum1/": "83babefdd39b6ea3",
   "/summaries/set-boundaries-find-peace/": "9ca5ebd906b260f3",
-  "/summaries/shoe-dog/": "e9388e35d7bfa194",
+  "/summaries/shoe-dog/": "311513526525411b",
+  "/summaries/silent-spring/": "4fd3a0a38ad9e73b",
   "/summaries/single-on-purpose/": "18bd0f937de4100d",
   "/summaries/speed-reading/": "804e82565822246b",
-  "/summaries/start-with-why/": "f2a65259ec4b2244",
-  "/summaries/steve-jobs/": "15e2dd1c44ffd272",
+  "/summaries/start-with-why/": "0b53d3d9bda3144a",
+  "/summaries/steve-jobs/": "ddb963c35954d9a3",
   "/summaries/stolen-focus-why-you-cant-pay-attention/": "5d5dbd06ff6abca7",
   "/summaries/stop-checking-your-likes/": "6ad4dfba7b111e94",
   "/summaries/surely-youre-joking-mr-feynman/": "91fe1b92ac35946d",
-  "/summaries/surrounded-by-idiots/": "56cac261ce2b3b0d",
+  "/summaries/surrounded-by-idiots/": "a6586a2455df2a22",
   "/summaries/talk-like-ted/": "224532357173776e",
-  "/summaries/talking-to-strangers/": "2a2d472290bfb40d",
-  "/summaries/team-of-teams/": "13e15b2e40ab52bc",
-  "/summaries/ten-arguments-to-delete-your-social-media-account-right-now/": "28ee51c50b56be2b",
-  "/summaries/the-10x-rule/": "5e487e2e761cae52",
+  "/summaries/talking-to-strangers/": "1c882e68a96cd3d0",
+  "/summaries/team-of-teams/": "1fc4f705d89b84a2",
+  "/summaries/ten-arguments-to-delete-your-social-media-account-right-now/": "b028ac964a44a53b",
+  "/summaries/the-10x-rule/": "e061e02772e3fac2",
   "/summaries/the-11-laws-of-likability/": "7c7c55e9d23bc859",
   "/summaries/the-15-invaluable-laws-of-growth/": "c21dea2cb5c0aae4",
   "/summaries/the-2-hour-job-search-using-technology-to-get-the-right-job-faster/": "4faa99f99278f4b1",
   "/summaries/the-4-hour-body/": "fec39b9ecdce20fa",
-  "/summaries/the-4-hour-workweek/": "ea990d8cea725466",
-  "/summaries/the-48-laws-of-power/": "0661bbc946a9c970",
-  "/summaries/the-5-am-club/": "55cbc2f1e05637e6",
+  "/summaries/the-4-hour-workweek/": "74ef5674f9aaad97",
+  "/summaries/the-48-laws-of-power/": "8ad91c3afa1e74a7",
+  "/summaries/the-5-am-club/": "e992b574f5c78e29",
   "/summaries/the-5-love-languages-of-children/": "86dab95fb921f029",
   "/summaries/the-5-love-languages/": "3bb23da713f646ad",
   "/summaries/the-5-second-rule/": "c3077c9a727ef872",
-  "/summaries/the-7-habits-of-highly-effective-families/": "f7d4f24c2d4d90af",
-  "/summaries/the-7-habits-of-highly-effective-people/": "db9569e587efe068",
-  "/summaries/the-80-20-ceo/": "240cce65aebdbc98",
+  "/summaries/the-7-habits-of-highly-effective-families/": "0df04ef97df85d09",
+  "/summaries/the-7-habits-of-highly-effective-people/": "3720f42b70befaf1",
+  "/summaries/the-80-20-ceo/": "2d1b7770848238af",
   "/summaries/the-80-20-principle/": "e2613576b2bf69be",
-  "/summaries/the-anxious-generation/": "f04c0cd4f821154d",
-  "/summaries/the-art-of-loving/": "21827f5d324a0283",
-  "/summaries/the-art-of-reading-minds/": "7258c095702ff4fa",
-  "/summaries/the-art-of-seduction/": "805b602301ef291c",
+  "/summaries/the-anxious-generation/": "735dee3d4be6e859",
+  "/summaries/the-art-of-loving/": "2a16549c2559af2f",
+  "/summaries/the-art-of-reading-minds/": "536c9d9db8f621cf",
+  "/summaries/the-art-of-seduction/": "a10c149e8cb29e21",
   "/summaries/the-art-of-stillness/": "3dbb125ea1f9970e",
-  "/summaries/the-art-of-war/": "bc1d4e181d9233a8",
+  "/summaries/the-art-of-war/": "001bd2fe1dc820b5",
   "/summaries/the-automatic-millionaire-expanded-and-updated/": "65aaca0136acea09",
-  "/summaries/the-bhagavad-gita/": "3d3c87097e863cfb",
+  "/summaries/the-bhagavad-gita/": "dc552ec12af41301",
   "/summaries/the-black-swan/": "b694dcd4e187b8c9",
-  "/summaries/the-body-keeps-the-score/": "f766b4823f0da250",
+  "/summaries/the-body-keeps-the-score/": "3fd767234d74961e",
   "/summaries/the-book-you-wish-your-parents-had-read-and-your-children-will-be-glad-that-you-did/": "ee38cf6cb6074137",
   "/summaries/the-charisma-myth/": "f98cf5ecc500da69",
   "/summaries/the-code-of-the-extraordinary-mind/": "4a025db86ca11d00",
-  "/summaries/the-courage-to-be-disliked/": "75f7a0a44fb98bfa",
+  "/summaries/the-courage-to-be-disliked/": "819d06dab67bd6f7",
   "/summaries/the-danish-way-of-parenting/": "45a41773761f966f",
-  "/summaries/the-design-of-everyday-things/": "0c26385188fb17e7",
+  "/summaries/the-design-of-everyday-things/": "f4b8f470faec43d8",
   "/summaries/the-diary-of-a-ceo/": "cbaa554e94a712ea",
   "/summaries/the-fire-next-time/": "b034762e3ef837ff",
-  "/summaries/the-four-agreements/": "a352d380bf493a5c",
-  "/summaries/the-good-life-lessons-from-the-world-s-longest-scientific-study-of-happiness/": "f4257af6306a1b35",
+  "/summaries/the-four-agreements/": "8c81033232f21374",
+  "/summaries/the-good-life-lessons-from-the-world-s-longest-scientific-study-of-happiness/": "d413a2c1dcee5e47",
   "/summaries/the-great-ceo-within/": "316a1d06c3de4a24",
   "/summaries/the-immortal-life-of-henrietta-lacks/": "e4c2e11fca093613",
-  "/summaries/the-intelligent-investor/": "f32ac5728fd39487",
+  "/summaries/the-intelligent-investor/": "bb2a6baa638578a4",
   "/summaries/the-last-lecture/": "28cbf60d2175ad90",
-  "/summaries/the-laws-of-human-nature/": "d4e2e2e1c7c3e55b",
+  "/summaries/the-laws-of-human-nature/": "89c18bdd6493cbbc",
   "/summaries/the-lean-startup/": "c8689bbd8d2b573a",
   "/summaries/the-let-them-theory-a-life-changing-tool-that-millions-of-people-can-t-stop-talking-about/": "8b209b131d578c38",
-  "/summaries/the-magic-of-thinking-big/": "c3ddbad313fc1c89",
+  "/summaries/the-magic-of-thinking-big/": "03ce49528594a223",
   "/summaries/the-man-who-mistook-his-wife-for-a-hat/": "45ef321d5f196103",
   "/summaries/the-millionaire-next-door/": "a7c46a2d1514c1d4",
   "/summaries/the-mind-gut-connection/": "ddceeb7885c10cfd",
   "/summaries/the-miracle-morning/": "ea020f4ca02b52d8",
-  "/summaries/the-monk-who-sold-his-ferrari/": "e2690f666343f513",
-  "/summaries/the-mountain-is-you/": "5ef8ded03e616b5a",
-  "/summaries/the-next-millionaire-next-door/": "0cee972384d1215d",
+  "/summaries/the-monk-who-sold-his-ferrari/": "23a30a76aebe2f4f",
+  "/summaries/the-mountain-is-you/": "c0e47a942142845b",
+  "/summaries/the-next-millionaire-next-door/": "2901ff0d3d4fa881",
   "/summaries/the-obstacle-is-the-way/": "bceab1182afb92a5",
-  "/summaries/the-omnivores-dilemma/": "5fc86e3f2df36fb9",
-  "/summaries/the-one-thing/": "a231db164723c72c",
+  "/summaries/the-omnivores-dilemma/": "ca7063b0d9f3f7ab",
+  "/summaries/the-one-thing/": "939d0d66b43af900",
   "/summaries/the-personal-mba/": "b1ceffb97a31178e",
   "/summaries/the-pomodoro-technique/": "b39bfcaee78103a7",
-  "/summaries/the-power-of-habit/": "eaed29ddd5564b31",
-  "/summaries/the-power-of-now/": "5e2e704559b8c329",
-  "/summaries/the-power-of-positive-thinking/": "be412464f1591565",
-  "/summaries/the-power-of-your-subconscious-mind/": "946b6b440d30cdf5",
-  "/summaries/the-prince/": "45694a64833900d5",
-  "/summaries/the-psychology-of-money/": "382747fd0ad91a7d",
+  "/summaries/the-power-of-habit/": "e8e13c70b9b2062d",
+  "/summaries/the-power-of-now/": "1e2d090415437522",
+  "/summaries/the-power-of-positive-thinking/": "61c9afc0fab6b407",
+  "/summaries/the-power-of-your-subconscious-mind/": "289f43b0e93c4000",
+  "/summaries/the-prince/": "dfba992a1bd4c7e3",
+  "/summaries/the-psychology-of-money/": "ea8d8ddb7de7a71d",
+  "/summaries/the-republic/": "03e849fa61c25845",
   "/summaries/the-rise-and-fall-of-the-third-reich/": "254337f5397a43ae",
   "/summaries/the-road-less-traveled/": "6de567e3daa330ee",
-  "/summaries/the-science-of-getting-rich/": "061f7d99b10cac69",
+  "/summaries/the-science-of-getting-rich/": "955ed50955372e34",
   "/summaries/the-science-of-self-discipline/": "416018156815e0f2",
-  "/summaries/the-secret/": "e1123496d872bd4e",
-  "/summaries/the-selfish-gene/": "1d2e555f88c1978f",
-  "/summaries/the-simple-path-to-wealth/": "14ee27503439657b",
+  "/summaries/the-secret/": "729f23016ab049d0",
+  "/summaries/the-selfish-gene/": "8accab405fb279f2",
+  "/summaries/the-simple-path-to-wealth/": "ceea1d82e3503ab9",
   "/summaries/the-state-of-affairs/": "8d18491630e513f2",
-  "/summaries/the-subtle-art-of-not-giving-a-f-ck/": "793b7563175c6f72",
+  "/summaries/the-subtle-art-of-not-giving-a-f-ck/": "f4db747277d59648",
   "/summaries/the-sum-of-us/": "e02ba0a7fb5d3027",
   "/summaries/the-tipping-point/": "c1abaffc417274aa",
   "/summaries/the-untethered-soul/": "f47f5505b5ae594d",
   "/summaries/the-whole-brain-child/": "3719c777f686bdb1",
   "/summaries/think-again/": "a01e077aa8982e96",
-  "/summaries/think-and-grow-rich/": "e2f8681c62185c02",
-  "/summaries/think-like-a-monk/": "a30938c1b2e512af",
-  "/summaries/thinking-fast-and-slow/": "e015988269f02c62",
+  "/summaries/think-and-grow-rich/": "81edc2d8375bacb3",
+  "/summaries/think-like-a-monk/": "e340326e4314e573",
+  "/summaries/thinking-fast-and-slow/": "ca404ac646553ae9",
   "/summaries/tiny-habits/": "ec760f6747f2a678",
-  "/summaries/tuesdays-with-morrie/": "06ed264f02737297",
-  "/summaries/turn-the-ship-around/": "68c8cb23516e2c51",
+  "/summaries/tuesdays-with-morrie/": "7610741611df5d81",
+  "/summaries/turn-the-ship-around/": "438380302d08a058",
   "/summaries/unf-k-yourself/": "58db9d4064c17d9d",
   "/summaries/unlimited-memory/": "30a07472bd3ca214",
-  "/summaries/what-if-serious-scientific-answers-to-absurd-hypothetical-questions/": "3806fce3c99c1311",
-  "/summaries/what-the-most-successful-people-do-before-breakfast/": "1dcb7b87fde1695f",
+  "/summaries/what-if-serious-scientific-answers-to-absurd-hypothetical-questions/": "9f11bda6bdbaeff2",
+  "/summaries/what-the-most-successful-people-do-before-breakfast/": "e44e667a74bfc9b0",
   "/summaries/when-breath-becomes-air/": "b4c3f0ed6cf3db30",
-  "/summaries/who-moved-my-cheese-an-amazing-way-to-deal-with-change-in-your-work-and-in-your-life/": "3bc9549298f11ee5",
-  "/summaries/why-does-he-do-that/": "c87d684e91cac979",
-  "/summaries/why-has-nobody-told-me-this-before/": "afde2a70214276b4",
+  "/summaries/who-moved-my-cheese-an-amazing-way-to-deal-with-change-in-your-work-and-in-your-life/": "a54cd31ab6096f65",
+  "/summaries/why-does-he-do-that/": "16f2d6190e6cfb2d",
+  "/summaries/why-has-nobody-told-me-this-before/": "a7525b2c135aba5a",
   "/summaries/why-nations-fail/": "a6d2417680ccb192",
-  "/summaries/why-we-sleep/": "d421c6f2f08cad7f",
+  "/summaries/why-we-sleep/": "dacde03ed7624dc0",
   "/summaries/women-who-love-too-much/": "5e65783fb7bc6ec5",
   "/summaries/women-who-run-with-the-wolves/": "fec2c0286d1ad1c5",
   "/summaries/words-that-change-minds/": "add512da49a4f03d",
   "/summaries/you-are-a-badass-at-making-money/": "de5771fbd6bf7fc9",
-  "/summaries/you-re-not-listening/": "206b7efec8e8697a",
-  "/summaries/zero-to-one/": "ee731fbee4604b27"
+  "/summaries/you-re-not-listening/": "17854ac72834455c",
+  "/summaries/zero-to-one/": "dd304ddf35ed50fe"
  }
 }

@@ -35,10 +35,10 @@ Bookmuse is free to download. One summary a day is free to read in full, the sam
 
 ### Thinking, Fast and Slow — Daniel Kahneman
 Page: https://bookmuse.wanngo.com/summaries/thinking-fast-and-slow/
-Core idea: Your mind runs on a fast, automatic storyteller that feels sure and a slow, lazy checker that mostly signs off, so thinking better means learning the storyteller's tricks by name and slowing down when the stakes are high.
+Core idea: Your mind runs on a fast, automatic storyteller that feels sure and a slow, lazy checker that mostly goes along with it, so thinking better means learning the storyteller's tricks by name and slowing down when the stakes are high.
 About the book: Thinking, Fast and Slow (2011) is Daniel Kahneman's tour of how the mind makes judgments and choices. Kahneman, a psychologist who won the Nobel Prize in economics, spent decades testing how people really think, much of it with his friend Amos Tversky. The book describes two ways of thinking, a fast one that jumps to a story and a slow one that is supposed to check it, and the mistakes that come from trusting the fast one too much. It is for anyone who wants to spot those mistakes in their own decisions.
 Categories: Productivity, Self-Growth
-Length: 8 lessons, 18 min
+Length: 8 lessons, 19 min
 Lessons:
 1. Two characters in your head: The fast mind that answers, and the lazy one that checks
 2. What you see is all there is: A confident story from little, and an easy swap
@@ -54,7 +54,7 @@ Page: https://bookmuse.wanngo.com/summaries/atomic-habits/
 Core idea: Small habits, repeated every day, build the person you want to become. Make good habits obvious, attractive, easy and satisfying, and flip those four laws to break bad ones.
 About the book: Atomic Habits (2018) is James Clear's practical guide to building good habits and breaking bad ones. Clear, a writer who rebuilt his own life with small habits after a serious injury in high school, draws on psychology and everyday stories. He argues that results come from systems, not goals: tiny changes, repeated every day, add up to big ones. The book gives four simple laws that make any habit easier to start and harder to drop.
 Categories: Self-Growth, Productivity
-Length: 7 lessons, 17 min
+Length: 7 lessons, 18 min
 Lessons:
 1. Tiny gains add up: Get 1% better each day, and trust your system
 2. Habits shape who you are: Every action is a vote for who you become
@@ -69,11 +69,11 @@ Page: https://bookmuse.wanngo.com/summaries/the-7-habits-of-highly-effective-peo
 Core idea: Lasting change works from the inside out: change how you see things, then build seven habits that take you from depending on others, to standing on your own, to working well with others.
 About the book: The 7 Habits of Highly Effective People is a self-help classic by Stephen R. Covey, first published in 1989. Covey read about 200 years of writing on success and found that the early books taught character, while later ones taught image and quick tricks. He argues that lasting change works from the inside out: you change how you see things, then build seven habits that move you from depending on others, to standing on your own, to working well with others. A habit of regular renewal keeps it all going.
 Categories: Self-Growth, Productivity, Leadership
-Length: 8 lessons, 19 min
+Length: 8 lessons, 20 min
 Lessons:
 1. See it from the inside out: Why tricks fail, and the map of all seven habits
 2. Habit 1: Be proactive: Between what happens and what you do, you get to choose
-3. Habit 2: Begin with the end in mind: Know where you are going before you climb
+3. Habit 2: Keep the end in mind: Know where you are going before you climb
 4. Habit 3: Put first things first: Spend your time on what matters, not on what shouts
 5. Habit 4: Think win/win: Look for answers where everyone gains
 6. Habit 5: Seek first to understand: Listen to understand, then ask to be understood
@@ -131,7 +131,7 @@ Page: https://bookmuse.wanngo.com/summaries/the-monk-who-sold-his-ferrari/
 Core idea: A fulfilling life is built from the inside: a trained mind, a clear purpose, daily self-improvement and a life of giving, lived now and not later.
 About the book: The Monk Who Sold His Ferrari is a fable by Robin Sharma, a former lawyer, first published in 1997. A star trial lawyer sells his mansion and his Ferrari after a heart attack, and learns seven virtues from sages in the Himalayas. It argues that a fulfilling life is built from the inside, and it offers simple daily practices. It is a story, not research, for readers who feel busy and empty.
 Categories: Happiness, Self-Growth
-Length: 7 lessons, 18 min
+Length: 7 lessons, 19 min
 Lessons:
 1. Master your mind: The garden: what you let into your mind decides what grows.
 2. Follow your purpose: The lighthouse: know what you want and aim at it.
@@ -146,7 +146,7 @@ Page: https://bookmuse.wanngo.com/summaries/how-to-talk-to-anyone/
 Core idea: Success with people comes from small moves you can learn, and every one of them aims at the same thing: making the other person feel special and at ease.
 About the book: How to Talk to Anyone is a guide to ninety-two small tricks for meeting people, talking with them and winning their trust. Leil Lowndes, a communications coach, wrote it, and this edition was first published in 1999. She read the research on how people connect and watched very successful, well-liked people to find what they do. She argues that these moves can be learned, and the book is for anyone who wants easier conversations at work, at parties and on the phone.
 Categories: Negotiation
-Length: 8 lessons, 16 min
+Length: 8 lessons, 17 min
 Lessons:
 1. Your body speaks first: A slow smile and steady eyes make people feel special
 2. Small talk is music: Match their mood, then say almost anything with warmth
@@ -311,6 +311,22 @@ Lessons:
 6. Fame and money: Enjoy them if they come, but don't chase them
 7. A little practice each day: How to start and how to see your progress
 
+### AI 2041 — Kai-Fu Lee and Chen Qiufan
+Page: https://bookmuse.wanngo.com/summaries/ai-2041/
+Core idea: AI will do what people aim it at, so whether it enriches us or harms us depends on human choices, and by 2041 it will not be a mind of its own.
+About the book: AI 2041 is a 2021 book by Kai-Fu Lee, a computer scientist and investor, and Chen Qiufan, a science fiction writer. It pairs ten short stories set in 2041 with essays that explain the real technology behind each one. It argues that AI will bring great wealth and real dangers, that no machine will match the human mind by 2041, and that people still decide how the story ends. It is for general readers.
+Categories: Society & Tech
+Length: 8 lessons, 23 min
+Lessons:
+1. AI chases one goal: The Golden Elephant: a deep-learning AI cares only about its goal.
+2. Fakes and detectors race: Gods Behind the Masks: deepfakes, and who wins the race.
+3. How AI learns language: Twin Sparrows: guessing the next word, and AI tutors.
+4. Self-driving, step by step: The Holy Driver: six levels, and what must change.
+5. Weapons that choose alone: Quantum Genocide: cheap drones and no brake.
+6. What AI cannot do: The Job Savior: routine jobs go, and the 3 Rs.
+7. Who should hold your data: Isle of Happiness: a keeper whose interests match yours.
+8. A world of plenitude: Dreaming of Plenitude: nearly free goods, and new money.
+
 ### Life 3.0 — Max Tegmark
 Page: https://bookmuse.wanngo.com/summaries/life-3-0/
 Core idea: AI could start a new stage of life that designs its own body and mind, so we should decide now what future we want.
@@ -326,6 +342,22 @@ Lessons:
 6. Twelve possible futures: From paradise to extinction.
 7. Make its goals match ours: Skill, not evil, is the danger.
 8. Why consciousness matters: Experience gives the universe meaning.
+
+### The Republic — Plato
+Page: https://bookmuse.wanngo.com/summaries/the-republic/
+Core idea: A just city and a just person work the same way: each part does its own work, and wisdom leads. That life is the happiest one, even if no one ever knows.
+About the book: The Republic is a long conversation written by the Greek thinker Plato, who lived in Athens over two thousand years ago. Socrates and his friends ask whether it is better to be just than unjust, even if no one would ever know. To answer, they build an ideal city in words and use it as a picture of the human soul, then ask who should rule, what real knowledge is, how cities fall into tyranny and which life is happiest. It is for anyone who wonders why to be good and what a fair society needs.
+Categories: Society & Tech, Personalities
+Length: 8 lessons, 24 min
+Lessons:
+1. Would you be just unseen?: The ring that makes you invisible, and the test of justice
+2. Each does their own work: Justice found first in a city
+3. Three parts of the soul: Reason, spirit and appetite, and what keeps them in order
+4. Why philosophers should rule: The ship, its crew and the one who knows the stars
+5. Opinion and real knowledge: The sun and the divided line
+6. The cave: Prisoners who take shadows for the truth
+7. How a good city goes bad: From honor to wealth, to freedom, to tyranny
+8. Why the just life is happiest: The tyrant’s misery and the choice of lives
 
 ### The State of Affairs — Esther Perel
 Page: https://bookmuse.wanngo.com/summaries/the-state-of-affairs/
@@ -452,6 +484,21 @@ Lessons:
 6. Ideas ahead of their time: Broken promises, lost money, and why he kept going
 7. Invent to bring people together: His plan for a wireless world, and his view of peace
 
+### Silent Spring — Rachel Carson
+Page: https://bookmuse.wanngo.com/summaries/silent-spring/
+Core idea: The poisons sprayed to kill insects and weeds spread through water, soil and food, pile up in living things, harm wildlife that was never the target, often make pests worse, and build up in us, so the wise way is to spray far less, use nature's own checks, and let the public know.
+About the book: Silent Spring (1962) is Rachel Carson's warning about the chemical sprays that farms, forests, towns and gardens used after World War II. Carson, an American writer, gathered cases from many places to show that these poisons spread through soil, water and food, harm wildlife, often make pests worse, and build up in people. The book does not ask to ban every poison. It asks for wiser ways to control pests, and for the public's right to know what is being sprayed.
+Categories: Society & Tech, Home & Environment
+Length: 7 lessons, 18 min
+Lessons:
+1. Poisons do not stay put: They last for years and travel through soil and water.
+2. Poison piles up: Animals high in the food chain store more of it.
+3. Why the birds go quiet: It reaches birds through their food and ends the next generation.
+4. Spraying can backfire: It kills a pest's enemies and breeds tougher pests.
+5. Small doses add up: Many tiny doses build up in our own bodies.
+6. Let nature do the work: A pest's own enemies and habits often beat poison.
+7. The right to know: The public is not asked, and Carson says it should be.
+
 ### The Tipping Point — Malcolm Gladwell
 Page: https://bookmuse.wanngo.com/summaries/the-tipping-point/
 Core idea: Ideas, products and habits spread like epidemics, and a small push in the right place can tip them, because of three things: a few special people, a message that sticks and the setting.
@@ -465,6 +512,23 @@ Lessons:
 4. The Power of Context: How a place, more than a person, shapes what we do.
 5. The Rule of 150: Why groups change when they get too big.
 6. Small pushes in the right place: How to start your own epidemic.
+
+### Naked Economics — Charles Wheelan
+Page: https://bookmuse.wanngo.com/summaries/naked-economics/
+Core idea: Economics is simple logic about how people chase what makes them better off, and that logic explains markets, governments, money and trade.
+About the book: Naked Economics, by Charles Wheelan, explains the big ideas of economics in plain words, with stories in place of graphs and equations. Wheelan teaches public policy and has written for The Economist. First published in 2002, this is its third edition, from 2019. The book shows how incentives, prices, information, skills, money and trade shape everyday life, and where markets and governments each go wrong. It is written for smart readers who never studied economics.
+Categories: Money & Investments, Society & Tech
+Length: 9 lessons, 20 min
+Lessons:
+1. People follow incentives: Change the reward and you change what people do.
+2. Prices carry the message: A price tells strangers what to make and buy.
+3. Markets need rules: What government must do, and what a market cannot.
+4. Small groups win: A few with much to gain beat a crowd with little to lose.
+5. The side that knows less loses: Hidden facts can break a market.
+6. Skills make people rich: What you can do decides how well you live.
+7. No free lunch in investing: Why you cannot beat the market, and what to do.
+8. The economy has a speed limit: Too slow costs jobs, too fast costs prices. The Fed steers.
+9. Trade makes us richer: Each side does its best work, and both gain.
 
 ### Peak — Anders Ericsson, Robert Pool
 Page: https://bookmuse.wanngo.com/summaries/peak/
@@ -627,7 +691,7 @@ Page: https://bookmuse.wanngo.com/summaries/how-to-stop-worrying-and-start-livin
 Core idea: Worry wears down your body and clouds your mind, but you can break the habit by living one day at a time, facing the worst with clear facts, and choosing calm action.
 About the book: How to Stop Worrying and Start Living (1948) is Dale Carnegie's handbook for people worn down by worry. He gathered its rules from his adult classes, where students tried them and reported back, and from the stories of well-known people. It argues that worry is a habit you can break with a few plain steps: live one day at a time, face the worst calmly, get the facts, and keep busy. Every rule comes with real stories that show it working.
 Categories: Self-Growth, Happiness
-Length: 6 lessons, 17 min
+Length: 6 lessons, 18 min
 Lessons:
 1. Live in day-tight compartments: Shut out yesterday and tomorrow, and put all your strength into today
 2. The magic formula for crises: Name the worst, accept it, and calmly improve on it
@@ -694,7 +758,7 @@ Lessons:
 4. Fear means you care: Fear shows what matters. A shrug shows what does not.
 5. Do more than think: Knowing is easy. Starting small is how you close the gap.
 6. Happiness is not a finish line: Getting more does not last. Daily life is where happiness lives.
-7. The crowd is in your head: The people you fear will judge you are mostly one or two.
+7. The crowd is in your head: The people you fear will judge you are often just one or two.
 8. Love is something you give: You cannot win love. You can give it, and give it to yourself.
 
 ### Being Mortal — Atul Gawande
@@ -718,7 +782,7 @@ Page: https://bookmuse.wanngo.com/summaries/think-and-grow-rich/
 Core idea: Napoleon Hill says every achievement starts as an idea. A burning goal, a written plan, quick decisions, steady effort and a few helpers turn it into real results.
 About the book: Think and Grow Rich! (1937) is Napoleon Hill's best-selling guide to success, written during the Great Depression. Hill, an American writer, says it comes from more than twenty years of studying over 500 successful people, after the steel owner Andrew Carnegie suggested the work. It gives thirteen steps that run from a burning desire for one clear goal to Hill's own ideas about the mind. It argues that ideas, plans, firm decisions and persistence build achievement, and it is for anyone who wants to set a goal and act on it.
 Categories: Self-Growth, Money & Investments
-Length: 8 lessons, 17 min
+Length: 8 lessons, 18 min
 Lessons:
 1. The thirteen steps: All thirteen in one place, and which have no evidence
 2. Desire is not a wish: One clear goal you want badly, and six actions to start
@@ -734,7 +798,7 @@ Page: https://bookmuse.wanngo.com/summaries/money-master-the-game/
 Core idea: Anyone can build an income for life: decide how much of every paycheck you keep, avoid the hidden costs, and follow seven simple steps in order.
 About the book: Money: Master the Game is a 2014 book by the American coach and speaker Tony Robbins. He spent four years interviewing 50 of the world's best investors and turned their ideas into seven simple steps to an income for life. It argues that ordinary people can reach financial freedom by saving automatically, avoiding hidden fees, planning an income and giving. It is written for readers in the United States.
 Categories: Money & Investments
-Length: 8 lessons, 18 min
+Length: 8 lessons, 19 min
 Lessons:
 1. Seven steps to an income for life: The whole plan on one page
 2. Pay yourself first: Keep a set share of every paycheck, automatically
@@ -766,7 +830,7 @@ Page: https://bookmuse.wanngo.com/summaries/the-4-hour-workweek/
 Core idea: You do not need a million dollars or a retirement party to live freely: free your time and your place first, in four steps called DEAL.
 About the book: The 4-Hour Workweek is a 2007 book by Timothy Ferriss, a writer and start-up founder. It argues that you can live a rich life now, without waiting for retirement, by freeing your time and place. The book gives a four-step plan called DEAL: define your goals, eliminate wasted time, automate your income and liberate yourself from the office. It is for employees and owners who want more freedom.
 Categories: Productivity, Business & Career
-Length: 8 lessons, 19 min
+Length: 8 lessons, 20 min
 Lessons:
 1. Freedom is the real wealth: Money is worth more when you control your time and place. DEAL is the plan.
 2. Define your worst case: Step D: write down what you fear and see that it is smaller than it feels.
@@ -1075,7 +1139,7 @@ Page: https://bookmuse.wanngo.com/summaries/emotional-intelligence1/
 Core idea: Feelings can swamp your thinking, or they can guide it. Goleman says five skills decide which one happens, and that these skills can matter as much as IQ, and sometimes more.
 About the book: Emotional Intelligence is a book by the psychologist and science writer Daniel Goleman, first published in Great Britain in 1996. It brings together brain research, studies of children and studies of couples. Goleman argues that handling feelings well is a set of five skills: knowing your emotions, managing them, motivating yourself, recognizing emotions in others, and handling relationships. He says these skills can matter as much as IQ, sometimes more, and that they can be learned.
 Categories: Self-Growth, Productivity
-Length: 7 lessons, 19 min
+Length: 7 lessons, 20 min
 Lessons:
 1. Two minds in one head: Why a strong feeling can act before you think
 2. Smart is not enough: IQ is not the whole story, and the five skills
@@ -1090,7 +1154,7 @@ Page: https://bookmuse.wanngo.com/summaries/talking-to-strangers/
 Core idea: We misread strangers because we start by believing them, trust faces and manner that do not show feelings, and ignore the setting, so we should meet them with caution and humility.
 About the book: Talking to Strangers (2019) is Malcolm Gladwell’s look at why we so often misjudge people we do not know. Gladwell, a staff writer at The New Yorker and a bestselling author, builds the book on true cases: a spy in the Pentagon, an investment fraud, a prime minister and Hitler, and a traffic stop that ended in a death. He argues that we start by believing strangers, read their faces as if they showed feelings, and ignore the setting a person is in. It is for anyone who has to judge people they have just met.
 Categories: Negotiation, Society & Tech
-Length: 7 lessons, 19 min
+Length: 7 lessons, 20 min
 Lessons:
 1. Strangers are not easy: Meeting a person can make your judgment worse, not better.
 2. We default to truth: We start by believing, and only enough doubt breaks the habit.
@@ -1194,7 +1258,7 @@ Page: https://bookmuse.wanngo.com/summaries/my-age-of-anxiety/
 Core idea: Anxiety is fear of something that has not happened yet. It grows from body, mind, genes, childhood and stress, so no single cure covers it.
 About the book: My Age of Anxiety (2013) is a memoir and history by Scott Stossel, a magazine editor who has had severe anxiety since childhood. He mixes his own story with what doctors, philosophers and scientists have said about anxiety for three thousand years. He argues that anxiety grows from body, mind, genes, childhood and stress. It is for readers who want to understand anxiety, their own or someone else's.
 Categories: Self-Growth, Health
-Length: 7 lessons, 18 min
+Length: 7 lessons, 19 min
 Lessons:
 1. Fear about what has not happened: What anxiety is, and how it differs from fear
 2. The loop between body and mind: How a body signal and a worry feed each other
@@ -1271,7 +1335,7 @@ Page: https://bookmuse.wanngo.com/summaries/why-has-nobody-told-me-this-before/
 Core idea: Your feelings are built from your thoughts, your body and your actions, so you have more power over them than you were taught, and a few simple tools put that power to use.
 About the book: Why Has Nobody Told Me This Before? (2022) is a self-help toolbox by clinical psychologist Dr. Julie Smith, who shares short mental health videos online. It teaches the skills she uses in therapy, written for everyone: how feelings are built, how to step back from thoughts, and how to face fear, loss and failure. It is not therapy, and it advises seeing a professional whenever you are worried about your mental health.
 Categories: Self-Growth, Health
-Length: 7 lessons, 18 min
+Length: 7 lessons, 19 min
 Lessons:
 1. Your mood has parts you can change: Feelings come from thoughts, body and actions
 2. Thoughts are not facts: Step back, and choose where your attention goes
@@ -1635,7 +1699,7 @@ Page: https://bookmuse.wanngo.com/summaries/how-to-be-alone/
 Core idea: When a home was never safe, you can feel alone in a crowd. The way through is to care for yourself, let kind people in, and say what you need.
 About the book: How to Be Alone is a 2018 memoir by the comedian and writer Lane Moore. She tells how growing up without a safe family shaped her friendships, her love life and her sense of belonging, and what helped her feel less alone. It is for anyone who feels lonely, even with people around.
 Categories: Self-Growth, Love & Sex
-Length: 7 lessons, 17 min
+Length: 7 lessons, 18 min
 Lessons:
 1. Having contacts is not having someone: Why a full phone can still feel empty
 2. One person cannot be your whole home: Why you hold on too tight
@@ -2225,7 +2289,7 @@ Page: https://bookmuse.wanngo.com/summaries/the-anxious-generation/
 Core idea: Jonathan Haidt argues that children born after 1995 grew up anxious because adults overprotected them in the real world and underprotected them online.
 About the book: The Anxious Generation (2024) is a book by Jonathan Haidt, a social psychologist at New York University. He argues that teens became more anxious and depressed in the early 2010s because childhood moved from free play to phones. He names four harms of a phone-based childhood and four reforms for parents and schools, and says some of his findings are contested.
 Categories: Health, Family
-Length: 8 lessons, 17 min
+Length: 8 lessons, 18 min
 Lessons:
 1. The great rewiring: Teen mental health fell in the early 2010s, in many countries
 2. Too little play: Children grow strong through free play and small risks
@@ -2241,7 +2305,7 @@ Page: https://bookmuse.wanngo.com/summaries/the-art-of-reading-minds/
 Core idea: People show much of what they think and feel in their body, face and voice, often without knowing it. If you notice it and adapt to it, you understand people better and they follow you more easily.
 About the book: The Art of Reading Minds is a guide to understanding people through what they show without words. Henrik Fexeus, a Swedish mentalist, first published it in 2007, and this updated edition came out in 2019. He argues that thoughts show in the body and voice, and teaches how to build rapport, notice feelings and use words with care. It is for anyone who wants to communicate better.
 Categories: Self-Growth, Negotiation
-Length: 7 lessons, 19 min
+Length: 7 lessons, 18 min
 Lessons:
 1. Your body shows your thoughts: Why watching people tells you what they feel.
 2. Rapport: become like them: People trust people who seem like themselves.
@@ -2256,7 +2320,7 @@ Page: https://bookmuse.wanngo.com/summaries/the-art-of-war/
 Core idea: The best win costs the least: you prepare, you learn what the enemy will do, and you win before the fight starts, or without a fight at all.
 About the book: The Art of War is a short book on war from ancient China, written by Sun Tzu, a general of the state of Wu who tradition says lived about 2,500 years ago. Its thirteen chapters explain how to plan, how to read the enemy and how to win at the lowest cost. The book's main claim is that the best victory comes from preparing well and knowing more than the enemy, so the fight is won before it starts, or never has to happen. It is for anyone who faces a rival or leads other people. The English text is Lionel Giles's translation.
 Categories: Negotiation, Society & Tech, Leadership
-Length: 8 lessons, 18 min
+Length: 8 lessons, 19 min
 Lessons:
 1. Count the odds first: Most battles are decided before they start
 2. Win without a fight: A long war costs more than it wins
@@ -2378,7 +2442,7 @@ Page: https://bookmuse.wanngo.com/summaries/ikigai/
 Core idea: A long, happy life starts with a reason to get up each morning, kept alive by staying busy, close to friends, light on food, gentle in movement and calm in pace.
 About the book: Ikigai is a short book by Héctor García and Francesc Miralles, first published in Spanish in 2016. The authors visited Ogimi, a village on the island of Okinawa where people live longer than almost anywhere, and interviewed its oldest residents. They argue that a reason to get up each morning, kept alive by friends, light food, gentle movement and a calm pace, is the Japanese secret to a long and happy life. It is for anyone who wants more meaning and energy in everyday life.
 Categories: Happiness
-Length: 7 lessons, 18 min
+Length: 7 lessons, 19 min
 Lessons:
 1. A reason to get up: What ikigai is, and why Japan has no word for retiring
 2. Meaning is found, not made: Viktor Frankl on discovering your purpose
@@ -2456,7 +2520,7 @@ Page: https://bookmuse.wanngo.com/summaries/cosmos/
 Core idea: We live on a small world in a vast and ancient Cosmos, we come from it, and science is how we found out.
 About the book: Cosmos is a 1980 book by the astronomer Carl Sagan, written beside his thirteen-part television series. It tells how people learned the size, the age and the makeup of the universe, from a stick and a shadow in ancient Alexandria to spacecraft that left Earth. It argues that we are a small part of a vast Cosmos, that science is how we found this out, and that our survival depends on keeping that wider view.
 Categories: Society & Tech
-Length: 10 lessons, 25 min
+Length: 10 lessons, 24 min
 Lessons:
 1. A small place in a vast Cosmos: Earth is one rare spot in a mostly empty universe.
 2. A world that can be understood: A stick, a shadow and a good question measured the Earth.
@@ -2613,7 +2677,7 @@ Page: https://bookmuse.wanngo.com/summaries/guns-germs-and-steel/
 Core idea: Peoples ended up with different power because of the land, plants and animals they started with, not because of any difference in their minds.
 About the book: Guns, Germs, and Steel (1997) is a book by the biologist Jared Diamond. It asks why some peoples ended up with far more power and goods than others, and answers that the cause was geography, not brains. Wild plants and animals, the shape of the continents, the spread of crops, germs from herds and the rise of states made the difference.
 Categories: Society & Tech
-Length: 9 lessons, 24 min
+Length: 9 lessons, 23 min
 Lessons:
 1. Yali's question: The big question, and the chain of causes behind it
 2. Farmer power: Why farming turns into armies, kings and inventors
@@ -2722,7 +2786,7 @@ Lessons:
 
 ### Getting to Yes — Roger Fisher, William Ury, Bruce Patton
 Page: https://bookmuse.wanngo.com/summaries/getting-to-yes/
-Core idea: You do not have to choose between being hard and being soft. Settle the problem itself, not a contest of will, protect the person across the table, and look for a result both sides can call fair.
+Core idea: You do not have to choose between being hard and being soft. Settle the problem itself, not a contest of will. Protect the person across the table. Look for a result both sides can call fair.
 About the book: Getting to Yes is a short guide to negotiating, first published in 1981 by Roger Fisher and William Ury of the Harvard Negotiation Project, with Bruce Patton as editor and later coauthor. It argues that you do not have to choose between being hard and being soft. It offers a method called principled negotiation: settle the problem itself of the problem, look for results that help both sides, and be fair to the people. It is written for anyone who negotiates, from a raise to a peace treaty.
 Categories: Negotiation
 Length: 7 lessons, 19 min
@@ -2737,8 +2801,8 @@ Lessons:
 
 ### Mindset — Carol S. Dweck
 Page: https://bookmuse.wanngo.com/summaries/mindset/
-Core idea: Your abilities can be carved in stone, or they can be grown. Which one you believe shapes how you handle challenge, failure and effort, and you can change it.
-About the book: Mindset (2006) is a book by the psychologist Carol S. Dweck. It argues that what people believe about their abilities, that they are carved in stone or can be grown, shapes how they handle challenge, failure, effort and other people. It follows the two mindsets through school, sports, work and love, and shows how to move from one to the other. It is for anyone who wants to give up less, learn more and help others grow.
+Core idea: Your abilities can be fixed for good, or they can be grown. Which one you believe shapes how you handle challenge, failure and effort, and you can change it.
+About the book: Mindset (2006) is a book by the psychologist Carol S. Dweck. It argues that what people believe about their abilities, that they are fixed for good or can be grown, shapes how they handle challenge, failure, effort and other people. It follows the two mindsets through school, sports, work and love, and shows how to move from one to the other. It is for anyone who wants to give up less, learn more and help others grow.
 Categories: Self-Growth, Leadership
 Length: 8 lessons, 19 min
 Lessons:
@@ -2802,7 +2866,7 @@ Page: https://bookmuse.wanngo.com/summaries/12-rules-for-life/
 Core idea: Life is hard and full of chaos, and the best answer is to take responsibility for yourself: stand tall, care for yourself, tell the truth, and aim at something worth the cost.
 About the book: 12 Rules for Life: An Antidote to Chaos is a self-help book by Jordan B. Peterson, a clinical psychologist and professor at the University of Toronto, published in 2018. It grew from a list of rules he posted online. Using stories, myths and psychology, he argues that life is hard, that people need order and meaning to face it, and that the answer starts with taking responsibility for your own life.
 Categories: Happiness, Self-Growth
-Length: 8 lessons, 20 min
+Length: 8 lessons, 19 min
 Lessons:
 1. Order and chaos: Meaning sits between what you know and what you don't.
 2. Stand up straight: Posture changes how you feel and how people treat you.
@@ -2864,7 +2928,7 @@ Page: https://bookmuse.wanngo.com/summaries/the-art-of-loving/
 Core idea: Love is not a feeling that happens to you but a skill of giving, learned through knowledge and daily practice, and it needs a person who has grown up enough to care.
 About the book: The Art of Loving (1956) is Erich Fromm's short book arguing that love is a skill, not a feeling you fall into by luck. Fromm, a German-American psychoanalyst, explains why people feel alone, what real love is made of, and why love is rare in a society built on buying and selling. He ends with the daily practice of discipline, concentration, patience, faith and courage. It is for anyone who wants love to last.
 Categories: Love & Sex
-Length: 8 lessons, 17 min
+Length: 8 lessons, 18 min
 Lessons:
 1. Love is an art, not luck: Love is a skill that takes knowledge, practice and effort
 2. The need to end aloneness: Why people need love, and what real union looks like
@@ -3025,7 +3089,7 @@ Lessons:
 2. A Certain Way: Why he says riches follow a way of acting
 3. Thought comes first: His belief that a held thought makes the thing
 4. Create, don't compete: Get rich without taking from anyone
-5. Gratitude: Why he says thanks keeps your mind in tune
+5. Gratitude: Why he says thanks keeps your mind in touch
 6. A clear picture: Know exactly what you want and hold it with faith
 7. Guard your thoughts: Use your will on yourself and keep poverty out of mind
 8. Act now, where you are: Thought brings it, action receives it
@@ -3067,7 +3131,7 @@ Page: https://bookmuse.wanngo.com/summaries/capital-in-the-21st-century/
 Core idea: When wealth earns more each year than the economy grows, money from the past pulls ahead of pay from the present, and inequality rises unless people choose to act.
 About the book: Capital in the Twenty-First Century (2014) is a book by the French economist Thomas Piketty. He gathers income and wealth records from more than twenty countries over three centuries to ask how wealth and income are shared. His central finding is that when the return on capital stays above the growth of the economy, wealth from the past grows faster than pay, and inequality rises. He ends with policy ideas, mainly a yearly tax on wealth that rises with the size of the fortune.
 Categories: Money & Investments, Society & Tech
-Length: 8 lessons, 21 min
+Length: 8 lessons, 20 min
 Lessons:
 1. Wealth, counted in years of income: What capital is, and how it splits a country's income
 2. Slow growth makes wealth heavy: Why the same saving adds up to more in a slow economy
@@ -3098,7 +3162,7 @@ Page: https://bookmuse.wanngo.com/summaries/psycho-cybernetics-a-new-way-to-get-
 Core idea: Your mind steers you toward the picture you hold of yourself. Change that picture, with vivid imagination, calm practice and new habits, and you change what you do.
 About the book: Psycho-Cybernetics (1960) is a self-help classic by Maxwell Maltz, a plastic surgeon. Maltz noticed that a new face did not always change a patient, and he concluded that the picture people hold of themselves, the self-image, sets what they can do. Borrowing ideas from cybernetics, the science of self-steering machines, he describes the brain as a goal-seeking system that you can aim with imagination, relaxation and new habits. It is for anyone held back by doubt, worry or old hurts.
 Categories: Self-Growth, Happiness
-Length: 8 lessons, 19 min
+Length: 8 lessons, 20 min
 Lessons:
 1. Your picture of yourself: You act to match it, so it sets your limits
 2. Your built-in guidance system: Give it a target and let it steer, misses and all
@@ -3114,7 +3178,7 @@ Page: https://bookmuse.wanngo.com/summaries/steve-jobs/
 Core idea: Steve Jobs made products people loved by joining art with technology, controlling the whole experience and keeping only what mattered, and the same intensity that drove the work often hurt the people around him.
 About the book: Steve Jobs is the 2011 biography by Walter Isaacson, based on more than forty talks with Jobs over two years and interviews with more than a hundred people who knew him. It follows the Apple co-founder from his adoption and his Silicon Valley childhood through the Mac, his firing, his return, and the iPod, iPhone and iPad. It shows how his love of perfection, simplicity and control made great products, and how his harshness hurt people. It is for anyone who wants lessons about innovation, leadership and character.
 Categories: Personalities, Business & Career
-Length: 8 lessons, 23 min
+Length: 8 lessons, 24 min
 Lessons:
 1. Care about the parts nobody sees: Why Jobs wanted the inside of a computer to be beautiful.
 2. Stand where art meets technology: How a class in beautiful letters shaped the first Mac.
@@ -3551,7 +3615,7 @@ Page: https://bookmuse.wanngo.com/summaries/freakonomics/
 Core idea: People respond to incentives, and when you follow the data, the popular story is often wrong.
 About the book: Freakonomics is a 2005 book, revised in 2006, by the economist Steven D. Levitt and the writer Stephen J. Dubner. It uses data to answer odd questions, from why teachers cheat to why drug dealers live with their moms. It argues that incentives drive what people do, that the popular story is often wrong, and that the cause of a big change can be far away.
 Categories: Society & Tech
-Length: 8 lessons, 19 min
+Length: 8 lessons, 20 min
 Lessons:
 1. Incentives move people: A small fine made parents late more often
 2. Cheaters leave tracks: Teachers and sumo wrestlers, caught by data
@@ -3567,7 +3631,7 @@ Page: https://bookmuse.wanngo.com/summaries/hillbilly-elegy/
 Core idea: A poor town's troubles are not only about lost jobs. They also come from chaos at home and a belief that your choices do not matter, and one steady, loving person can change a child's life.
 About the book: Hillbilly Elegy (2016) is J.D. Vance's memoir of growing up poor in Middletown, Ohio, in a family from the hills of Kentucky. Vance, who later graduated from Yale Law School, argues that the troubles of working-class Americans with Appalachian roots are more than lost jobs: they come from chaos at home, a habit of blaming others, and a belief that choices do not matter. He also shows how one steady grandmother changed his life. It is for readers who want to understand what poverty and moving up feel like from the inside.
 Categories: Society & Tech, Family
-Length: 7 lessons, 18 min
+Length: 7 lessons, 19 min
 Lessons:
 1. The hillbilly highway: Why families left the hills, and what they took along
 2. More than lost jobs: What a job cannot fix by itself
@@ -3598,7 +3662,7 @@ Page: https://bookmuse.wanngo.com/summaries/on-writing/
 Core idea: Writing is one mind reaching another, and hard work can make a competent writer good: read a lot, write a lot, use plain honest words, find the story, and cut your second draft.
 About the book: On Writing (2000) is Stephen King's short book about the craft of writing fiction. It is part memoir, telling how King became a writer, and part guide, with the tools and habits he uses. King argues that a competent writer can become a good one by reading a lot, writing a lot, using plain and honest words, finding stories instead of plotting them, and rewriting with care. It is for anyone who wants to write better, whether or not they like horror.
 Categories: Productivity, Personalities
-Length: 8 lessons, 18 min
+Length: 8 lessons, 19 min
 Lessons:
 1. What shaped a writer: A mother's push, a pile of rejections, an editor's pen and a wife's belief
 2. Writing is telepathy: A few true details, and the reader finishes the picture
