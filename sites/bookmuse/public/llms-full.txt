@@ -234,6 +234,53 @@ Lessons:
 6. Talk back, fairly: Judge only after you understand, and give reasons
 7. Start with the great books: Learn on books that teach, and read them together
 
+### A Guide to the Good Life — William B. Irvine
+Page: https://bookmuse.wanngo.com/summaries/a-guide-to-the-good-life/
+Core idea: The ancient Stoics found a way to stay calm and glad: want what you already have, care only about what you control, and train your mind with small habits.
+About the book: A Guide to the Good Life is a 2008 book by William B. Irvine, a philosophy professor. It presents Stoicism, the philosophy of ancient thinkers such as Seneca, Epictetus and Marcus Aurelius, as a plan for staying calm and glad today. Irvine explains the Stoic techniques one by one and tells how they worked in his own life. It suits anyone who wants a practical way to worry less and enjoy more.
+Categories: Self-Growth, Happiness
+Length: 7 lessons, 17 min
+Lessons:
+1. Calm, not cold: What the Stoics really aimed for
+2. Picture losing what you have: The trick that makes you enjoy it more
+3. Care only about what you control: Sort your worries, then aim at your effort
+4. Small hardships, on purpose: Train your mind so trouble scares you less
+5. Insults and anger: Why they sting, and how to take the sting out
+6. Fame and money: Enjoy them if they come, but don't chase them
+7. A little practice each day: How to start and how to see your progress
+
+### AI 2041 — Kai-Fu Lee and Chen Qiufan
+Page: https://bookmuse.wanngo.com/summaries/ai-2041/
+Core idea: AI will do what people aim it at, so whether it enriches us or harms us depends on human choices, and by 2041 it will not be a mind of its own.
+About the book: AI 2041 is a 2021 book by Kai-Fu Lee, a computer scientist and investor, and Chen Qiufan, a science fiction writer. It pairs ten short stories set in 2041 with essays that explain the real technology behind each one. It argues that AI will bring great wealth and real dangers, that no machine will match the human mind by 2041, and that people still decide how the story ends. It is for general readers.
+Categories: Society & Tech
+Length: 8 lessons, 23 min
+Lessons:
+1. AI chases one goal: The Golden Elephant: a deep-learning AI cares only about its goal.
+2. Fakes and detectors race: Gods Behind the Masks: deepfakes, and who wins the race.
+3. How AI learns language: Twin Sparrows: guessing the next word, and AI tutors.
+4. Self-driving, step by step: The Holy Driver: six levels, and what must change.
+5. Weapons that choose alone: Quantum Genocide: cheap drones and no brake.
+6. What AI cannot do: The Job Savior: routine jobs go, and the 3 Rs.
+7. Who should hold your data: Isle of Happiness: a keeper whose interests match yours.
+8. A world of plenitude: Dreaming of Plenitude: nearly free goods, and new money.
+
+### Life 3.0 — Max Tegmark
+Page: https://bookmuse.wanngo.com/summaries/life-3-0/
+Core idea: AI could start a new stage of life that designs its own body and mind, so we should decide now what future we want.
+About the book: Life 3.0 is a 2017 book by Max Tegmark, a physicist who teaches at MIT. It asks how artificial intelligence could change the future of life, from near problems such as software bugs, jobs and weapons to far futures, and to the goals and consciousness of machines. Tegmark helped start the Future of Life Institute, and he wants everyone, not only experts, to join the talk about the future we want. It is written for general readers and needs no technical background.
+Categories: Society & Tech
+Length: 8 lessons, 20 min
+Lessons:
+1. Three stages of life: Two stages are here. AI could start a third.
+2. Intelligence is not made of flesh: Intelligence is about goals, not flesh.
+3. Make it safe before it is strong: Do the safety work before an accident.
+4. Work, money and purpose: Jobs, shared gains and purpose.
+5. When AI improves itself: How one machine could race ahead.
+6. Twelve possible futures: From paradise to extinction.
+7. Make its goals match ours: Skill, not evil, is the danger.
+8. Why consciousness matters: Experience gives the universe meaning.
+
 ### All About Love — bell hooks
 Page: https://bookmuse.wanngo.com/summaries/all-about-love/
 Core idea: Love is not a feeling that happens to us. It is a choice we make again and again, and we learn it by telling the truth, treating people fairly and facing our fear.
@@ -295,53 +342,6 @@ Lessons:
 5. Master yourself first: Three appetites that rule you if you let them
 6. Learn from defeat: Why a setback is only a failure if you accept it
 7. Choose your company: The people near you shape how you think
-
-### A Guide to the Good Life — William B. Irvine
-Page: https://bookmuse.wanngo.com/summaries/a-guide-to-the-good-life/
-Core idea: The ancient Stoics found a way to stay calm and glad: want what you already have, care only about what you control, and train your mind with small habits.
-About the book: A Guide to the Good Life is a 2008 book by William B. Irvine, a philosophy professor. It presents Stoicism, the philosophy of ancient thinkers such as Seneca, Epictetus and Marcus Aurelius, as a plan for staying calm and glad today. Irvine explains the Stoic techniques one by one and tells how they worked in his own life. It suits anyone who wants a practical way to worry less and enjoy more.
-Categories: Self-Growth, Happiness
-Length: 7 lessons, 17 min
-Lessons:
-1. Calm, not cold: What the Stoics really aimed for
-2. Picture losing what you have: The trick that makes you enjoy it more
-3. Care only about what you control: Sort your worries, then aim at your effort
-4. Small hardships, on purpose: Train your mind so trouble scares you less
-5. Insults and anger: Why they sting, and how to take the sting out
-6. Fame and money: Enjoy them if they come, but don't chase them
-7. A little practice each day: How to start and how to see your progress
-
-### AI 2041 — Kai-Fu Lee and Chen Qiufan
-Page: https://bookmuse.wanngo.com/summaries/ai-2041/
-Core idea: AI will do what people aim it at, so whether it enriches us or harms us depends on human choices, and by 2041 it will not be a mind of its own.
-About the book: AI 2041 is a 2021 book by Kai-Fu Lee, a computer scientist and investor, and Chen Qiufan, a science fiction writer. It pairs ten short stories set in 2041 with essays that explain the real technology behind each one. It argues that AI will bring great wealth and real dangers, that no machine will match the human mind by 2041, and that people still decide how the story ends. It is for general readers.
-Categories: Society & Tech
-Length: 8 lessons, 23 min
-Lessons:
-1. AI chases one goal: The Golden Elephant: a deep-learning AI cares only about its goal.
-2. Fakes and detectors race: Gods Behind the Masks: deepfakes, and who wins the race.
-3. How AI learns language: Twin Sparrows: guessing the next word, and AI tutors.
-4. Self-driving, step by step: The Holy Driver: six levels, and what must change.
-5. Weapons that choose alone: Quantum Genocide: cheap drones and no brake.
-6. What AI cannot do: The Job Savior: routine jobs go, and the 3 Rs.
-7. Who should hold your data: Isle of Happiness: a keeper whose interests match yours.
-8. A world of plenitude: Dreaming of Plenitude: nearly free goods, and new money.
-
-### Life 3.0 — Max Tegmark
-Page: https://bookmuse.wanngo.com/summaries/life-3-0/
-Core idea: AI could start a new stage of life that designs its own body and mind, so we should decide now what future we want.
-About the book: Life 3.0 is a 2017 book by Max Tegmark, a physicist who teaches at MIT. It asks how artificial intelligence could change the future of life, from near problems such as software bugs, jobs and weapons to far futures, and to the goals and consciousness of machines. Tegmark helped start the Future of Life Institute, and he wants everyone, not only experts, to join the talk about the future we want. It is written for general readers and needs no technical background.
-Categories: Society & Tech
-Length: 8 lessons, 20 min
-Lessons:
-1. Three stages of life: Two stages are here. AI could start a third.
-2. Intelligence is not made of flesh: Intelligence is about goals, not flesh.
-3. Make it safe before it is strong: Do the safety work before an accident.
-4. Work, money and purpose: Jobs, shared gains and purpose.
-5. When AI improves itself: How one machine could race ahead.
-6. Twelve possible futures: From paradise to extinction.
-7. Make its goals match ours: Skill, not evil, is the danger.
-8. Why consciousness matters: Experience gives the universe meaning.
 
 ### The Republic — Plato
 Page: https://bookmuse.wanngo.com/summaries/the-republic/
@@ -824,6 +824,21 @@ Lessons:
 6. Plan your goal in pieces: Cut a big goal into steps you can do each day
 7. Think long-term: Honda’s story, and three ways to stay patient
 8. Pay yourself first: Save before the fun spending, and start small
+
+### How to Break Up with Your Phone — Catherine Price
+Page: https://bookmuse.wanngo.com/summaries/how-to-break-up-with-your-phone/
+Core idea: Phones are built to hook your attention, so willpower alone is not enough. A 30-day plan can let you keep what you love about your phone and decide for yourself what gets your attention.
+About the book: How to Break Up with Your Phone (2018) is a self-help book by Catherine Price, a science journalist. Its first half explains how phones and apps are designed to hold our attention, and what that may do to our focus, memory and sleep. Its second half is a 30-day plan to build a healthier relationship with your phone without giving it up. It is for anyone who loves their phone and dislikes how it makes them feel.
+Categories: Productivity, Self-Growth
+Length: 7 lessons, 19 min
+Lessons:
+1. Built to hook you: Why you can't just stop checking
+2. Your attention is the product: Who really pays for free apps
+3. Your brain becomes what you practice: What hours of scrolling train
+4. The 30-day plan: Four weeks and one question
+5. Ride out the urge: Notice a craving instead of obeying it
+6. Make your phone hard to reach: Change your surroundings, not your willpower
+7. Time away, then a fresh start: A 24-hour break and habits that last
 
 ### The 4-Hour Workweek — Timothy Ferriss
 Page: https://bookmuse.wanngo.com/summaries/the-4-hour-workweek/
@@ -1922,21 +1937,6 @@ Lessons:
 5. Therapy is something you do: Action brings the change
 6. Be good company for yourself: Talk to yourself like someone who matters
 7. Ten minutes a day: Four, three and three minutes
-
-### How to Break Up with Your Phone — Catherine Price
-Page: https://bookmuse.wanngo.com/summaries/how-to-break-up-with-your-phone/
-Core idea: Phones are built to hook your attention, so willpower alone is not enough. A 30-day plan can let you keep what you love about your phone and decide for yourself what gets your attention.
-About the book: How to Break Up with Your Phone (2018) is a self-help book by Catherine Price, a science journalist. Its first half explains how phones and apps are designed to hold our attention, and what that may do to our focus, memory and sleep. Its second half is a 30-day plan to build a healthier relationship with your phone without giving it up. It is for anyone who loves their phone and dislikes how it makes them feel.
-Categories: Productivity, Self-Growth
-Length: 7 lessons, 19 min
-Lessons:
-1. Built to hook you: Why you can't just stop checking
-2. Your attention is the product: Who really pays for free apps
-3. Your brain becomes what you practice: What hours of scrolling train
-4. The 30-day plan: Four weeks and one question
-5. Ride out the urge: Notice a craving instead of obeying it
-6. Make your phone hard to reach: Change your surroundings, not your willpower
-7. Time away, then a fresh start: A 24-hour break and habits that last
 
 ### How to Get On with Anyone — Catherine Stothart
 Page: https://bookmuse.wanngo.com/summaries/how-to-get-on-with-anyone/
@@ -3906,3 +3906,122 @@ Lessons:
 3. The story you are part of: Why a life is more than a list of choices
 4. Why neutrality runs out: Rules still say what things are for
 5. A politics of the common good: Shared places and honest argument
+
+### What is it like to be you? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-1-what-is-it-like/
+Core idea: To be conscious is for it to feel like something to be you, and no widely accepted answer yet says why a brain should make that happen.
+About the book: Part 1 of 9 in Consciousness, our own course on the science of the mind. It asks what being conscious means: that it feels like something to be you, and why nobody else can feel it. It sets the easy problems of the mind beside the hard problem, and it builds on nothing, so anyone can start here.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. Something it is like: A simple test for what counts as conscious
+2. A mind nobody else can enter: Why even a bat's every echo cannot tell us
+3. Two meanings of conscious: The feeling, and what you can do with it
+4. The easy problems and the hard one: What science can explain, and what it cannot yet
+5. More or less conscious: Whether it comes in degrees, and where to draw a line
+
+### Is the mind just the brain? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-2-mind-and-brain/
+Core idea: Either mind and brain are two things, and nobody can say how they touch, or they are one thing, and nobody can say where the feeling comes from.
+About the book: Part 2 of 9 in Consciousness, our own course on the science of the mind. It sets two answers side by side, that mind and brain are two things or one, and shows what each answer costs, using Mary the color scientist, zombies and silicon neurons as test cases. It touches on Part 1's question of what it feels like to be you, and you can open it first.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. Two kinds of stuff: The mind as a separate thing, and its trouble
+2. One kind of stuff: The mind as the brain, and its trouble
+3. Mary in the black and white room: Would knowing every fact tell you what red is like?
+4. A feeling you cannot see: Swapped colors and zombies
+5. What a mind is made of: What a mind does, and the limits of our understanding
+
+### Do you really choose? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-3-free-will/
+Core idea: Your brain starts getting ready before you feel you have decided, yet that does not settle whether you are free or responsible.
+About the book: Part 3 of 9 in Consciousness, our own course on the science of the mind. It tells how an experiment found that the brain starts getting ready before people feel they have decided, why researchers still argue about it, and what the puzzle means for free will and blame. It builds on nothing, so anyone can start here.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. Is everything already set?: Why a choice may be one more step in a chain
+2. The brain gets there first: The clock test and its surprising order
+3. Not so fast: What the critics say about the test
+4. Three answers to the puzzle: An illusion, a fit, or a real fork
+5. Who is to blame?: What the puzzle means for fairness
+
+### Who else is conscious? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-4-who-else/
+Core idea: We can only judge another mind from the outside, so every test for machines or animals shows what a thing can do, not what it feels.
+About the book: Part 4 of 9 in Consciousness, our own course on the science of the mind. It asks who else might be conscious, and shows that every test for a machine or an animal can only look at what it does, never at what it feels. It uses the Turing test, the Chinese room, the mirror test and the problem of pain, and any part of the course can be opened first.
+Categories: Society & Tech
+Length: 6 lessons, 14 min
+Lessons:
+1. Judging from the outside: Why clever answers prove little
+2. The Chinese room: Perfect answers, maybe no understanding
+3. Does a mind need a body?: Why a machine in a box is an unlikely place
+4. The mirror test: What a red spot on a forehead shows
+5. Pain, or just pulling away: Reacting to harm and feeling it look alike
+6. Minds reading minds: Why a social life may have made minds
+
+### The mind you can't see — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-5-hidden-mind/
+Core idea: You are aware of far less than you think, about the world and about your own mind, and you rarely notice what you miss.
+About the book: Part 5 of 9 in Consciousness, our own course on the science of the mind. It shows how each eye hides a blind spot, how big changes in plain sight go unseen, what the brain does with sights you never notice, and why the reasons we give for our own acts are often guesses. It also sorts what is solid in Freud's hidden mind from what has little evidence.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. A hole you never see: Each eye has a blind spot, and your brain covers it
+2. Looking without seeing: Big changes can pass right in front of you
+3. Seeing without knowing: The brain uses sights you never notice
+4. Why did you do that?: Your reasons are often guesses
+5. The hidden mind: What is solid and what is not
+
+### Who is “I”? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-6-who-is-i/
+Core idea: The self feels like one solid thing inside you, but it looks more like something your brain keeps putting together.
+About the book: Part 6 of 9 in Consciousness, our own course on the science of the mind. It asks who the “I” is that seems to sit behind your eyes, and looks at lost memories, the rubber hand illusion and people whose two brain halves were parted. It sets out why many researchers think the self is built, and what others say against that.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. Is there a little person inside?: Why a tiny viewer in your head explains nothing
+2. A self made of memory: What stays when the story of your life goes
+3. Your body is built too: How the brain decides which hand is yours
+4. One brain, two selves?: What happens when the two halves are parted
+5. The self as a story: What the self may be, and who disagrees
+
+### How does the brain do it? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-7-how-the-brain-does-it/
+Core idea: No single spot in the brain is conscious. Awareness seems to need many parts sharing what they know, and the theories differ on why.
+About the book: Part 7 of 9 in Consciousness, our own course on the science of the mind. It asks where in the brain awareness happens and finds no single spot, then sets three theories side by side, each with what it explains and what it misses. It also looks at anesthesia, coma and locked-in syndrome, and says plainly that none of the theories answers why anything feels like something.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. Not in one place: Some parts keep awareness going, none holds it alone
+2. Many parts, one scene: How the brain joins sights and sounds into one thing
+3. A stage and a spotlight: Awareness as a signal shared with the whole brain
+4. Two rivals: No stage at all, or one web that cannot be split
+5. When the sharing stops: Anesthesia, coma and locked-in states
+
+### Where do you go at night? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-8-sleep-and-dreams/
+Core idea: Sleep is not the mind switched off: the brain runs through its own stages, and in some of them it builds a whole world for you.
+About the book: Part 8 of 9 in Consciousness, our own course on the science of the mind. It follows a night of sleep through its stages, shows what happens to people who go without sleep, and says what researchers know about sleep and memory. It then asks what a dream is and why we dream, with the main ideas and how well each one is backed.
+Categories: Society & Tech
+Length: 5 lessons, 13 min
+Lessons:
+1. A clock that runs long: Your body keeps its own time, and light sets it
+2. A night in stages: Down and up again, with dreams along the way
+3. What sleep is for: Going without it hurts, and sleep helps you remember
+4. A world built in the dark: Dreams are real, and not only in REM sleep
+5. Why we dream: Several ideas, and how well each one holds up
+
+### Can you change your mind's state? — Bookmuse
+Page: https://bookmuse.wanngo.com/summaries/consciousness-9-other-states/
+Core idea: Normal waking life is one setting of the mind among several, and each other state shows which parts of experience the brain can turn up, down or off.
+About the book: Part 9 of 9 in Consciousness, our own course on the science of the mind. It shows how a quiet room, a camera set-up, hypnosis, psychedelic drugs and meditation each change the state of the mind, and what that tells us about experience. It then closes the course by sorting what we know about consciousness from what is still open.
+Categories: Society & Tech
+Length: 6 lessons, 14 min
+Lessons:
+1. One setting among several: Why "normal" is only one state
+2. Out of your body: Where the brain thinks you are
+3. A special state or a role?: Hypnosis, and the argument over it
+4. When the self loosens: Drugs and awe, and their risks
+5. Training attention: What meditation does
+6. What we know, and what we don't: The whole course in one look

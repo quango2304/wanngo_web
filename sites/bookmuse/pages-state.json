@@ -129,6 +129,7 @@
   "author:william-h-mcraven": "https://bookmuse-api.wanngo.com/v1/authors/william-h-mcraven/photo.jpg?v=1",
   "author:william-l-shirer": "https://bookmuse-api.wanngo.com/v1/authors/william-l-shirer/photo.jpg?v=1",
   "author:yuval-noah-harari": "https://bookmuse-api.wanngo.com/v1/authors/yuval-noah-harari/photo.jpg?v=2",
+  "course:consciousness": "https://bookmuse-api.wanngo.com/v1/courses/01a27f01-84c8-7656-8fea-ca87d0599b11/cover.jpg?v=1",
   "course:justice": "https://bookmuse-api.wanngo.com/v1/courses/01a201ec-3b5a-73cd-bc0b-c9a299a519c4/cover.jpg?v=1",
   "summary:100m-offers": "https://bookmuse-api.wanngo.com/v1/summaries/01a1ef8d-4614-74bf-bbad-d22101110215/cover.jpg?v=6#faf0b31549a3bea5b6834ea8fe894255486678b259375637c744b14bbaca2e11",
   "summary:101-essays-that-will-change-the-way-you-think": "https://bookmuse-api.wanngo.com/v1/summaries/01a20129-0f31-7276-8b11-38a3d57f883f/cover.jpg?v=3#d1f775349cdebb9d9528ccdfd03472c74625ea8b60553930670549b5afb01dd1",
@@ -160,6 +161,15 @@
   "summary:calling-in-the-one-revised-and-expanded": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f065-a8b1-7bd4-abee-bba305dcf8b4/cover.jpg?v=5#5247e6753d865da886bc10de4cee360d892a96887492c6a4013b0aaa2ee1a627",
   "summary:can-t-hurt-me": "https://bookmuse-api.wanngo.com/v1/summaries/01a20092-72ab-73e6-8e10-13c071114488/cover.jpg?v=3#6a38c4b08fb2d052d582d2c582359ea69245ea7f4c4cd2c78a848900a3ef737f",
   "summary:capital-in-the-21st-century": "https://bookmuse-api.wanngo.com/v1/summaries/01a200ec-f68f-7956-a0f3-a19d0200606b/cover.jpg?v=3#98b350a611f09b5d63c60d743d3930b8e661968039179651191d7738872fdd88",
+  "summary:consciousness-1-what-is-it-like": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-201f-7e89-8a33-8a4e4abfa65f/cover.jpg?v=1#e8e2b1fff0533900844f6e1348c6eb8d7c5d10118a500ed2258cce6bc5d71e29",
+  "summary:consciousness-2-mind-and-brain": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-2b6b-7639-a943-c729d1e4d807/cover.jpg?v=1#ae5a599e854e73c8b12408a78b4f410819258da46ba1173a30221cb9ed514004",
+  "summary:consciousness-3-free-will": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-3344-7812-a1a6-d1552fa4cf06/cover.jpg?v=1#0dcb9eba80e1d69d0c26b75d547eac551f25ded48240b3e962ae7176c3082518",
+  "summary:consciousness-4-who-else": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-392a-77c1-9a7e-3ed01d70fcab/cover.jpg?v=1#d765338beb6ea906039850f53bca8998adc7d787b17acd948bef70e0785e3792",
+  "summary:consciousness-5-hidden-mind": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-3f98-76e0-8aa1-1b30e581df14/cover.jpg?v=1#3d9cf9a39f82cf854e9e3e394432881203d4d74b06123c33a473e772d76fc9a6",
+  "summary:consciousness-6-who-is-i": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-46c1-7c4b-b401-cc3ed664e6b5/cover.jpg?v=1#c4c3e13c19c17fb91e27f4205e907400f4a62aeb57d7217c8838e185ffa94a19",
+  "summary:consciousness-7-how-the-brain-does-it": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-5464-7cbc-b235-383f8e906500/cover.jpg?v=1#19455223bbbd2b1982cad350585053bec78499ed49c168f7013c4c60a760bf44",
+  "summary:consciousness-8-sleep-and-dreams": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-5c4c-71c9-b6e0-d35c70bce354/cover.jpg?v=1#a0ea512b2931594b34b70498d77188206a008ec3a74fa132430e0c9082cd47ad",
+  "summary:consciousness-9-other-states": "https://bookmuse-api.wanngo.com/v1/summaries/01a27f01-6544-79ba-aa88-ec862c3f4bfa/cover.jpg?v=1#8f2584cf86226e9e6e9f466a50a7bdfd4bc657b6b867dff1aed92701ca40fbe7",
   "summary:cosmos": "https://bookmuse-api.wanngo.com/v1/summaries/01a20166-3615-77a3-908e-a4dd0f777e21/cover.jpg?v=3#a18de8028faa92583ff27dbba7c00c01b96a8837a69298449b7fbd3a06e8d053",
   "summary:crucial-conversations-tools-for-talking-when-stakes-are-high": "https://bookmuse-api.wanngo.com/v1/summaries/01a201ad-e0a1-76a1-95a6-000beca2fc60/cover.jpg?v=2#cbd963bfd2439c0b3a5060d43a04befde0d11be821fa4ad2a4b2f3a4340b1775",
   "summary:cues": "https://bookmuse-api.wanngo.com/v1/summaries/01a1f035-6819-7eea-a7e1-eb47c7d0d99d/cover.jpg?v=5#db483b5a6243cb07e054c4369237f6dc1183b4d39d04a80fd2306bd707fd3cec",
@@ -1469,13 +1479,17 @@
    "86d6ecd471dbf78c",
    "2026-11-22"
   ],
+  "/courses/consciousness/": [
+   "f217f59e20e66a88",
+   "2026-12-16"
+  ],
   "/courses/justice/": [
    "b99b5155c543f135",
    "2026-11-22"
   ],
   "/summaries/": [
-   "74a5a6a3eea81109",
-   "2026-12-13"
+   "ecfbe2c27194083a",
+   "2026-12-16"
   ],
   "/summaries/100m-offers/": [
    "1e70fb3ddadf8e78",
@@ -1596,6 +1610,42 @@
   "/summaries/capital-in-the-21st-century/": [
    "35f4d66e25b07d59",
    "2026-12-13"
+  ],
+  "/summaries/consciousness-1-what-is-it-like/": [
+   "4ad19eab933e01c1",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-2-mind-and-brain/": [
+   "058e0d4478a5b65c",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-3-free-will/": [
+   "daa349c48acb2b4e",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-4-who-else/": [
+   "538fa31e3fa34cfd",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-5-hidden-mind/": [
+   "ec87856cdcf3e17c",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-6-who-is-i/": [
+   "1ebb2b7e96d8daa7",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-7-how-the-brain-does-it/": [
+   "13e1384033c5589e",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-8-sleep-and-dreams/": [
+   "ab08c88a5b7b6610",
+   "2026-12-16"
+  ],
+  "/summaries/consciousness-9-other-states/": [
+   "edd0723a3cc7361f",
+   "2026-12-16"
   ],
   "/summaries/cosmos/": [
    "cc73b76d31b6fbf2",
@@ -2014,8 +2064,8 @@
    "2026-12-12"
   ],
   "/summaries/refactoring-ui/": [
-   "929a6ada383d5d20",
-   "2026-12-13"
+   "4d4b33d3a36bb5e5",
+   "2026-12-16"
   ],
   "/summaries/rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money/": [
    "108f29c44d3c9a57",
@@ -2306,8 +2356,8 @@
    "2026-12-13"
   ],
   "/summaries/the-one-thing/": [
-   "939d0d66b43af900",
-   "2026-12-13"
+   "ae50ddccfba63317",
+   "2026-12-16"
   ],
   "/summaries/the-personal-mba/": [
    "b1ceffb97a31178e",
@@ -2342,8 +2392,8 @@
    "2026-12-13"
   ],
   "/summaries/the-republic/": [
-   "03e849fa61c25845",
-   "2026-12-13"
+   "01e2427abc0aea2a",
+   "2026-12-16"
   ],
   "/summaries/the-rise-and-fall-of-the-third-reich/": [
    "254337f5397a43ae",
@@ -2762,8 +2812,9 @@
   "/collections/money-calmly/": "93a8183d8ef90b9f",
   "/collections/people-skills/": "0383272db588142c",
   "/collections/think-clearly/": "86d6ecd471dbf78c",
+  "/courses/consciousness/": "f217f59e20e66a88",
   "/courses/justice/": "b99b5155c543f135",
-  "/summaries/": "74a5a6a3eea81109",
+  "/summaries/": "ecfbe2c27194083a",
   "/summaries/100m-offers/": "1e70fb3ddadf8e78",
   "/summaries/101-essays-that-will-change-the-way-you-think/": "2b00b6af0d0bb60e",
   "/summaries/12-rules-for-life/": "6357b9542f4f0f10",
@@ -2794,6 +2845,15 @@
   "/summaries/calling-in-the-one-revised-and-expanded/": "d8c4fe373f04556f",
   "/summaries/can-t-hurt-me/": "3b16c588b11e60ef",
   "/summaries/capital-in-the-21st-century/": "35f4d66e25b07d59",
+  "/summaries/consciousness-1-what-is-it-like/": "4ad19eab933e01c1",
+  "/summaries/consciousness-2-mind-and-brain/": "058e0d4478a5b65c",
+  "/summaries/consciousness-3-free-will/": "daa349c48acb2b4e",
+  "/summaries/consciousness-4-who-else/": "538fa31e3fa34cfd",
+  "/summaries/consciousness-5-hidden-mind/": "ec87856cdcf3e17c",
+  "/summaries/consciousness-6-who-is-i/": "1ebb2b7e96d8daa7",
+  "/summaries/consciousness-7-how-the-brain-does-it/": "13e1384033c5589e",
+  "/summaries/consciousness-8-sleep-and-dreams/": "ab08c88a5b7b6610",
+  "/summaries/consciousness-9-other-states/": "edd0723a3cc7361f",
   "/summaries/cosmos/": "cc73b76d31b6fbf2",
   "/summaries/crucial-conversations-tools-for-talking-when-stakes-are-high/": "211878bbac6b6d67",
   "/summaries/cues/": "20e239f6c62349cd",
@@ -2898,7 +2958,7 @@
   "/summaries/quiet/": "cbfd88d5f49dbe44",
   "/summaries/read-people-like-a-book/": "fe6ba44e29bf1ba0",
   "/summaries/reasons-to-stay-alive/": "07a66afc39446fe3",
-  "/summaries/refactoring-ui/": "929a6ada383d5d20",
+  "/summaries/refactoring-ui/": "4d4b33d3a36bb5e5",
   "/summaries/rich-dad-poor-dad-what-the-rich-teach-their-kids-about-money/": "108f29c44d3c9a57",
   "/summaries/salt-sugar-and-fat-how-the-food-giants-hooked-us/": "51dbad8a6095e68b",
   "/summaries/sapiens/": "f951490dfe1fb138",
@@ -2971,7 +3031,7 @@
   "/summaries/the-next-millionaire-next-door/": "2901ff0d3d4fa881",
   "/summaries/the-obstacle-is-the-way/": "bceab1182afb92a5",
   "/summaries/the-omnivores-dilemma/": "ca7063b0d9f3f7ab",
-  "/summaries/the-one-thing/": "939d0d66b43af900",
+  "/summaries/the-one-thing/": "ae50ddccfba63317",
   "/summaries/the-personal-mba/": "b1ceffb97a31178e",
   "/summaries/the-pomodoro-technique/": "b39bfcaee78103a7",
   "/summaries/the-power-of-habit/": "e8e13c70b9b2062d",
@@ -2980,7 +3040,7 @@
   "/summaries/the-power-of-your-subconscious-mind/": "289f43b0e93c4000",
   "/summaries/the-prince/": "dfba992a1bd4c7e3",
   "/summaries/the-psychology-of-money/": "ea8d8ddb7de7a71d",
-  "/summaries/the-republic/": "03e849fa61c25845",
+  "/summaries/the-republic/": "01e2427abc0aea2a",
   "/summaries/the-rise-and-fall-of-the-third-reich/": "254337f5397a43ae",
   "/summaries/the-road-less-traveled/": "6de567e3daa330ee",
   "/summaries/the-science-of-getting-rich/": "955ed50955372e34",
